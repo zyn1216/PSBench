@@ -1,0 +1,19 @@
+{
+  "task_id": "208",
+  "instruction": "Add a semi-transparent white background in the bottom half of the image, add black text on it, and give the text a floating appearance.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add a semi-transparent white background in the bottom half of the image. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: add black text on it. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: give the text a floating appearance. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "407",
+  "instruction": "Add the uppercase white text 'BLEND ANYTHING' near the center of the red fabric image. Stack the words on two lines in a tall condensed bold style and integrate the lettering with the fabric folds while keeping it readable.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add the uppercase white text 'BLEND ANYTHING' near the center of the red fabric image. Stack the words on two lines in a tall condensed bold style and integrate the lettering with the fabric folds while keeping it readable. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

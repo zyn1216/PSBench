@@ -1,0 +1,10 @@
+{
+  "task_id": "162",
+  "instruction": "Apply posterize adjustment to reduce the number of color levels to 4.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply posterize adjustment to reduce the number of color levels to 4. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

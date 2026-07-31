@@ -1,0 +1,10 @@
+{
+  "task_id": "139",
+  "instruction": "Create a nature-inspired portrait grade with rich but realistic greens, earthy brown shadows, warm natural skin, and moderate contrast that keeps the subject distinct from the background.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a nature-inspired portrait grade with rich but realistic greens, earthy brown shadows, warm natural skin, and moderate contrast that keeps the subject distinct from the background. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

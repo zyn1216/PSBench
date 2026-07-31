@@ -1,0 +1,19 @@
+{
+  "task_id": "219",
+  "instruction": "make it appear to float with a shadow",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Make all the colors more vivid and bright. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: add a black rounded box in the bottom right corner. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: make it appear to float with a shadow. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

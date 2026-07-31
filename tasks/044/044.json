@@ -1,0 +1,15 @@
+{
+  "id": "044",
+  "instruction": "Invert the image colors.",
+  "difficulty_level": "easy",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "044_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "044_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "044_rubric.json"
+}

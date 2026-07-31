@@ -1,0 +1,15 @@
+{
+  "id": "495",
+  "instruction": "Enhance red color and sharpen at the same time.",
+  "difficulty_level": "easy",
+  "type": "boost_red_and_sharp",
+  "resources": {
+    "input_file": "495_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "495_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "495_rubric.json"
+}

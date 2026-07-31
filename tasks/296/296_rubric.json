@@ -1,0 +1,18 @@
+{
+  "task_id": "296",
+  "instruction": "Convert the daytime scene into a believable night view with a deep blue sky, lower ambient brightness, deeper cool shadows, and selectively brighter practical lights or windows. Preserve recognizable scene detail and add natural local light spill where lights are present.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Convert the daytime scene into a believable night view with a deep blue sky, lower ambient brightness, deeper cool shadows, and selectively brighter practical lights or windows. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve recognizable scene detail. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add natural local light spill where lights are present. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

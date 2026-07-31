@@ -1,0 +1,15 @@
+{
+  "id": "449",
+  "instruction": "Create a surreal miniature scene on the smartphone by placing a tipped red soda can across its screen and a small soccer player standing on the can. Match perspective and lighting and add a realistic dark shadow beneath the can.",
+  "difficulty_level": "hard",
+  "type": "PhotoComposite",
+  "resources": {
+    "input_file": "449_start.png"
+  },
+  "reference_output": {
+    "expected_file": "449_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "449_rubric.json"
+}

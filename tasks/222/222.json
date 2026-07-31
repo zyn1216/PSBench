@@ -1,0 +1,15 @@
+{
+  "id": "222",
+  "instruction": "Rotate the image 90 degrees clockwise while preserving its vivid blue and orange colors.",
+  "difficulty_level": "medium",
+  "type": "Transform+Filter+Noise+Filter",
+  "resources": {
+    "input_file": "222_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "222_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "222_rubric.json"
+}

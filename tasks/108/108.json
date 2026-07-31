@@ -1,0 +1,15 @@
+{
+  "id": "108",
+  "instruction": "Shift the image's greens toward a warmer yellow-green palette, increase contrast moderately, preserve natural skin tones, and add a subtle edge vignette that draws attention toward the subject.",
+  "difficulty_level": "hard",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "108_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "108_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "108_rubric.json"
+}

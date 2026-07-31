@@ -1,0 +1,15 @@
+{
+  "id": "177",
+  "instruction": "Crop the top-left 200x200 pixels of the image.",
+  "difficulty_level": "easy",
+  "type": "Crop",
+  "resources": {
+    "input_file": "177_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "177_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "177_rubric.json"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "442",
+  "instruction": "Create a motion-sequence composite by adding two progressively smaller copies of the woman farther down the road to the right. Preserve the original woman in the foreground and match all copies to the road perspective and misty lighting.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a motion-sequence composite by adding two progressively smaller copies of the woman farther down the road to the right. Preserve the original woman in the foreground and match all copies to the road perspective and misty lighting. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

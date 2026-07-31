@@ -1,0 +1,15 @@
+{
+  "id": "479",
+  "instruction": "Remove the green channel entirely.",
+  "difficulty_level": "easy",
+  "type": "Channel",
+  "resources": {
+    "input_file": "479_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "479_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "479_rubric.json"
+}

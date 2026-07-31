@@ -1,0 +1,15 @@
+{
+  "id": "069",
+  "instruction": "Resize to 800×800, Soft light glow (via blurred duplicate), Contrast -5%",
+  "difficulty_level": "medium",
+  "type": "Transform + Filter + Blend + Color Adjustment",
+  "resources": {
+    "input_file": "069_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "069_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "069_rubric.json"
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "090",
+  "instruction": "Apply Emboss filter with height 2 and amount 80%, set layer opacity to 85%, increase hue by 10.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply Emboss filter with height 2 and amount 80%. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: set layer opacity to 85%. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase hue by 10. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

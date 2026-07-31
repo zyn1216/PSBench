@@ -1,0 +1,15 @@
+{
+  "id": "049",
+  "instruction": "Convert the image to sepia tone.",
+  "difficulty_level": "easy",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "049_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "049_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "049_rubric.json"
+}

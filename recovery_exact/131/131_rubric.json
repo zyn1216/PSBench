@@ -1,0 +1,10 @@
+{
+  "task_id": "131",
+  "instruction": "Correct the image to a neutral, vivid appearance by removing unwanted color casts, balancing white and gray areas, improving tonal accuracy, and increasing color richness without oversaturation.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Correct the image to a neutral, vivid appearance by removing unwanted color casts, balancing white and gray areas, improving tonal accuracy, and increasing color richness without oversaturation. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

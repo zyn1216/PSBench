@@ -1,0 +1,10 @@
+{
+  "task_id": "137",
+  "instruction": "Create a teal-and-yellow grade by shifting shadows and background tones toward teal while warming highlights and prominent subject areas toward yellow-gold, preserving natural detail and balanced contrast.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a teal-and-yellow grade by shifting shadows and background tones toward teal while warming highlights and prominent subject areas toward yellow-gold, preserving natural detail and balanced contrast. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

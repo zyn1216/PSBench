@@ -1,0 +1,15 @@
+{
+  "id": "438",
+  "instruction": "Add a woman in a flowing white dress to the center-right of the landscape, standing on or beside the narrow path. Match her scale, lighting, color, and edges to the field and sky so she appears naturally present.",
+  "difficulty_level": "hard",
+  "type": "SubjectComposite",
+  "resources": {
+    "input_file": "438_start.png"
+  },
+  "reference_output": {
+    "expected_file": "438_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "438_rubric.json"
+}

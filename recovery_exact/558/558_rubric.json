@@ -1,0 +1,10 @@
+{
+  "task_id": "558",
+  "instruction": "Build a cohesive color mood: deepen the shadows; increase overall contrast; darken the scene subtly; gently boost color richness; add a touch of crispness.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Build a cohesive color mood: deepen the shadows; increase overall contrast; darken the scene subtly; gently boost color richness; add a touch of crispness. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

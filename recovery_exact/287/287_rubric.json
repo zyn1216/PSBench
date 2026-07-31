@@ -1,0 +1,10 @@
+{
+  "task_id": "287",
+  "instruction": "Make the oil lamp the main warm light source by brightening its center to yellow-white, adding a golden-orange halo, and casting subtle warm illumination on nearby objects and surfaces. Keep the surrounding scene darker and preserve lamp detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Make the oil lamp the main warm light source by brightening its center to yellow-white, adding a golden-orange halo, and casting subtle warm illumination on nearby objects and surfaces. Keep the surrounding scene darker and preserve lamp detail. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

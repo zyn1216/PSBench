@@ -1,0 +1,11 @@
+{
+  "task_id": "518",
+  "instruction": "Brighten the central vertical rectangular region containing the laptop and desk while leaving the left and right outer portions essentially unchanged. A clearly defined rectangular boundary is acceptable.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Brighten the central vertical rectangular region containing the laptop and desk while leaving the left and right outer portions essentially unchanged. A clearly defined rectangular boundary is acceptable."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

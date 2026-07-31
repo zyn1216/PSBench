@@ -1,0 +1,15 @@
+{
+  "id": "476",
+  "instruction": "Desaturate the image by reducing its color intensity.",
+  "difficulty_level": "easy",
+  "type": "Desaturate",
+  "resources": {
+    "input_file": "476_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "476_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "476_rubric.json"
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "281",
+  "instruction": "Remove the sky around the tree and leave the extracted tree and foreground grass against a transparent background. Preserve the fine branches, leaf edges, trunk, and grass line.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Remove the sky around the tree and leave the extracted tree and foreground grass against a transparent background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve the fine branches, leaf edges, trunk, and grass line. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

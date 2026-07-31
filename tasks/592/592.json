@@ -1,0 +1,15 @@
+{
+  "id": "592",
+  "instruction": "Transform the bright, highly saturated image into a dark, desaturated moody portrait: strongly reduce exposure and overall saturation, then introduce a subtle warm shift to highlights for depth.",
+  "difficulty_level": "hard",
+  "type": "Lighting+Color Styling",
+  "resources": {
+    "input_file": "592_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "592_end.jpg"
+  },
+  "source": "User Upload",
+  "layer_related": true,
+  "rubric_file": "592_rubric.json"
+}

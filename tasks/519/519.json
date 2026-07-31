@@ -1,0 +1,15 @@
+{
+  "id": "519",
+  "instruction": "Slightly increase the image's overall contrast and color richness so the glowing red '500' and screen details appear more vivid, while preserving the office background and avoiding clipped highlights.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "519_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "519_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "519_rubric.json"
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "373",
+  "instruction": "Increase overall saturation slightly., Slightly increase overall brightness., Make details appear crisper across the image., Increase overall contrast.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Increase overall saturation slightly., Slightly increase overall brightness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make details appear crisper across the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Increase overall contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

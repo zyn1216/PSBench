@@ -1,0 +1,10 @@
+{
+  "task_id": "456",
+  "instruction": "Increase image brightness by 25 percent.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Increase image brightness by 25 percent. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

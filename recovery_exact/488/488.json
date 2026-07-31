@@ -1,0 +1,15 @@
+{
+  "id": "488",
+  "instruction": "Apply solarize effect to mid-tone areas.",
+  "difficulty_level": "easy",
+  "type": "solarize_partial",
+  "resources": {
+    "input_file": "488_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "488_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "488_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "235",
+  "instruction": "Convert the image to black and white, focus on a round area in the center, and smooth out any graininess in that area.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Selection+Filter",
+  "resources": {
+    "input_file": "235_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "235_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "235_rubric.json"
+}

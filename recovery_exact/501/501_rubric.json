@@ -1,0 +1,19 @@
+{
+  "task_id": "501",
+  "instruction": "Enhance the visual impact in the central region: make that area higher in contrast, convert it to a monochrome look, add a gentle softening, then lift its brightness and finish with a subtle crispness, while keeping the rest of the image unchanged",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Enhance the visual impact in the central region: make that area higher in contrast. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: convert it to a monochrome look. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: add a gentle softening, then lift its brightness and finish with a subtle crispness, while keeping the rest of the image unchanged. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

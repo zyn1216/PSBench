@@ -1,0 +1,15 @@
+{
+  "id": "600",
+  "instruction": "Create a moody portrait: desaturate the background to near-monochrome while keeping the subject natural, slightly lower overall exposure, increase global contrast, shift shadows cooler (blue/cyan), and add a subtle edge vignette.",
+  "difficulty_level": "medium",
+  "type": "Lighting+Color Styling",
+  "resources": {
+    "input_file": "600_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "600_end.jpg"
+  },
+  "source": "Editorial retouch",
+  "layer_related": true,
+  "rubric_file": "600_rubric.json"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "119",
+  "instruction": "Colorize the black-and-white portrait with realistic warm skin, brown-blonde hair, defined red lips, subtle cool-toned eye makeup, and natural clothing colors while preserving facial detail and tonal depth.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Colorize the black-and-white portrait with realistic warm skin, brown-blonde hair, defined red lips, subtle cool-toned eye makeup, and natural clothing colors while preserving facial detail and tonal depth. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

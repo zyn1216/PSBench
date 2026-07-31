@@ -1,0 +1,14 @@
+{
+  "task_id": "427",
+  "instruction": "Transform the portrait into an underwater scene with an overall deep cyan-blue color grade. Blend water, bubbles, and flowing aquatic texture around the woman's hair, raised arm, and right side while keeping her face recognizable.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Transform the portrait into an underwater scene with an overall deep cyan-blue color grade. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Blend water, bubbles, and flowing aquatic texture around the woman's hair, raised arm, and right side while keeping her face recognizable. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

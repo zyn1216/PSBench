@@ -1,0 +1,15 @@
+{
+  "id": "483",
+  "instruction": "Reduce image noise using median filter smoothing.",
+  "difficulty_level": "easy",
+  "type": "median_filter",
+  "resources": {
+    "input_file": "483_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "483_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "483_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "362",
+  "instruction": "Turn the image into black and white., Show only the left half of the image., Make the center area appear brighter.",
+  "difficulty_level": "medium",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "362_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "362_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "362_rubric.json"
+}

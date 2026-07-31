@@ -1,0 +1,14 @@
+{
+  "task_id": "562",
+  "instruction": "Give the shot a dramatic color finish: introduce a gentle warm cast across the scene; lift the highlights slightly for headroom; raise overall brightness moderately; subdue saturation for a muted look; add a light crispness to fine details.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the shot a dramatic color finish: introduce a gentle warm cast across the scene; lift the highlights slightly for headroom; raise overall brightness moderately; subdue saturation for a muted look. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a light crispness to fine details. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

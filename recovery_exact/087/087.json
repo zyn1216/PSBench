@@ -1,0 +1,15 @@
+{
+  "id": "087",
+  "instruction": "Apply Color Lookup LUT 'Teal-Orange Plus Contrast', add vignette effect via Lens Correction or Camera Correction filter, increase highlights by 10%",
+  "difficulty_level": "medium",
+  "type": "Color Lookup + Filter + Color Adjustment",
+  "resources": {
+    "input_file": "087_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "087_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "087_rubric.json"
+}

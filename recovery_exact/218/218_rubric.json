@@ -1,0 +1,18 @@
+{
+  "task_id": "218",
+  "instruction": "Use the Crop Tool to crop the image to a centered square, convert the full image to black and white, and use the Type Tool to add the uppercase word 'MONO' in large white text near the bottom-center.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must be cropped to a centered square composition that retains the main subject."
+    },
+    {
+      "id": "criterion_2",
+      "description": "RESULT must be fully black and white with no obvious remaining color."
+    },
+    {
+      "id": "criterion_3",
+      "description": "RESULT must contain the uppercase word 'MONO' in large white text near the bottom-center."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "141",
+  "instruction": "Create a brown-and-white grade with warm brown shadows and midtones, clean creamy-white highlights, restrained saturation, and a soft polished contrast that preserves important texture.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading",
+  "resources": {
+    "input_file": "141_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "141_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "141_rubric.json"
+}

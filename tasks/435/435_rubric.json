@@ -1,0 +1,14 @@
+{
+  "task_id": "435",
+  "instruction": "Make the road substantially darker and richer, increasing contrast so the asphalt appears deep charcoal while the yellow center lines and white edge lines stand out clearly. Preserve the blue sky and desert landscape.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make the road substantially darker and richer, increasing contrast so the asphalt appears deep charcoal while the yellow center lines and white edge lines stand out clearly. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve the blue sky and desert landscape. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "022",
+  "instruction": "Adjust the contrast of the image.",
+  "difficulty_level": "easy",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "022_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "022_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "022_rubric.json"
+}

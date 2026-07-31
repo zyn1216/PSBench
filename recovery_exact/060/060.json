@@ -1,0 +1,15 @@
+{
+  "id": "060",
+  "instruction": "Rotate the image counterclockwise by 15 degrees, apply Median filter with radius 3 pixels, and decrease contrast by 8%.",
+  "difficulty_level": "medium",
+  "type": "Transform + Filter + Color Adjustment",
+  "resources": {
+    "input_file": "060_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "060_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "060_rubric.json"
+}

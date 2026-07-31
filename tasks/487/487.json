@@ -1,0 +1,15 @@
+{
+  "id": "487",
+  "instruction": "Crop the image so that only the bottom quarter of the original image remains.",
+  "difficulty_level": "easy",
+  "type": "crop_bottom_strip",
+  "resources": {
+    "input_file": "487_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "487_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "487_rubric.json"
+}

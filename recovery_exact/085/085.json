@@ -1,0 +1,15 @@
+{
+  "id": "085",
+  "instruction": "Resize to 900×1200px, apply Gradient Map to convert to black and white, add 2% monochrome noise",
+  "difficulty_level": "medium",
+  "type": "Resize + Adjustment + Noise",
+  "resources": {
+    "input_file": "085_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "085_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "085_rubric.json"
+}

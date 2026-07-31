@@ -1,0 +1,10 @@
+{
+  "task_id": "047",
+  "instruction": "Apply Motion Blur with angle 0 degrees and distance 30 pixels.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply Motion Blur with angle 0 degrees and distance 30 pixels. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

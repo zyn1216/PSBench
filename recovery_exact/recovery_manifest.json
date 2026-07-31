@@ -1,0 +1,4202 @@
+[
+  {
+    "task_id": "001",
+    "instruction": "将图像水平翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\001\\evaluation_report_20260722_235720.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\001\\001_rubric.json"
+  },
+  {
+    "task_id": "002",
+    "instruction": "将图像垂直翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\002\\evaluation_report_20260722_235732.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\002\\002_rubric.json"
+  },
+  {
+    "task_id": "003",
+    "instruction": "使用双三次插值将图像大小调整为 800x600 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\003\\evaluation_report_20260722_235742.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\003\\003_rubric.json"
+  },
+  {
+    "task_id": "004",
+    "instruction": "将图像亮度调整为 +20。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\004\\evaluation_report_20260722_235753.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\004\\004_rubric.json"
+  },
+  {
+    "task_id": "005",
+    "instruction": "将图像顺时针旋转 90 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\005\\evaluation_report_20260722_235805.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\005\\005_rubric.json"
+  },
+  {
+    "task_id": "006",
+    "instruction": "使用裁剪工具将图像裁剪为居中的正方形构图，同时保持老虎的头部和大部分身体可见。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\006\\evaluation_report_20260722_235817.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\006\\006_rubric.json"
+  },
+  {
+    "task_id": "007",
+    "instruction": "将图像转换为灰度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\007\\evaluation_report_20260722_235827.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\007\\007_rubric.json"
+  },
+  {
+    "task_id": "008",
+    "instruction": "将图像对比度提高 15。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\008\\evaluation_report_20260722_235843.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\008\\008_rubric.json"
+  },
+  {
+    "task_id": "009",
+    "instruction": "使用矩形选框工具在猫头鹰的下半身和部分树枝上方创建一个矩形，然后在保持猫头鹰头部可见的同时，用纯蓝色（#0000FF）填充选区。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\009\\evaluation_report_20260722_235853.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\009\\009_rubric.json"
+  },
+  {
+    "task_id": "010",
+    "instruction": "对图像应用 3 像素的高斯模糊。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\010\\evaluation_report_20260722_235908.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\010\\010_rubric.json"
+  },
+  {
+    "task_id": "011",
+    "instruction": "将当前图层的不透明度更改为 50%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\011\\evaluation_report_20260722_235922.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\011\\011_rubric.json"
+  },
+  {
+    "task_id": "012",
+    "instruction": "反相图像颜色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\012\\evaluation_report_20260722_235933.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\012\\012_rubric.json"
+  },
+  {
+    "task_id": "013",
+    "instruction": "在图像中心周围添加白色圆形晕影。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\013\\evaluation_report_20260723_130339.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\013\\013_rubric.json"
+  },
+  {
+    "task_id": "014",
+    "instruction": "将图像饱和度降低 50%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\014\\evaluation_report_20260722_235957.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\014\\014_rubric.json"
+  },
+  {
+    "task_id": "015",
+    "instruction": "将图像旋转 180 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\015\\evaluation_report_20260723_000006.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\015\\015_rubric.json"
+  },
+  {
+    "task_id": "016",
+    "instruction": "选择整个画布，并沿图像内侧边缘添加一条连续的 5 像素亮绿色（#00FF00）描边。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\016\\evaluation_report_20260723_000016.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\016\\016_rubric.json"
+  },
+  {
+    "task_id": "017",
+    "instruction": "将图像画布大小更改为 1000x800 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\017\\evaluation_report_20260723_000028.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\017\\017_rubric.json"
+  },
+  {
+    "task_id": "018",
+    "instruction": "对图像应用锐化滤镜。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\018\\evaluation_report_20260723_130349.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\018\\018_rubric.json"
+  },
+  {
+    "task_id": "019",
+    "instruction": "使用文字工具在天空靠上居中的区域添加绿色 Arial 文字“HELLO”，字号为 48 px。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\019\\evaluation_report_20260723_000056.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\019\\019_rubric.json"
+  },
+  {
+    "task_id": "020",
+    "instruction": "将图像色相调整 +30 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\020\\evaluation_report_20260723_000107.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\020\\020_rubric.json"
+  },
+  {
+    "task_id": "021",
+    "instruction": "调整图像亮度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\021\\evaluation_report_20260723_130359.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\021\\021_rubric.json"
+  },
+  {
+    "task_id": "022",
+    "instruction": "调整图像对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\022\\evaluation_report_20260723_000135.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\022\\022_rubric.json"
+  },
+  {
+    "task_id": "023",
+    "instruction": "将图像逆时针旋转 90 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\023\\evaluation_report_20260723_151241.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\023\\023_rubric.json"
+  },
+  {
+    "task_id": "024",
+    "instruction": "使用文字工具在天空靠上居中的区域添加小号白色单词“sky”，不要遮挡主要景观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\024\\evaluation_report_20260723_151253.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\024\\024_rubric.json"
+  },
+  {
+    "task_id": "025",
+    "instruction": "对图像应用一个滤镜，例如高斯模糊。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\025\\evaluation_report_20260723_000207.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\025\\025_rubric.json"
+  },
+  {
+    "task_id": "026",
+    "instruction": "应用“动感模糊”滤镜，角度为 45，距离为 20。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\026\\evaluation_report_20260723_000217.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\026\\026_rubric.json"
+  },
+  {
+    "task_id": "027",
+    "instruction": "应用“浮雕效果”滤镜，高度为 3，数量为 100%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\027\\evaluation_report_20260723_000229.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\027\\027_rubric.json"
+  },
+  {
+    "task_id": "028",
+    "instruction": "对图像应用“锐化边缘”滤镜。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\028\\evaluation_report_20260723_130432.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\028\\028_rubric.json"
+  },
+  {
+    "task_id": "029",
+    "instruction": "将图像的曝光度调整为 +0.5。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\029\\evaluation_report_20260723_000252.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\029\\029_rubric.json"
+  },
+  {
+    "task_id": "030",
+    "instruction": "调整色彩平衡，在中间调中增加 +20 的红色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\030\\evaluation_report_20260723_000306.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\030\\030_rubric.json"
+  },
+  {
+    "task_id": "031",
+    "instruction": "应用“色阶”调整，将黑场提高 10。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\031\\evaluation_report_20260723_130443.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\031\\031_rubric.json"
+  },
+  {
+    "task_id": "032",
+    "instruction": "应用“阈值”调整，色阶为 128。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\032\\evaluation_report_20260723_000332.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\032\\032_rubric.json"
+  },
+  {
+    "task_id": "033",
+    "instruction": "使用“模糊工具”柔化图像上半部分的云朵和远山，同时保持前景草地相对清晰。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\033\\evaluation_report_20260723_130457.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\033\\033_rubric.json"
+  },
+  {
+    "task_id": "034",
+    "instruction": "使用“画笔工具”在蓝天的右上区域绘制一个直径约 100 像素的纯红色圆形。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\034\\evaluation_report_20260723_151308.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\034\\034_rubric.json"
+  },
+  {
+    "task_id": "035",
+    "instruction": "应用“高斯模糊”，半径为 5 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\035\\evaluation_report_20260723_000409.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\035\\035_rubric.json"
+  },
+  {
+    "task_id": "036",
+    "instruction": "将亮度提高 20%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\036\\evaluation_report_20260723_000445.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\036\\036_rubric.json"
+  },
+  {
+    "task_id": "037",
+    "instruction": "将对比度降低 15%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\037\\evaluation_report_20260723_130520.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\037\\037_rubric.json"
+  },
+  {
+    "task_id": "038",
+    "instruction": "将图像顺时针旋转 90 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\038\\evaluation_report_20260723_000516.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\038\\038_rubric.json"
+  },
+  {
+    "task_id": "039",
+    "instruction": "将图像水平翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\039\\evaluation_report_20260723_000528.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\039\\039_rubric.json"
+  },
+  {
+    "task_id": "040",
+    "instruction": "将图像转换为灰度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\040\\evaluation_report_20260723_000538.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\040\\040_rubric.json"
+  },
+  {
+    "task_id": "041",
+    "instruction": "使用“USM 锐化”，数量 150%、半径 1、阈值 0，锐化图像。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\041\\evaluation_report_20260723_000550.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\041\\041_rubric.json"
+  },
+  {
+    "task_id": "042",
+    "instruction": "将图像去色 100%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\042\\evaluation_report_20260723_000558.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\042\\042_rubric.json"
+  },
+  {
+    "task_id": "043",
+    "instruction": "将图像大小调整为 800x600 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\043\\evaluation_report_20260723_000606.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\043\\043_rubric.json"
+  },
+  {
+    "task_id": "044",
+    "instruction": "反相图像颜色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\044\\evaluation_report_20260723_000615.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\044\\044_rubric.json"
+  },
+  {
+    "task_id": "045",
+    "instruction": "使用“色阶”在中间调中将红色通道增加 +10。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\045\\evaluation_report_20260723_130531.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\045\\045_rubric.json"
+  },
+  {
+    "task_id": "046",
+    "instruction": "将整体饱和度提高 15%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\046\\evaluation_report_20260723_130541.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\046\\046_rubric.json"
+  },
+  {
+    "task_id": "047",
+    "instruction": "应用“动感模糊”，角度为 0 度，距离为 30 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\047\\evaluation_report_20260723_000648.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\047\\047_rubric.json"
+  },
+  {
+    "task_id": "048",
+    "instruction": "将图像逆时针旋转 180 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\048\\evaluation_report_20260723_000701.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\048\\048_rubric.json"
+  },
+  {
+    "task_id": "049",
+    "instruction": "将图像转换为棕褐色调。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\049\\evaluation_report_20260723_000712.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\049\\049_rubric.json"
+  },
+  {
+    "task_id": "050",
+    "instruction": "添加“高斯杂色”效果，数量为 5%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\050\\evaluation_report_20260723_000724.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\050\\050_rubric.json"
+  },
+  {
+    "task_id": "051",
+    "instruction": "选择图像的中央部分，提高其亮度，应用高斯模糊滤镜，然后执行水平翻转。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\051\\evaluation_report_20260723_000734.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\051\\051_rubric.json"
+  },
+  {
+    "task_id": "052",
+    "instruction": "将图像裁剪为居中的正方形，应用半径为 3 像素的高斯模糊，并将亮度提高 8%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\052\\evaluation_report_20260723_151326.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\052\\052_rubric.json"
+  },
+  {
+    "task_id": "053",
+    "instruction": "将图像调整大小为 1920x1080 像素，顺时针旋转 10 度并用白色背景填充，应用 USM 锐化（数量 150%、半径 1.5、阈值 3），并将对比度提高 12%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\053\\evaluation_report_20260723_151336.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\053\\053_rubric.json"
+  },
+  {
+    "task_id": "054",
+    "instruction": "将图像转换为黑白，应用半径为 2 像素的高反差保留滤镜，将混合模式设为叠加，并将亮度降低 5%。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\054\\evaluation_report_20260723_130624.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\054\\054_rubric.json"
+  },
+  {
+    "task_id": "055",
+    "instruction": "将图像裁剪为居中的 16:9，提高饱和度 15%，并应用半径为 2 像素的高斯模糊。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\055\\evaluation_report_20260723_130635.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\055\\055_rubric.json"
+  },
+  {
+    "task_id": "056",
+    "instruction": "将图像垂直翻转，调整大小为 1600x1600 像素，应用半径为 2 的高斯模糊，并将曝光度提高 +0.5。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\056\\evaluation_report_20260723_000853.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\056\\056_rubric.json"
+  },
+  {
+    "task_id": "057",
+    "instruction": "将图像逆时针旋转 30 度并使用白色背景，应用 30°、距离 20 像素的动感模糊，将对比度提高 10%，并在中间调中给红色通道增加 +15。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\057\\evaluation_report_20260723_130654.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\057\\057_rubric.json"
+  },
+  {
+    "task_id": "058",
+    "instruction": "将图像去饱和 50%，应用 USM 锐化（数量 180%、半径 1、阈值 0），然后将图像顺时针旋转 90 度。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\058\\evaluation_report_20260723_000932.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\058\\058_rubric.json"
+  },
+  {
+    "task_id": "059",
+    "instruction": "添加 5% 的高斯杂色，降低杂色强度 10%，裁剪为 3:2 纵横比，并将亮度提高 12%。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\059\\evaluation_report_20260723_130719.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\059\\059_rubric.json"
+  },
+  {
+    "task_id": "060",
+    "instruction": "将图像逆时针旋转 15 度，应用半径为 3 像素的中间值滤镜，并将对比度降低 8%。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\060\\evaluation_report_20260723_130735.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\060\\060_rubric.json"
+  },
+  {
+    "task_id": "061",
+    "instruction": "应用 45?、距离 30 像素的动感模糊，添加 25% 杂色，转换为灰度图，然后应用 USM 锐化（数量 120%、半径 1、阈值 0）。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\061\\evaluation_report_20260723_151346.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\061\\061_rubric.json"
+  },
+  {
+    "task_id": "062",
+    "instruction": "将图像转换为灰度图，应用半径为 2 的高反差保留滤镜并将混合模式设为柔光，然后将曝光度提高 +0.4。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\062\\evaluation_report_20260723_001036.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\062\\062_rubric.json"
+  },
+  {
+    "task_id": "063",
+    "instruction": "将图像调整大小为 1024x768 像素，应用镜头校正并将扭曲设为 +8，然后降噪 10%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\063\\evaluation_report_20260723_151353.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\063\\063_rubric.json"
+  },
+  {
+    "task_id": "064",
+    "instruction": "水平翻转，将对比度提高 20%，然后使用 USM 锐化（数量 100%、半径 1、阈值 2）进行锐化。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\064\\evaluation_report_20260723_001150.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\064\\064_rubric.json"
+  },
+  {
+    "task_id": "065",
+    "instruction": "应用透视变形，使左侧高度增加 10%，将高光转换为更暖的色调，并使用 USM 锐化（数量 150%、半径 1、阈值 0）进行锐化。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\065\\evaluation_report_20260723_130819.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\065\\065_rubric.json"
+  },
+  {
+    "task_id": "066",
+    "instruction": "裁剪为居中的 2:1，顺时针旋转 30 度，应用动感模糊（角度 30°、距离 15），并去饱和 40%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\066\\evaluation_report_20260723_151401.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\066\\066_rubric.json"
+  },
+  {
+    "task_id": "067",
+    "instruction": "曝光度 +1.0 → 中间调绿色 -20 → 添加 3% 均匀单色杂色 → 锐化边缘",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\067\\evaluation_report_20260723_130837.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\067\\067_rubric.json"
+  },
+  {
+    "task_id": "068",
+    "instruction": "径向模糊（数量 15，缩放模式），饱和度 +10%，阴影添加蓝色",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\068\\evaluation_report_20260723_001250.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\068\\068_rubric.json"
+  },
+  {
+    "task_id": "069",
+    "instruction": "调整大小为 800×800，柔光辉光（通过模糊的副本实现），对比度 -5%",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\069\\evaluation_report_20260723_130843.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\069\\069_rubric.json"
+  },
+  {
+    "task_id": "070",
+    "instruction": "垂直翻转，调整色彩平衡（阴影添加青色，高光添加红色和黄色），锐化整个图像",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\070\\evaluation_report_20260723_130858.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\070\\070_rubric.json"
+  },
+  {
+    "task_id": "071",
+    "instruction": "阴影添加红色 +15，高光 +10%，添加 2% 均匀单色杂色",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\071\\evaluation_report_20260723_130913.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\071\\071_rubric.json"
+  },
+  {
+    "task_id": "072",
+    "instruction": "顺时针旋转 15°，智能锐化（数量 50%、半径 1.0px、减少杂色 10%），暖化阴影（增加红色和黄色）",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\072\\evaluation_report_20260723_130922.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\072\\072_rubric.json"
+  },
+  {
+    "task_id": "073",
+    "instruction": "将宽度缩放到 1200px（保持纵横比），锐化整个图像，中间调去饱和 30%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\073\\evaluation_report_20260723_130942.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\073\\073_rubric.json"
+  },
+  {
+    "task_id": "074",
+    "instruction": "应用适度的 HDR 色调以增加动态范围，添加 1.5% 均匀单色杂色，提高高光 +15%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\074\\evaluation_report_20260723_130955.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\074\\074_rubric.json"
+  },
+  {
+    "task_id": "075",
+    "instruction": "水平翻转，冷色分离色调（阴影为蓝色，高光为青色），给主体添加柔和的投影，对比度 +10%",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\075\\evaluation_report_20260723_131017.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\075\\075_rubric.json"
+  },
+  {
+    "task_id": "076",
+    "instruction": "裁剪为居中的正方形，在右上角添加强度为 120% 的镜头光晕，并将整体饱和度降低 20%",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\076\\evaluation_report_20260723_001448.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\076\\076_rubric.json"
+  },
+  {
+    "task_id": "077",
+    "instruction": "将图像调整为 1024×768，对背景应用角度为 0°、距离为 20 的动感模糊，并使用色彩平衡为阴影添加洋红色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\077\\evaluation_report_20260723_151410.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\077\\077_rubric.json"
+  },
+  {
+    "task_id": "078",
+    "instruction": "添加 5% 的均匀单色杂色，使用可选颜色调整将红色通道提高 30%，将图像水平翻转",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\078\\evaluation_report_20260723_001513.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\078\\078_rubric.json"
+  },
+  {
+    "task_id": "079",
+    "instruction": "将图像逆时针旋转 10 度，应用半径为 2 的高斯模糊，并将阴影提高 30%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\079\\evaluation_report_20260723_001526.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\079\\079_rubric.json"
+  },
+  {
+    "task_id": "080",
+    "instruction": "将图像裁剪为横向 5:4 比例，复制图层，应用半径为 12 的高斯模糊，将整体饱和度降低 20%，并通过增加红色和黄色来调整中间调的色彩平衡。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\080\\evaluation_report_20260723_131046.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\080\\080_rubric.json"
+  },
+  {
+    "task_id": "081",
+    "instruction": "将图像宽度调整为 1280px，水平翻转，并将整体饱和度降低 15%",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\081\\evaluation_report_20260723_131058.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\081\\081_rubric.json"
+  },
+  {
+    "task_id": "082",
+    "instruction": "将图像裁剪为 5:4 比例，将亮度提高 20%，添加 3% 的均匀单色杂色",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\082\\evaluation_report_20260723_151420.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\082\\082_rubric.json"
+  },
+  {
+    "task_id": "083",
+    "instruction": "将图像旋转 5 度，应用 USM 锐化以增强中间调，并将阴影细节提高 15%。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\083\\evaluation_report_20260723_131122.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\083\\083_rubric.json"
+  },
+  {
+    "task_id": "084",
+    "instruction": "应用半径为 3 的高斯模糊，将图层混合模式设置为“叠加”，并将图层不透明度调整为 60%",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\084\\evaluation_report_20260723_001658.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\084\\084_rubric.json"
+  },
+  {
+    "task_id": "085",
+    "instruction": "调整大小为 900×1200px，应用渐变映射将其转换为黑白，并添加 2% 的单色杂色",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\085\\evaluation_report_20260723_001713.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\085\\085_rubric.json"
+  },
+  {
+    "task_id": "086",
+    "instruction": "将画布水平翻转，在中心应用镜头光晕光照效果，并将对比度提高 15%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\086\\evaluation_report_20260723_131136.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\086\\086_rubric.json"
+  },
+  {
+    "task_id": "087",
+    "instruction": "应用颜色查找 LUT“Teal-Orange Plus Contrast”，通过镜头校正或 Camera Correction 滤镜添加暗角效果，并将高光提高 10%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\087\\evaluation_report_20260723_001755.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\087\\087_rubric.json"
+  },
+  {
+    "task_id": "088",
+    "instruction": "将画布水平翻转，将自然饱和度提高 30%，并应用智能锐化滤镜",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\088\\evaluation_report_20260723_131151.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\088\\088_rubric.json"
+  },
+  {
+    "task_id": "089",
+    "instruction": "将图像裁剪为 1:1 比例，将图层混合模式设置为“滤色”，并将整体饱和度降低 25%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\089\\evaluation_report_20260723_001822.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\089\\089_rubric.json"
+  },
+  {
+    "task_id": "090",
+    "instruction": "应用浮雕效果滤镜，高度为 2、数量为 80%，将图层不透明度设置为 85%，并将色相提高 10。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\090\\evaluation_report_20260723_131205.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\090\\090_rubric.json"
+  },
+  {
+    "task_id": "091",
+    "instruction": "在保持长宽比的情况下将图像宽度调整为 1024 px，应用半径为 5 的高斯模糊，并将对比度提高 15%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\091\\evaluation_report_20260723_131219.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\091\\091_rubric.json"
+  },
+  {
+    "task_id": "092",
+    "instruction": "将图像居中裁剪为 3:2 比例，应用角度为 45°、距离为 10 的动感模糊，并将整体饱和度提高 20%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\092\\evaluation_report_20260723_001912.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\092\\092_rubric.json"
+  },
+  {
+    "task_id": "093",
+    "instruction": "将图像顺时针旋转 15 度，复制图层并应用半径为 4 的高反差保留滤镜，将混合模式设置为“叠加”或“柔光”，并将阴影提高 10%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\093\\evaluation_report_20260723_131228.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\093\\093_rubric.json"
+  },
+  {
+    "task_id": "094",
+    "instruction": "将图像垂直翻转，在中心应用镜头光晕滤镜，并将亮度提高 10%。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\094\\evaluation_report_20260723_001943.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\094\\094_rubric.json"
+  },
+  {
+    "task_id": "095",
+    "instruction": "应用浮雕效果滤镜，高度为 3、数量为 70%，将图层不透明度设置为 80%，并将整体饱和度降低 15%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\095\\evaluation_report_20260723_131235.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\095\\095_rubric.json"
+  },
+  {
+    "task_id": "096",
+    "instruction": "将图像裁剪为 16:9 比例，应用半径为 3 的高斯模糊，并将图像水平翻转",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\096\\evaluation_report_20260723_002019.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\096\\096_rubric.json"
+  },
+  {
+    "task_id": "097",
+    "instruction": "将图像逆时针旋转 -20 度，添加 4% 的均匀单色杂色，并将对比度提高 10%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\097\\evaluation_report_20260723_002032.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\097\\097_rubric.json"
+  },
+  {
+    "task_id": "098",
+    "instruction": "将图像水平翻转，应用智能锐化，并将曝光度提高 0.8",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\098\\evaluation_report_20260723_131244.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\098\\098_rubric.json"
+  },
+  {
+    "task_id": "099",
+    "instruction": "将图像裁剪为 5:7 比例，应用半径为 4 的高斯模糊，并将阴影提高 15%",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\099\\evaluation_report_20260723_131257.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\099\\099_rubric.json"
+  },
+  {
+    "task_id": "100",
+    "instruction": "在左下角应用镜头光晕，将亮度提高 15%，并将图像顺时针旋转 90 度",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\100\\evaluation_report_20260723_151430.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\100\\100_rubric.json"
+  },
+  {
+    "task_id": "101",
+    "instruction": "通过将树叶和周围颜色转向温暖的橙色、琥珀色、红色和金黄色调，为图像赋予清晰的秋日调色，同时保留自然细节和均衡的对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\101\\evaluation_report_20260723_002122.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\101\\101_rubric.json"
+  },
+  {
+    "task_id": "102",
+    "instruction": "创建专业的青橙电影调色：将阴影和背景色调转向青色，保持皮肤和暖色高光为橙色，并增加强烈但可控的对比度且不丢失细节。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\102\\evaluation_report_20260723_002208.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\102\\102_rubric.json"
+  },
+  {
+    "task_id": "103",
+    "instruction": "创建深沉、情绪化的蓝色电影调色，将整体色调冷却至深蓝和青蓝，轻微降低曝光，降低阴影饱和度，并增强对比度，同时保留主体的重要细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\103\\evaluation_report_20260723_002246.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\103\\103_rubric.json"
+  },
+  {
+    "task_id": "104",
+    "instruction": "创建精致的暖橙电影调色，呈现浓郁的橙色皮肤和高光、较暗区域中微妙的青色平衡、自然的面部对比，以及适中的鲜艳度而不过度饱和。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\104\\evaluation_report_20260723_002259.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\104\\104_rubric.json"
+  },
+  {
+    "task_id": "105",
+    "instruction": "创建电影感的暖青调色，使皮肤和前景高光呈现温暖的琥珀橙色调，将天空和阴影转向青绿色，并增强明暗分离，同时保持结果自然。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\105\\evaluation_report_20260723_002311.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\105\\105_rubric.json"
+  },
+  {
+    "task_id": "106",
+    "instruction": "创建深色黑色主题人像调色：大幅压低背景颜色，加深阴影和对比度，保持皮肤略微偏暖且自然，并添加细微的边缘暗角而不丢失阴影细节。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\106\\evaluation_report_20260723_002327.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\106\\106_rubric.json"
+  },
+  {
+    "task_id": "107",
+    "instruction": "创建以霓虹粉、紫色和电光蓝为主的鲜艳赛博朋克调色。增强现有灯光的辉光效果，加深夜景对比度，并保持主体清晰可辨。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\107\\evaluation_report_20260723_002340.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\107\\107_rubric.json"
+  },
+  {
+    "task_id": "108",
+    "instruction": "将图像中的绿色转向更温暖的黄绿色调，适度提高对比度，保留自然肤色，并添加细微的边缘暗角以将注意力引向主体。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\108\\evaluation_report_20260723_002354.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\108\\108_rubric.json"
+  },
+  {
+    "task_id": "109",
+    "instruction": "创建浓郁且平衡的调色，具有更深的黑色、更亮的高光、更强的整体对比度，以及更饱和的环境色彩。保持人物皮肤自然且温暖，不要将其推向橙色或洋红色，并保留面部细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\109\\evaluation_report_20260723_002408.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\109\\109_rubric.json"
+  },
+  {
+    "task_id": "110",
+    "instruction": "创建浪漫而富有情绪感的婚礼调色，具有柔和温暖的皮肤和高光、略微去饱和的背景、柔和的绿色阴影，以及保留面部和织物纹理的轻柔对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\110\\evaluation_report_20260723_131343.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\110\\110_rubric.json"
+  },
+  {
+    "task_id": "111",
+    "instruction": "创建浓郁的红色主题调色，将背景树叶转向深红和绯红色，保持主体皮肤自然，轻微暖化阴影，并保留面部和服装中的清晰细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\111\\evaluation_report_20260723_002434.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\111\\111_rubric.json"
+  },
+  {
+    "task_id": "112",
+    "instruction": "创建阳光感的金色调色，在高光和中间调中加入温暖的金色，尤其覆盖主体的皮肤和周围环境。保持阴影略偏冷以形成分离感，并保留纹理且避免高亮区域过曝。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\112\\evaluation_report_20260723_131406.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\112\\112_rubric.json"
+  },
+  {
+    "task_id": "113",
+    "instruction": "为人像进行精致的金色肤色处理：将皮肤暖化为发光的蜂蜜金色调，提亮面部高光，保留自然的阴影深度和皮肤纹理，并使周围颜色保持平衡而不是统一偏黄。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\113\\evaluation_report_20260723_002501.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\113\\113_rubric.json"
+  },
+  {
+    "task_id": "114",
+    "instruction": "在拼贴中的每张照片上应用一致的电影调色：轻微降低背景饱和度，增强对比度，并保留较暖的肤色，使所有面板呈现统一的外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\114\\evaluation_report_20260723_002550.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\114\\114_rubric.json"
+  },
+  {
+    "task_id": "115",
+    "instruction": "通过降低色彩强度、以冷色调加深阴影、为高光添加细微暖意，并保留可辨识的面部细节，创建深沉而富有情绪感的电影调色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\115\\evaluation_report_20260723_131424.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\115\\115_rubric.json"
+  },
+  {
+    "task_id": "116",
+    "instruction": "将背景中所有绿色叶子的颜色改为鲜艳的紫色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\116\\evaluation_report_20260723_002615.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\116\\116_rubric.json"
+  },
+  {
+    "task_id": "117",
+    "instruction": "修复并为这张黑白人像上色，使用自然的肤色、可信的头发和服装颜色，以及柔和着色的背景元素。去除可见斑点和岁月痕迹，提升面部清晰度和明暗对比，并保留真实纹理，不要让图像看起来像人工绘制的。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\117\\evaluation_report_20260723_002628.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\117\\117_rubric.json"
+  },
+  {
+    "task_id": "118",
+    "instruction": "将图像分成三个平滑融合的调色区域，分别呈现青橙、暖秋红金和绿橙风格。使这三种处理清晰可辨，同时避免生硬或不自然的过渡。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\118\\evaluation_report_20260723_131510.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\118\\118_rubric.json"
+  },
+  {
+    "task_id": "119",
+    "instruction": "为这张黑白人像上色，呈现真实的暖肤色、棕金色头发、清晰的红唇、细微的冷色调眼妆，以及自然的服装颜色，同时保留面部细节和明暗层次。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\119\\evaluation_report_20260723_002656.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\119\\119_rubric.json"
+  },
+  {
+    "task_id": "120",
+    "instruction": "为这张海岸人像赋予褪色的情绪化调色，将场景冷却为柔和的蓝灰色，轻微压暗，降低鲜艳色彩，并增加克制的对比度，同时保留人物和景观细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\120\\evaluation_report_20260723_002710.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\120\\120_rubric.json"
+  },
+  {
+    "task_id": "121",
+    "instruction": "为人像赋予明亮的芒果灵感调色，呈现温暖的黄橙色服装和皮肤高光、浅淡的奶油色背景、柔化的对比度，以及干净通透的收尾，同时保持肤色自然。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\121\\evaluation_report_20260723_002721.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\121\\121_rubric.json"
+  },
+  {
+    "task_id": "122",
+    "instruction": "让背景中的绿色看起来更茂盛、更鲜艳，同时保持主体的肤色和服装颜色自然。维持真实的对比度并避免过度饱和。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\122\\evaluation_report_20260723_002731.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\122\\122_rubric.json"
+  },
+  {
+    "task_id": "123",
+    "instruction": "创建深沉、情绪化的棕色调色，将场景转向深巧克力色和柔和琥珀色调，降低整体亮度，增强阴影深度，并保留受控的高光和可辨识的主体细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\123\\evaluation_report_20260723_002744.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\123\\123_rubric.json"
+  },
+  {
+    "task_id": "124",
+    "instruction": "创建接近纯黑的情绪化效果，压暗背景，加深阴影，降低高光，并轻微降低非肤色的饱和度，同时保持主体可见，具有自然肤色和阴影细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\124\\evaluation_report_20260723_002831.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\124\\124_rubric.json"
+  },
+  {
+    "task_id": "125",
+    "instruction": "赋予图像温暖的电影感外观，带有琥珀色高光、微暖的肤色和中间调、略偏冷或中性的阴影、更深的对比度，以及克制的饱和度，同时保留高光和阴影细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\125\\evaluation_report_20260723_002843.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\125\\125_rubric.json"
+  },
+  {
+    "task_id": "126",
+    "instruction": "创建柔和的复古婚礼调色：高光轻柔褪色、对比度降低、呈现温暖的米色棕色调，并略微降低饱和度。保留新娘面部和婚纱的细节，避免结果过于偏黄。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\126\\evaluation_report_20260723_002858.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\126\\126_rubric.json"
+  },
+  {
+    "task_id": "127",
+    "instruction": "创建热带橙青调色：水面和背景色调呈深水绿色，皮肤和高光呈温暖柔和的橙色，并在冷阴影与暖色区域之间形成清晰的电影感分离，同时避免过度饱和。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\127\\evaluation_report_20260723_002909.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\127\\127_rubric.json"
+  },
+  {
+    "task_id": "128",
+    "instruction": "在高光、中间调和阴影中创建浓郁的巧克力棕电影感调色，同时保持肤色自然。使用温暖且精致的对比度，避免颜色剪切或过度饱和。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\128\\evaluation_report_20260723_002919.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\128\\128_rubric.json"
+  },
+  {
+    "task_id": "129",
+    "instruction": "创建红青人像调色：将红色上衣调整为更浓郁的暖红橙色，在较冷的阴影和背景区域中引入青绿色，并在保留自然肤色的同时增强色彩分离。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\129\\evaluation_report_20260723_002931.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\129\\129_rubric.json"
+  },
+  {
+    "task_id": "130",
+    "instruction": "创建梦幻霓虹人像调色：加入鲜艳的青色和粉色光效、增强对比度、保持主体细节清晰，并在现有灯光周围营造柔和发光的光晕，同时保持肤色自然。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\130\\evaluation_report_20260723_002945.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\130\\130_rubric.json"
+  },
+  {
+    "task_id": "131",
+    "instruction": "通过去除不需要的偏色、平衡白色和灰色区域、提高色调准确性并增强色彩丰富度且不过度饱和，将图像校正为中性、鲜明的外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\131\\evaluation_report_20260723_002958.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\131\\131_rubric.json"
+  },
+  {
+    "task_id": "132",
+    "instruction": "创建明亮的金色调色：将高光和中间调加暖至浓郁金色，保持阴影略深且更中性以形成分离，并保留自然肤色和纹理，同时避免明亮区域过曝。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\132\\evaluation_report_20260723_003012.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\132\\132_rubric.json"
+  },
+  {
+    "task_id": "133",
+    "instruction": "创建橙灰调色：将主体和高光加暖偏向橙色，同时将背景和较冷区域压低并偏向中性灰，保持清晰对比和自然细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\133\\evaluation_report_20260723_003024.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\133\\133_rubric.json"
+  },
+  {
+    "task_id": "134",
+    "instruction": "创建柔和的粉彩婚礼风格：明亮奶油白、柔和的腮红粉与桃色调、提亮阴影、低到中等对比度，并保留皮肤、头发和婚礼服装中的细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\134\\evaluation_report_20260723_003037.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\134\\134_rubric.json"
+  },
+  {
+    "task_id": "135",
+    "instruction": "创建精致的蓝金调色：阴影和背景色调偏冷蓝，高光和皮肤偏暖金色，具有强烈的电影感分离，并通过受控对比度保留细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\135\\evaluation_report_20260723_003051.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\135\\135_rubric.json"
+  },
+  {
+    "task_id": "136",
+    "instruction": "创建橙青电影感调色：皮肤和高光呈温暖橙色，阴影和背景色调呈青蓝色，并保持平衡的饱和度，使主体自然且分离清晰。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\136\\evaluation_report_20260723_003102.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\136\\136_rubric.json"
+  },
+  {
+    "task_id": "137",
+    "instruction": "创建青黄调色：将阴影和背景色调偏向青色，同时将高光和突出的主体区域加暖至黄金币，保留自然细节和平衡的对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\137\\evaluation_report_20260723_003118.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\137\\137_rubric.json"
+  },
+  {
+    "task_id": "138",
+    "instruction": "创建浓郁的巧克力色调色：温暖的棕色阴影、轻柔加暖的中间调、克制的高光，以及自然的肤色。保持成片精致，并避免压死暗部细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\138\\evaluation_report_20260723_003132.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\138\\138_rubric.json"
+  },
+  {
+    "task_id": "139",
+    "instruction": "创建自然灵感的人像调色：绿色浓郁但真实，阴影呈泥土棕色，肤色温暖自然，并采用中等对比度，使主体与背景保持区分。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\139\\evaluation_report_20260723_003143.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\139\\139_rubric.json"
+  },
+  {
+    "task_id": "140",
+    "instruction": "创建浪漫婚礼调色：柔和温暖的肤色和高光、轻柔降低饱和度的背景颜色，以及主体身后平滑的圆形散景灯光。保留面部和服装细节。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\140\\evaluation_report_20260723_003155.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\140\\140_rubric.json"
+  },
+  {
+    "task_id": "141",
+    "instruction": "创建棕白调色：温暖的棕色阴影和中间调、干净的奶油白高光、克制的饱和度，以及柔和精致的对比度，同时保留重要纹理。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\141\\evaluation_report_20260723_003210.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\141\\141_rubric.json"
+  },
+  {
+    "task_id": "142",
+    "instruction": "创建青橙电影感调色：阴影和背景色调呈青蓝色，高光和皮肤呈温暖橙色，并具有强烈但自然的色彩分离。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\142\\evaluation_report_20260723_003222.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\142\\142_rubric.json"
+  },
+  {
+    "task_id": "143",
+    "instruction": "创建平衡的青橙调色：青色阴影和环境色调、温暖的橙色皮肤和高光、中等电影感对比度，并且不过度饱和。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\143\\evaluation_report_20260723_003238.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\143\\143_rubric.json"
+  },
+  {
+    "task_id": "144",
+    "instruction": "创建电影感调色：更深的冷色阴影、微暖的高光、更强的明暗对比、受控的饱和度，以及清晰的主体细节，同时避免黑场或白场剪切。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\144\\evaluation_report_20260723_131532.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\144\\144_rubric.json"
+  },
+  {
+    "task_id": "145",
+    "instruction": "将背景转换为黑白，同时保持主体为彩色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\145\\evaluation_report_20260723_131542.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\145\\145_rubric.json"
+  },
+  {
+    "task_id": "146",
+    "instruction": "创建橙黑调色：将主体和关键高光偏移为暖橙色，同时将背景和阴影压暗至接近黑色。保持主体清晰可辨，并保留暗部区域的纹理。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\146\\evaluation_report_20260723_003313.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\146\\146_rubric.json"
+  },
+  {
+    "task_id": "147",
+    "instruction": "创建干净专业的白色主题调色：明亮中性的白色、轻柔提亮的阴影、低色彩污染、自然肤色，以及通透精致的外观，同时避免高光溢出。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\147\\evaluation_report_20260723_003326.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\147\\147_rubric.json"
+  },
+  {
+    "task_id": "148",
+    "instruction": "在人像周围添加多个轻柔模糊、带有发光效果的心形散景灯光，通过变化它们的大小和亮度来营造纵深感。保持人物的面部和身体无遮挡且清晰，并让这些心形与现有光线和背景自然融合。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\148\\evaluation_report_20260723_131555.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\148\\148_rubric.json"
+  },
+  {
+    "task_id": "149",
+    "instruction": "将图像转换为具有可见颗粒感的戏剧性黑白效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\149\\evaluation_report_20260723_003349.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\149\\149_rubric.json"
+  },
+  {
+    "task_id": "150",
+    "instruction": "创建复古 Tumblr 风格调色：柔和褪色的对比度、低饱和色彩、温暖的米色高光、略微偏冷且提亮的阴影，以及细腻的怀旧质感，同时保留主体和构图。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\150\\evaluation_report_20260723_003402.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\150\\150_rubric.json"
+  },
+  {
+    "task_id": "151",
+    "instruction": "将图像垂直翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\151\\evaluation_report_20260723_003417.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\151\\151_rubric.json"
+  },
+  {
+    "task_id": "152",
+    "instruction": "将图像裁剪为以画布中心为中心的正方形。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\152\\evaluation_report_20260723_003435.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\152\\152_rubric.json"
+  },
+  {
+    "task_id": "153",
+    "instruction": "应用马赛克滤镜，单元格大小设为 10 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\153\\evaluation_report_20260723_131619.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\153\\153_rubric.json"
+  },
+  {
+    "task_id": "154",
+    "instruction": "将图像转换为灰度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\154\\evaluation_report_20260723_003501.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\154\\154_rubric.json"
+  },
+  {
+    "task_id": "155",
+    "instruction": "将图像亮度提高 60%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\155\\evaluation_report_20260723_003515.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\155\\155_rubric.json"
+  },
+  {
+    "task_id": "156",
+    "instruction": "将图像顺时针旋转 90 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\156\\evaluation_report_20260723_003532.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\156\\156_rubric.json"
+  },
+  {
+    "task_id": "157",
+    "instruction": "应用动感模糊滤镜，角度为 45 度，距离为 20 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\157\\evaluation_report_20260723_131634.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\157\\157_rubric.json"
+  },
+  {
+    "task_id": "158",
+    "instruction": "将画布大小更改为 1600x1600 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\158\\evaluation_report_20260723_003601.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\158\\158_rubric.json"
+  },
+  {
+    "task_id": "159",
+    "instruction": "使用色彩平衡为中间调添加更多红色调。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\159\\evaluation_report_20260723_003613.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\159\\159_rubric.json"
+  },
+  {
+    "task_id": "160",
+    "instruction": "将图像饱和度降低 50%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\160\\evaluation_report_20260723_003627.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\160\\160_rubric.json"
+  },
+  {
+    "task_id": "161",
+    "instruction": "提高图像的对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\161\\evaluation_report_20260723_131652.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\161\\161_rubric.json"
+  },
+  {
+    "task_id": "162",
+    "instruction": "应用色调分离调整，将色阶数量减少到 4。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\162\\evaluation_report_20260723_003701.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\162\\162_rubric.json"
+  },
+  {
+    "task_id": "163",
+    "instruction": "添加一个黑色的文本图层，内容为 'Hello'。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\163\\evaluation_report_20260723_003711.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\163\\163_rubric.json"
+  },
+  {
+    "task_id": "164",
+    "instruction": "对图像应用高斯模糊，半径为 5 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\164\\evaluation_report_20260723_131709.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\164\\164_rubric.json"
+  },
+  {
+    "task_id": "165",
+    "instruction": "将顶层的不透明度设为 50%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\165\\evaluation_report_20260723_003743.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\165\\165_rubric.json"
+  },
+  {
+    "task_id": "166",
+    "instruction": "应用 USM 锐化滤镜来锐化图像。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\166\\evaluation_report_20260723_131738.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\166\\166_rubric.json"
+  },
+  {
+    "task_id": "167",
+    "instruction": "将图像大小调整为 1024x768 像素。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\167\\evaluation_report_20260723_003811.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\167\\167_rubric.json"
+  },
+  {
+    "task_id": "168",
+    "instruction": "使用黑白调整将图像转换为黑白。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\168\\evaluation_report_20260723_003823.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\168\\168_rubric.json"
+  },
+  {
+    "task_id": "169",
+    "instruction": "调整色阶以改善图像对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\169\\evaluation_report_20260723_003837.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\169\\169_rubric.json"
+  },
+  {
+    "task_id": "170",
+    "instruction": "应用曲线调整，创建 S 曲线以获得更好的对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\170\\evaluation_report_20260723_003851.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\170\\170_rubric.json"
+  },
+  {
+    "task_id": "171",
+    "instruction": "调整色相/饱和度，使图像更加鲜艳。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\171\\evaluation_report_20260723_003904.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\171\\171_rubric.json"
+  },
+  {
+    "task_id": "172",
+    "instruction": "使用阴影/高光调整来恢复暗部区域的细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\172\\evaluation_report_20260723_003917.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\172\\172_rubric.json"
+  },
+  {
+    "task_id": "173",
+    "instruction": "反相图像颜色以创建负片效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\173\\evaluation_report_20260723_003932.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\173\\173_rubric.json"
+  },
+  {
+    "task_id": "174",
+    "instruction": "应用照片滤镜中的暖色滤镜来增强图像效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\174\\evaluation_report_20260723_003945.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\174\\174_rubric.json"
+  },
+  {
+    "task_id": "175",
+    "instruction": "使用通道混合器创建棕褐色调效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\175\\evaluation_report_20260723_004000.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\175\\175_rubric.json"
+  },
+  {
+    "task_id": "176",
+    "instruction": "应用阈值调整，创建高对比度黑白效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\176\\evaluation_report_20260723_004015.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\176\\176_rubric.json"
+  },
+  {
+    "task_id": "177",
+    "instruction": "裁剪图像左上角 200x200 像素的区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\177\\evaluation_report_20260723_004026.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\177\\177_rubric.json"
+  },
+  {
+    "task_id": "178",
+    "instruction": "为图像添加宽度为 5 像素的黑色描边效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\178\\evaluation_report_20260723_004041.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\178\\178_rubric.json"
+  },
+  {
+    "task_id": "179",
+    "instruction": "添加偏移量为 100 像素、颜色为灰色的投影效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\179\\evaluation_report_20260723_004105.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\179\\179_rubric.json"
+  },
+  {
+    "task_id": "180",
+    "instruction": "对整个图像应用棕色渐变映射。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\180\\evaluation_report_20260723_004120.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\180\\180_rubric.json"
+  },
+  {
+    "task_id": "181",
+    "instruction": "在图像左侧添加竖排文本“Sample”。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\181\\evaluation_report_20260723_004134.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\181\\181_rubric.json"
+  },
+  {
+    "task_id": "182",
+    "instruction": "在右上角添加圆角矩形选区并填充为蓝色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\182\\evaluation_report_20260723_004147.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\182\\182_rubric.json"
+  },
+  {
+    "task_id": "183",
+    "instruction": "在图像底部添加渐变蒙版。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\183\\evaluation_report_20260723_004159.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\183\\183_rubric.json"
+  },
+  {
+    "task_id": "184",
+    "instruction": "锐化整个图像。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\184\\evaluation_report_20260723_131802.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\184\\184_rubric.json"
+  },
+  {
+    "task_id": "185",
+    "instruction": "在图像左下角添加一个绿色椭圆形状。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\185\\evaluation_report_20260723_004253.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\185\\185_rubric.json"
+  },
+  {
+    "task_id": "186",
+    "instruction": "为整个图像添加杂色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\186\\evaluation_report_20260723_004307.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\186\\186_rubric.json"
+  },
+  {
+    "task_id": "187",
+    "instruction": "在图像右侧添加垂直渐变填充。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\187\\evaluation_report_20260723_004321.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\187\\187_rubric.json"
+  },
+  {
+    "task_id": "188",
+    "instruction": "在图像顶部添加一个橙色矩形形状。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\188\\evaluation_report_20260723_004331.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\188\\188_rubric.json"
+  },
+  {
+    "task_id": "189",
+    "instruction": "对整个图像应用棕褐色滤镜。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\189\\evaluation_report_20260723_151443.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\189\\189_rubric.json"
+  },
+  {
+    "task_id": "190",
+    "instruction": "对整个图像应用水彩效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\190\\evaluation_report_20260723_004356.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\190\\190_rubric.json"
+  },
+  {
+    "task_id": "191",
+    "instruction": "对整个图像应用高反差保留滤镜。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\191\\evaluation_report_20260723_004409.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\191\\191_rubric.json"
+  },
+  {
+    "task_id": "192",
+    "instruction": "在图像底部添加白色文本“Hello World”。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\192\\evaluation_report_20260723_004422.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\192\\192_rubric.json"
+  },
+  {
+    "task_id": "193",
+    "instruction": "将整个图像垂直翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\193\\evaluation_report_20260723_004449.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\193\\193_rubric.json"
+  },
+  {
+    "task_id": "194",
+    "instruction": "在图像右下角添加一个蓝色圆形形状。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\194\\evaluation_report_20260723_004500.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\194\\194_rubric.json"
+  },
+  {
+    "task_id": "195",
+    "instruction": "对整个图像应用棕色照片滤镜。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\195\\evaluation_report_20260723_131830.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\195\\195_rubric.json"
+  },
+  {
+    "task_id": "196",
+    "instruction": "在图像左侧添加垂直渐变蒙版。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\196\\evaluation_report_20260723_004557.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\196\\196_rubric.json"
+  },
+  {
+    "task_id": "197",
+    "instruction": "对整个图像应用高斯模糊。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\197\\evaluation_report_20260723_004610.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\197\\197_rubric.json"
+  },
+  {
+    "task_id": "198",
+    "instruction": "在图像顶部添加一条红色水平线。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\198\\evaluation_report_20260723_004625.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\198\\198_rubric.json"
+  },
+  {
+    "task_id": "199",
+    "instruction": "使用亮度/对比度调整提高整个图像的亮度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\199\\evaluation_report_20260723_131843.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\199\\199_rubric.json"
+  },
+  {
+    "task_id": "200",
+    "instruction": "在图像右下角添加一个紫色三角形形状。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\200\\evaluation_report_20260723_004652.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\200\\200_rubric.json"
+  },
+  {
+    "task_id": "201",
+    "instruction": "使图像左侧更明亮，并添加一种从上到下逐渐淡出的柔和模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\201\\evaluation_report_20260723_004712.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\201\\201_rubric.json"
+  },
+  {
+    "task_id": "202",
+    "instruction": "将图像中央制作成正方形版本，使其更具戏剧性，赋予其复古棕色色调，并在其周围添加黑色边框。",
+    "criteria_count": 4,
+    "report_source": "E:\\PSBench\\rubric_calibration\\202\\evaluation_report_20260723_131905.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\202\\202_rubric.json"
+  },
+  {
+    "task_id": "203",
+    "instruction": "将图像中央的圆形区域变为黑白，进行柔和模糊，并在其周围添加发光描边。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\203\\evaluation_report_20260723_004824.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\203\\203_rubric.json"
+  },
+  {
+    "task_id": "204",
+    "instruction": "将图像转换为纯黑白，在右上角添加一个红色装饰元素，并使整体略微模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\204\\evaluation_report_20260723_131922.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\204\\204_rubric.json"
+  },
+  {
+    "task_id": "205",
+    "instruction": "将图像变为黑白，但保留中央区域的原始颜色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\205\\evaluation_report_20260723_004855.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\205\\205_rubric.json"
+  },
+  {
+    "task_id": "206",
+    "instruction": "为图像赋予复古棕色色调，在中央添加一个紫色圆角框，并用阴影让它看起来像是漂浮着。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\206\\evaluation_report_20260723_131936.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\206\\206_rubric.json"
+  },
+  {
+    "task_id": "207",
+    "instruction": "制作从上到下的渐隐效果，添加一个朝底部逐渐增强的运动模糊，并让中央区域更清晰锐利。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\207\\evaluation_report_20260723_131951.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\207\\207_rubric.json"
+  },
+  {
+    "task_id": "208",
+    "instruction": "在图像下半部分添加半透明白色背景，在其上添加黑色文字，并让文字呈现漂浮效果。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\208\\evaluation_report_20260723_132007.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\208\\208_rubric.json"
+  },
+  {
+    "task_id": "209",
+    "instruction": "任选一个你喜欢的区域，将其压暗，为其添加一些纹理，然后再将其清理干净。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\209\\evaluation_report_20260723_132041.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\209\\209_rubric.json"
+  },
+  {
+    "task_id": "210",
+    "instruction": "校正任何图像畸变，创建一个从中心扩散开的模糊效果，并增强所有颜色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\210\\evaluation_report_20260723_151456.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\210\\210_rubric.json"
+  },
+  {
+    "task_id": "211",
+    "instruction": "让图像上方三分之一区域带有更温暖的棕色色调，添加从左到右的渐隐效果，并为该区域添加柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\211\\evaluation_report_20260723_132120.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\211\\211_rubric.json"
+  },
+  {
+    "task_id": "212",
+    "instruction": "将图像裁成正方形，转为黑白，在其周围添加红色描边，并赋予其轻微的颗粒纹理。",
+    "criteria_count": 4,
+    "report_source": "E:\\PSBench\\rubric_calibration\\212\\evaluation_report_20260723_005058.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\212\\212_rubric.json"
+  },
+  {
+    "task_id": "213",
+    "instruction": "为图像赋予复古棕色色调，在左下角添加一个绿色椭圆形，并用阴影让它看起来像是漂浮着。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\213\\evaluation_report_20260723_132136.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\213\\213_rubric.json"
+  },
+  {
+    "task_id": "214",
+    "instruction": "使图像更明亮，转换为纯黑白，并在右上角添加一个半透明蓝色圆角框。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\214\\evaluation_report_20260723_005128.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\214\\214_rubric.json"
+  },
+  {
+    "task_id": "215",
+    "instruction": "为图像添加水彩画效果，在左侧添加纵向排列的黑色文字，并让细节更加突出。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\215\\evaluation_report_20260723_132149.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\215\\215_rubric.json"
+  },
+  {
+    "task_id": "216",
+    "instruction": "将图像左右镜像，赋予其棕色色调，添加白色背景，并使细节更清晰锐利。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\216\\evaluation_report_20260723_151508.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\216\\216_rubric.json"
+  },
+  {
+    "task_id": "217",
+    "instruction": "将图像减少为4个分明的颜色层级，在右侧添加渐隐效果，并为整张图像添加运动模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\217\\evaluation_report_20260723_132222.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\217\\217_rubric.json"
+  },
+  {
+    "task_id": "218",
+    "instruction": "使用颜色通道为图像赋予复古棕色色调，在左侧添加渐隐效果，并增强对比度。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\218\\evaluation_report_20260723_160158.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\218\\218_rubric.json"
+  },
+  {
+    "task_id": "219",
+    "instruction": "使所有颜色更加鲜艳明亮，在右下角添加一个黑色圆角框，并用阴影让它看起来像是漂浮着。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\219\\evaluation_report_20260723_132346.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\219\\219_rubric.json"
+  },
+  {
+    "task_id": "220",
+    "instruction": "反相图像中的所有颜色，在下半部分添加白色文字，并使整体略微模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\220\\evaluation_report_20260723_005415.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\220\\220_rubric.json"
+  },
+  {
+    "task_id": "221",
+    "instruction": "将图像分解为小方块，从中心添加圆形渐隐效果，并对该区域添加运动模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\221\\evaluation_report_20260723_132400.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\221\\221_rubric.json"
+  },
+  {
+    "task_id": "222",
+    "instruction": "将图像向右旋转90度，赋予其复古棕色色调，为整张图像添加颗粒感，然后再将其平滑处理。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\222\\evaluation_report_20260723_151549.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\222\\222_rubric.json"
+  },
+  {
+    "task_id": "223",
+    "instruction": "将图像转换为纯黑白，添加从左到右的渐隐效果，并为该区域添加镜头模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\223\\evaluation_report_20260723_132441.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\223\\223_rubric.json"
+  },
+  {
+    "task_id": "224",
+    "instruction": "为图像赋予棕色色调，聚焦中央的圆形区域，并制作一个从该区域向外辐射的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\224\\evaluation_report_20260723_005529.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\224\\224_rubric.json"
+  },
+  {
+    "task_id": "225",
+    "instruction": "将图像减少为6个分明的颜色层级，聚焦中央的矩形区域，并让该区域呈现柔和模糊。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\225\\evaluation_report_20260723_132456.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\225\\225_rubric.json"
+  },
+  {
+    "task_id": "226",
+    "instruction": "为图像添加水彩画效果，聚焦主体，并使该区域更亮。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\226\\evaluation_report_20260723_132508.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\226\\226_rubric.json"
+  },
+  {
+    "task_id": "227",
+    "instruction": "使用颜色通道为图像添加复古棕色色调，在右半部分添加淡化效果，并使该区域的颜色更鲜艳。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\227\\evaluation_report_20260723_151602.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\227\\227_rubric.json"
+  },
+  {
+    "task_id": "228",
+    "instruction": "使所有颜色更加鲜艳明亮，聚焦中央的圆形区域，并平滑该区域中的任何颗粒感。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\228\\evaluation_report_20260723_132539.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\228\\228_rubric.json"
+  },
+  {
+    "task_id": "229",
+    "instruction": "反相图像中的所有颜色，聚焦左侧的矩形区域，并使该区域的细节更清晰。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\229\\evaluation_report_20260723_132554.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\229\\229_rubric.json"
+  },
+  {
+    "task_id": "230",
+    "instruction": "为图像添加蓝色色调，聚焦背景区域，并使该区域变为黑白。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\230\\evaluation_report_20260723_132606.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\230\\230_rubric.json"
+  },
+  {
+    "task_id": "231",
+    "instruction": "为整张图像添加颗粒感，聚焦右上角的矩形区域，并使该区域更暗。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\231\\evaluation_report_20260723_005854.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\231\\231_rubric.json"
+  },
+  {
+    "task_id": "232",
+    "instruction": "使图像更亮，聚焦中央的圆形区域，并使该区域呈现柔和模糊。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\232\\evaluation_report_20260723_132620.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\232\\232_rubric.json"
+  },
+  {
+    "task_id": "233",
+    "instruction": "降低所有颜色的鲜艳度，聚焦主体，并通过增强对比度使该区域更具戏剧性。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\233\\evaluation_report_20260723_005928.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\233\\233_rubric.json"
+  },
+  {
+    "task_id": "234",
+    "instruction": "通过增强对比度使图像更具戏剧性，聚焦左上角的矩形区域，并使该区域的颜色更鲜艳。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\234\\evaluation_report_20260723_132640.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\234\\234_rubric.json"
+  },
+  {
+    "task_id": "235",
+    "instruction": "将图像转换为黑白，聚焦中央的圆形区域，并平滑该区域中的任何颗粒感。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\235\\evaluation_report_20260723_132656.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\235\\235_rubric.json"
+  },
+  {
+    "task_id": "236",
+    "instruction": "将图像减少为8个不同的颜色级别，从中心添加圆形淡化效果，并为该区域添加镜头模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\236\\evaluation_report_20260723_132709.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\236\\236_rubric.json"
+  },
+  {
+    "task_id": "237",
+    "instruction": "为图像添加水彩画效果，复制图层，并以50%不透明度使用“叠加”模式与原图混合。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\237\\evaluation_report_20260723_010038.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\237\\237_rubric.json"
+  },
+  {
+    "task_id": "238",
+    "instruction": "为图像添加复古棕色色调，在上半部分从左到右添加淡化效果，并使该区域更亮。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\238\\evaluation_report_20260723_132729.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\238\\238_rubric.json"
+  },
+  {
+    "task_id": "239",
+    "instruction": "使图像变暗，聚焦背景区域，并为该区域添加颗粒感。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\239\\evaluation_report_20260723_010114.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\239\\239_rubric.json"
+  },
+  {
+    "task_id": "240",
+    "instruction": "将图像转换为纯黑白，然后通过增强对比度使右下角区域更具戏剧性。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\240\\evaluation_report_20260723_010128.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\240\\240_rubric.json"
+  },
+  {
+    "task_id": "241",
+    "instruction": "为图像添加蓝色配色，聚焦左上角的圆形区域，并降低该区域颜色的鲜艳度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\241\\evaluation_report_20260723_132746.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\241\\241_rubric.json"
+  },
+  {
+    "task_id": "242",
+    "instruction": "为图像添加绿色色调，聚焦中央的矩形区域，并制作从该区域向外辐射的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\242\\evaluation_report_20260723_010205.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\242\\242_rubric.json"
+  },
+  {
+    "task_id": "243",
+    "instruction": "使所有颜色更加鲜艳明亮，聚焦主体，并使该区域更亮。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\243\\evaluation_report_20260723_010219.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\243\\243_rubric.json"
+  },
+  {
+    "task_id": "244",
+    "instruction": "将图像分解为较大的方块，仅保留右半部分，并通过增强对比度使该区域更具戏剧性。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\244\\evaluation_report_20260723_010251.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\244\\244_rubric.json"
+  },
+  {
+    "task_id": "245",
+    "instruction": "通过柔和对比度使图像戏剧性减弱，聚焦中央的圆形区域，并平滑该区域中的任何颗粒感。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\245\\evaluation_report_20260723_132826.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\245\\245_rubric.json"
+  },
+  {
+    "task_id": "246",
+    "instruction": "将图像减少为10个不同的颜色级别，聚焦右下角的矩形区域，并使该区域呈现柔和模糊。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\246\\evaluation_report_20260723_132842.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\246\\246_rubric.json"
+  },
+  {
+    "task_id": "247",
+    "instruction": "为图像添加水彩画效果，聚焦主体，并使该区域更暗。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\247\\evaluation_report_20260723_132859.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\247\\247_rubric.json"
+  },
+  {
+    "task_id": "248",
+    "instruction": "使图像更亮，聚焦左下角的圆形区域，并使该区域的颜色更鲜艳。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\248\\evaluation_report_20260723_133128.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\248\\248_rubric.json"
+  },
+  {
+    "task_id": "249",
+    "instruction": "为图像添加复古棕色色调，仅保留中心使其变为正方形，并为结果添加镜头模糊。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\249\\evaluation_report_20260723_151615.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\249\\249_rubric.json"
+  },
+  {
+    "task_id": "250",
+    "instruction": "将图像转换为纯黑白，复制图层，并以60%不透明度使用“正片叠底”模式与原图混合。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\250\\evaluation_report_20260723_133154.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\250\\250_rubric.json"
+  },
+  {
+    "task_id": "251",
+    "instruction": "通过在袋鼠的轮廓周围添加温暖的金橙色光晕，使袋鼠成为发光的视觉焦点。沿着身体添加更明亮的边缘光，并让柔和的光线溢散到附近黑暗的环境中，同时保持动物清晰可辨，夜晚背景低调 subdued。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\251\\evaluation_report_20260723_010444.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\251\\251_rubric.json"
+  },
+  {
+    "task_id": "252",
+    "instruction": "用鲜艳的粉紫红色霓虹灯勾勒建筑现有的建筑线条，并给杯子添加与之匹配的发光光晕。包含明亮的核心和柔和的彩色光晕，同时让人物在黑暗背景下保持清晰可辨。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\252\\evaluation_report_20260723_133202.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\252\\252_rubric.json"
+  },
+  {
+    "task_id": "253",
+    "instruction": "在图像中心附近添加一个明亮的红色社交媒体通知符号，在一个圆角红色方形内显示白色心形和数字 '1'。给它添加强烈的发光光晕和反射的红光，同时保持人物和黑暗背景可见。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\253\\evaluation_report_20260723_010506.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\253\\253_rubric.json"
+  },
+  {
+    "task_id": "254",
+    "instruction": "将驼鹿的鹿角变成温暖的金色光源，具有明亮的奶油色核心、橙色外发光，以及柔和地蔓延到头部和附近黑暗背景上的照明。保持鹿角形状清晰明确。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\254\\evaluation_report_20260723_010516.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\254\\254_rubric.json"
+  },
+  {
+    "task_id": "255",
+    "instruction": "用柔和的氛围光晕增强每一个可见光源，使用明亮的中心并让其平滑地淡入周围的黑暗中。保留灯光的原始位置，并避免遮挡附近场景细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\255\\evaluation_report_20260723_010527.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\255\\255_rubric.json"
+  },
+  {
+    "task_id": "256",
+    "instruction": "用大量暖白色串灯缠绕两棵树，并让灯串沿着它们的树干和树枝分布。给每个灯泡添加一个小而明亮的核心和柔和的金色光晕，平衡两棵树上的密度，并保留夜间环境。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\256\\evaluation_report_20260723_010539.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\256\\256_rubric.json"
+  },
+  {
+    "task_id": "257",
+    "instruction": "让地球仪模型看起来像是内部发光，具有明亮的青蓝色核心、发光的地理轮廓，以及围绕其边缘的柔和蓝色光晕。保留球体形态、底座和周围黑暗环境。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\257\\evaluation_report_20260723_151625.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\257\\257_rubric.json"
+  },
+  {
+    "task_id": "258",
+    "instruction": "将场景大体转换为黑白，同时让花朵发出鲜艳明亮的光辉。保持花瓣形状清晰可辨，具有明亮中心、柔和光晕，以及在单色环境中的细微光线溢散。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\258\\evaluation_report_20260723_010600.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\258\\258_rubric.json"
+  },
+  {
+    "task_id": "259",
+    "instruction": "在人物周围添加一个干净的电蓝色三角形霓虹边框。使用明亮的蓝白色线条核心、柔和的青色光晕和逼真的光线溢散，同时让人物在三角形内部和前方都清晰可见。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\259\\evaluation_report_20260723_010614.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\259\\259_rubric.json"
+  },
+  {
+    "task_id": "260",
+    "instruction": "将熊猫场景变成一个充满魔幻感的夜景构图，包含布满星星的天空、一轮巨大发光的月亮、背景中的深色森林剪影，以及左下角前景中的装饰性树叶。让熊猫爪子中的竹子和选定的树边缘发出温暖光芒，同时保持熊猫清晰可见。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\260\\evaluation_report_20260723_133220.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\260\\260_rubric.json"
+  },
+  {
+    "task_id": "261",
+    "instruction": "将白天的街道转换为可信的夜景，具有深蓝色天空和更暗的建筑。让窗户和路灯发出温暖的黄橙色光芒，添加柔和光晕和局部光线溢散，并保留足够的阴影细节以辨认建筑。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\261\\evaluation_report_20260723_010638.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\261\\261_rubric.json"
+  },
+  {
+    "task_id": "262",
+    "instruction": "让嫩芽的叶子看起来像在发出绿色光线，具有更明亮的黄绿色叶脉和边缘、围绕叶子的柔和绿色光晕，以及对附近土壤或背景的细微照明。保留自然的叶片形状。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\262\\evaluation_report_20260723_151632.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\262\\262_rubric.json"
+  },
+  {
+    "task_id": "263",
+    "instruction": "让油灯看起来像是正在点亮，具有明亮温暖的火焰或光源中心、灯内的金橙色照明，以及向周围黑暗中扩散的柔和光晕。保留灯的金属和玻璃细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\263\\evaluation_report_20260723_010700.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\263\\263_rubric.json"
+  },
+  {
+    "task_id": "264",
+    "instruction": "通过去除明显瑕疵、不均匀斑块和分散注意力的痕迹来修饰人物皮肤，并轻柔地平滑粗糙纹理。保留毛孔、面部轮廓、眼睛、眉毛、嘴唇和其他识别性特征，使结果保持自然。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\264\\evaluation_report_20260723_010709.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\264\\264_rubric.json"
+  },
+  {
+    "task_id": "265",
+    "instruction": "美化这张人像，使肤色更干净、更均匀，淡化瑕疵和眼下暗沉，微妙地提亮面部高光，并呈现健康气色。保留自然毛孔和面部结构，避免塑料感或过度磨皮的外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\265\\evaluation_report_20260723_010719.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\265\\265_rubric.json"
+  },
+  {
+    "task_id": "266",
+    "instruction": "创建高端美妆修图效果，使肤色均匀，减少瑕疵和细纹，优化高光与阴影的过渡，并让眼睛、眉毛、嘴唇和头发清晰利落。保留真实的皮肤质感和人物身份特征。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\266\\evaluation_report_20260723_010729.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\266\\266_rubric.json"
+  },
+  {
+    "task_id": "267",
+    "instruction": "自然地去除人物面部的瑕疵、皱纹、痘疤、色斑和黑头。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\267\\evaluation_report_20260723_010743.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\267\\267_rubric.json"
+  },
+  {
+    "task_id": "268",
+    "instruction": "为图像中的人物添加口红、腮红、眼影、眉毛、睫毛和高光等妆效。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\268\\evaluation_report_20260723_133239.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\268\\268_rubric.json"
+  },
+  {
+    "task_id": "269",
+    "instruction": "去除人物面部的色斑和皱纹，使皮肤更光滑。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\269\\evaluation_report_20260723_010803.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\269\\269_rubric.json"
+  },
+  {
+    "task_id": "270",
+    "instruction": "给人物面部添加光效，营造明暗区域之间强烈的对比。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\270\\evaluation_report_20260723_010812.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\270\\270_rubric.json"
+  },
+  {
+    "task_id": "271",
+    "instruction": "对图像中的人物应用减淡和加深技术，使其更加生动且更具立体感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\271\\evaluation_report_20260723_010824.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\271\\271_rubric.json"
+  },
+  {
+    "task_id": "272",
+    "instruction": "通过均匀肤色、减少轻微瑕疵、在额头、脸颊和鼻子上添加发光高光，并保持柔和的阴影塑形，让人物皮肤呈现柔美迷人的光泽。保留面部细节和真实的皮肤质感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\272\\evaluation_report_20260723_010837.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\272\\272_rubric.json"
+  },
+  {
+    "task_id": "273",
+    "instruction": "去除面部可见的痘印、瑕疵和分散注意力的皱纹，同时保留毛孔和人物面部特征。最后进行平衡的人像调色，在不过度饱和的前提下提升皮肤暖度、对比度和色彩丰富度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\273\\evaluation_report_20260723_010851.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\273\\273_rubric.json"
+  },
+  {
+    "task_id": "274",
+    "instruction": "平滑不均匀的面部皮肤，减少小瑕疵和粗糙斑块，同时保持毛孔、面部轮廓、眼睛、嘴唇、眉毛和头发清晰。最终皮肤应看起来干净自然，而不是模糊或塑料感。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\274\\evaluation_report_20260723_010904.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\274\\274_rubric.json"
+  },
+  {
+    "task_id": "275",
+    "instruction": "去除头皮和头发上可见的头皮屑及松散的白色碎屑，并重建下方一致的发丝和头皮颜色。保持发型、发际线、面部和周围区域不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\275\\evaluation_report_20260723_133255.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\275\\275_rubric.json"
+  },
+  {
+    "task_id": "276",
+    "instruction": "去除面部的痘痘、疤痕和肤色不均区域，在保留毛孔的同时轻柔地平滑肤质，并让嘴唇和头发呈现更深、更健康的颜色。保持人物的面部特征和身份不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\276\\evaluation_report_20260723_010925.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\276\\276_rubric.json"
+  },
+  {
+    "task_id": "277",
+    "instruction": "为瀑布风景添加强烈的秋季橙色调处理，将周围的树叶偏移为焦橙色、铜色和暖棕色调。保持瀑布明亮且中性，加深阴影，并保留岩石和水流细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\277\\evaluation_report_20260723_010936.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\277\\277_rubric.json"
+  },
+  {
+    "task_id": "278",
+    "instruction": "让水面散发冷蓝色光辉，在流动的水体和倒影处加入更明亮的青色高光，并让柔和的蓝色光晕自然扩散到附近较暗区域。保持周围植被和瀑布细节自然且易于辨认。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\278\\evaluation_report_20260723_010949.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\278\\278_rubric.json"
+  },
+  {
+    "task_id": "279",
+    "instruction": "创建清晰锐利的电影感风景调色，使天空呈现明亮的青蓝色、树叶更偏暖橙棕色、阴影更深，并提高局部对比度。保留云层纹理和自然细节，避免高光溢出。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\279\\evaluation_report_20260723_011000.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\279\\279_rubric.json"
+  },
+  {
+    "task_id": "280",
+    "instruction": "将风景转换为冷调、梦幻般的蓝色场景，把天空、薄雾、远处地形和整体氛围偏移到淡青色和蓝色。保持主要地貌清晰可辨，并维持柔和的明暗层次分离，而不是叠加一层平坦的蓝色覆盖。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\280\\evaluation_report_20260723_011011.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\280\\280_rubric.json"
+  },
+  {
+    "task_id": "281",
+    "instruction": "移除树木周围的原始背景，并将完整的树木作为干净的独立主体呈现在纯浅灰色背景上。保留细小枝条和树叶边缘，避免残留可见的原背景痕迹或粗糙光晕。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\281\\evaluation_report_20260723_151643.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\281\\281_rubric.json"
+  },
+  {
+    "task_id": "282",
+    "instruction": "为场景添加暖黄色金调光照效果，使受光表面拥有更明亮的高光，并加入会自然衰减到较暗区域的柔和琥珀色光辉。保留最亮区域中的中性细节，避免用均匀的黄色色偏覆盖整张图像。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\282\\evaluation_report_20260723_011034.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\282\\282_rubric.json"
+  },
+  {
+    "task_id": "283",
+    "instruction": "将黄色树叶改为自然清新的绿色调，同时保留叶片原有的明度变化、叶脉、阴影和周围枝条。非叶片区域及场景其余部分保持不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\283\\evaluation_report_20260723_133313.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\283\\283_rubric.json"
+  },
+  {
+    "task_id": "284",
+    "instruction": "校正图像的白平衡，去除主导性的非预期偏色，恢复中性的白色和灰色，并呈现可信的肤色和环境色彩。保留原始曝光，避免引入新的暖色或冷色偏色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\284\\evaluation_report_20260723_011052.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\284\\284_rubric.json"
+  },
+  {
+    "task_id": "285",
+    "instruction": "恢复过曝区域，使明亮区域重新获得可见纹理和明暗层次分离。降低刺眼高光和过强眩光，同时保持整体场景自然明亮，并保留现有阴影和色彩。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\285\\evaluation_report_20260723_011103.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\285\\285_rubric.json"
+  },
+  {
+    "task_id": "286",
+    "instruction": "让人物皮肤呈现精致发光的质感，具有平滑的明暗过渡、额头、脸颊、鼻子和肩部干净的高光，以及细微健康的气色。保留毛孔和面部轮廓，使这种光泽感看起来真实。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\286\\evaluation_report_20260723_133322.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\286\\286_rubric.json"
+  },
+  {
+    "task_id": "287",
+    "instruction": "让油灯成为主要的暖色光源，将其中心提亮为黄白色，添加金橙色光晕，并在附近物体和表面投射细微的暖色照明。保持周围场景更暗，并保留油灯细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\287\\evaluation_report_20260723_011134.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\287\\287_rubric.json"
+  },
+  {
+    "task_id": "288",
+    "instruction": "创建超现实的红外风格风景调色：将树叶渲染为淡白色、粉色或洋红色调，把天空和较暗区域偏移到青色或蓝色，并增强明暗层次分离，同时保持所有风景形态和细节清晰可辨。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\288\\evaluation_report_20260723_133334.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\288\\288_rubric.json"
+  },
+  {
+    "task_id": "289",
+    "instruction": "将山地风景转换为可信的冬季场景，让地面、山峰和合适的表面覆盖白雪。将整体氛围冷却为蓝灰色，保留岩石轮廓和纵深，并让雪的高光保留细节而不是纯白。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\289\\evaluation_report_20260723_011207.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\289\\289_rubric.json"
+  },
+  {
+    "task_id": "290",
+    "instruction": "让这张人像呈现电影剧照般的外观，具有受控的对比度、轻微减弱的色彩、温暖自然的肤色、偏冷的绿蓝色环境，以及略微更暗的边缘。保留面部细节，避免阴影死黑或高光剪切。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\290\\evaluation_report_20260723_133403.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\290\\290_rubric.json"
+  },
+  {
+    "task_id": "291",
+    "instruction": "创建暗黑情绪化的人像调色，使周围环境接近黑色、饱和度克制、面部明暗对比强烈，并带有细微的中性到冷色调。保持人物面部和重要服装细节可见，而不是淹没在黑色中。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\291\\evaluation_report_20260723_011235.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\291\\291_rubric.json"
+  },
+  {
+    "task_id": "292",
+    "instruction": "创建鲜艳的蓝粉霓虹调色，在阴影和背景中加入冷蓝色或青色调，在灯光和招牌中加入明亮的粉色至洋红色调。保持主体清晰可辨，并保留发光区域中的细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\292\\evaluation_report_20260723_011246.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\292\\292_rubric.json"
+  },
+  {
+    "task_id": "293",
+    "instruction": "将现有天空替换为一片可信且细节丰富的天空，并与场景的地平线、透视和光照相匹配。让它在前景边缘处干净融合，保持自然纵深，并确保天空的颜色和亮度适合下方风景。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\293\\evaluation_report_20260723_011302.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\293\\293_rubric.json"
+  },
+  {
+    "task_id": "294",
+    "instruction": "应用青蓝与金色的电影感调色，使阴影和背景呈现青蓝色或青色调，高光和肤色呈现温暖金色，并具有强烈但受控的对比度。保留自然细节，避免让中性色区域被过多色彩污染。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\294\\evaluation_report_20260723_133412.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\294\\294_rubric.json"
+  },
+  {
+    "task_id": "295",
+    "instruction": "创建金色与蓝色调色，将受光区域加暖为琥珀金色，并将阴影和环境色调偏移为深蓝色。保持清晰的主体分离、真实的肤色，以及明暗两端的细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\295\\evaluation_report_20260723_011329.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\295\\295_rubric.json"
+  },
+  {
+    "task_id": "296",
+    "instruction": "将白天场景转换为可信的夜景，具有深蓝色天空、更低的环境亮度、更深的冷色阴影，以及选择性更亮的实用灯光或窗户。保留可辨认的场景细节，并在有灯光的位置添加自然的局部溢光。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\296\\evaluation_report_20260723_151715.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\296\\296_rubric.json"
+  },
+  {
+    "task_id": "297",
+    "instruction": "将场景转换为秋季，把绿色树叶改为由黄色、橙色、铜色和红棕色组成的丰富色彩。加入柔和的暖阳光线和更浓郁的对比度，同时保留叶片纹理、主体颜色和自然纵深。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\297\\evaluation_report_20260723_011424.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\297\\297_rubric.json"
+  },
+  {
+    "task_id": "298",
+    "instruction": "添加一圈干净、粗厚的白色描边，使其紧密贴合人物的完整轮廓，包括帽子、抬起的手、衣物和外侧手臂，同时保留原始背景可见。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\298\\evaluation_report_20260723_133437.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\298\\298_rubric.json"
+  },
+  {
+    "task_id": "299",
+    "instruction": "将大号大写单词 'AMAZING' 放在人物身后，使字母的部分区域自然地被人物轮廓遮挡。保持单词居中、加粗、在主体周围清晰可读，并在视觉上与图像的粉色调背景融合。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\299\\evaluation_report_20260723_133445.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\299\\299_rubric.json"
+  },
+  {
+    "task_id": "300",
+    "instruction": "创建青蓝与橙色的电影感调色，使阴影和背景区域呈现冷青蓝色，肤色和高光呈现暖橙色，并增强对比度。保持主体自然且易于辨认，保留高光和阴影细节，并避免过度饱和。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\300\\evaluation_report_20260723_011504.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\300\\300_rubric.json"
+  },
+  {
+    "task_id": "301",
+    "instruction": "将图像水平翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\301\\evaluation_report_20260723_011508.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\301\\301_rubric.json"
+  },
+  {
+    "task_id": "302",
+    "instruction": "将图像垂直翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\302\\evaluation_report_20260723_011525.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\302\\302_rubric.json"
+  },
+  {
+    "task_id": "303",
+    "instruction": "将图像转换为灰度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\303\\evaluation_report_20260723_011531.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\303\\303_rubric.json"
+  },
+  {
+    "task_id": "304",
+    "instruction": "将图像逆时针旋转 90 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\304\\evaluation_report_20260723_151726.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\304\\304_rubric.json"
+  },
+  {
+    "task_id": "305",
+    "instruction": "将图像逆时针旋转 90 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\305\\evaluation_report_20260723_151737.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\305\\305_rubric.json"
+  },
+  {
+    "task_id": "306",
+    "instruction": "裁剪中心正方形区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\306\\evaluation_report_20260723_011615.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\306\\306_rubric.json"
+  },
+  {
+    "task_id": "307",
+    "instruction": "稍微提高亮度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\307\\evaluation_report_20260723_011625.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\307\\307_rubric.json"
+  },
+  {
+    "task_id": "308",
+    "instruction": "稍微降低亮度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\308\\evaluation_report_20260723_133521.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\308\\308_rubric.json"
+  },
+  {
+    "task_id": "309",
+    "instruction": "仅提亮中心区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\309\\evaluation_report_20260723_011639.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\309\\309_rubric.json"
+  },
+  {
+    "task_id": "310",
+    "instruction": "压暗顶部区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\310\\evaluation_report_20260723_011644.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\310\\310_rubric.json"
+  },
+  {
+    "task_id": "311",
+    "instruction": "将图像设为单色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\311\\evaluation_report_20260723_011651.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\311\\311_rubric.json"
+  },
+  {
+    "task_id": "312",
+    "instruction": "将图像垂直翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\312\\evaluation_report_20260723_011702.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\312\\312_rubric.json"
+  },
+  {
+    "task_id": "313",
+    "instruction": "裁剪图像顶部 20%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\313\\evaluation_report_20260723_011713.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\313\\313_rubric.json"
+  },
+  {
+    "task_id": "314",
+    "instruction": "裁剪图像底部 20%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\314\\evaluation_report_20260723_011721.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\314\\314_rubric.json"
+  },
+  {
+    "task_id": "315",
+    "instruction": "裁剪图像左侧 20%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\315\\evaluation_report_20260723_011729.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\315\\315_rubric.json"
+  },
+  {
+    "task_id": "316",
+    "instruction": "将图像设为单色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\316\\evaluation_report_20260723_011736.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\316\\316_rubric.json"
+  },
+  {
+    "task_id": "317",
+    "instruction": "将图像旋转 180 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\317\\evaluation_report_20260723_011745.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\317\\317_rubric.json"
+  },
+  {
+    "task_id": "318",
+    "instruction": "增强图像锐度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\318\\evaluation_report_20260723_011755.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\318\\318_rubric.json"
+  },
+  {
+    "task_id": "319",
+    "instruction": "将图像设为单色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\319\\evaluation_report_20260723_011802.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\319\\319_rubric.json"
+  },
+  {
+    "task_id": "320",
+    "instruction": "将图像色调分离。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\320\\evaluation_report_20260723_011809.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\320\\320_rubric.json"
+  },
+  {
+    "task_id": "321",
+    "instruction": "仅提亮中心区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\321\\evaluation_report_20260723_011817.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\321\\321_rubric.json"
+  },
+  {
+    "task_id": "322",
+    "instruction": "仅提亮中心区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\322\\evaluation_report_20260723_133533.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\322\\322_rubric.json"
+  },
+  {
+    "task_id": "323",
+    "instruction": "增强绿色通道。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\323\\evaluation_report_20260723_011830.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\323\\323_rubric.json"
+  },
+  {
+    "task_id": "324",
+    "instruction": "增强蓝色通道。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\324\\evaluation_report_20260723_011837.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\324\\324_rubric.json"
+  },
+  {
+    "task_id": "325",
+    "instruction": "降低图像饱和度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\325\\evaluation_report_20260723_011844.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\325\\325_rubric.json"
+  },
+  {
+    "task_id": "326",
+    "instruction": "将图像染成红色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\326\\evaluation_report_20260723_011850.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\326\\326_rubric.json"
+  },
+  {
+    "task_id": "327",
+    "instruction": "将图像染成绿色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\327\\evaluation_report_20260723_011858.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\327\\327_rubric.json"
+  },
+  {
+    "task_id": "328",
+    "instruction": "仅提亮中心区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\328\\evaluation_report_20260723_133540.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\328\\328_rubric.json"
+  },
+  {
+    "task_id": "329",
+    "instruction": "仅提亮中心区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\329\\evaluation_report_20260723_011913.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\329\\329_rubric.json"
+  },
+  {
+    "task_id": "330",
+    "instruction": "仅提亮中心区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\330\\evaluation_report_20260723_011924.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\330\\330_rubric.json"
+  },
+  {
+    "task_id": "331",
+    "instruction": "翻转并提亮图像。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\331\\evaluation_report_20260723_173544.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\331\\331_rubric.json"
+  },
+  {
+    "task_id": "332",
+    "instruction": "以单独图层的形式在边缘周围添加柔和的暗角效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\332\\evaluation_report_20260723_011938.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\332\\332_rubric.json"
+  },
+  {
+    "task_id": "333",
+    "instruction": "增强亮度和对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\333\\evaluation_report_20260723_011944.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\333\\333_rubric.json"
+  },
+  {
+    "task_id": "334",
+    "instruction": "大幅提高亮度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\334\\evaluation_report_20260723_011950.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\334\\334_rubric.json"
+  },
+  {
+    "task_id": "335",
+    "instruction": "大幅降低亮度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\335\\evaluation_report_20260723_011958.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\335\\335_rubric.json"
+  },
+  {
+    "task_id": "336",
+    "instruction": "转换为双色图像。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\336\\evaluation_report_20260723_012004.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\336\\336_rubric.json"
+  },
+  {
+    "task_id": "337",
+    "instruction": "将图像水平翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\337\\evaluation_report_20260723_012011.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\337\\337_rubric.json"
+  },
+  {
+    "task_id": "338",
+    "instruction": "从左上角裁剪出正方形。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\338\\evaluation_report_20260723_133556.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\338\\338_rubric.json"
+  },
+  {
+    "task_id": "339",
+    "instruction": "仅提亮中心区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\339\\evaluation_report_20260723_133607.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\339\\339_rubric.json"
+  },
+  {
+    "task_id": "340",
+    "instruction": "添加灰色色调。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\340\\evaluation_report_20260723_012036.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\340\\340_rubric.json"
+  },
+  {
+    "task_id": "341",
+    "instruction": "压暗顶部区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\341\\evaluation_report_20260723_012045.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\341\\341_rubric.json"
+  },
+  {
+    "task_id": "342",
+    "instruction": "移除所有颜色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\342\\evaluation_report_20260723_012050.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\342\\342_rubric.json"
+  },
+  {
+    "task_id": "343",
+    "instruction": "仅提亮中心区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\343\\evaluation_report_20260723_012058.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\343\\343_rubric.json"
+  },
+  {
+    "task_id": "344",
+    "instruction": "翻转并增强对比度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\344\\evaluation_report_20260723_173623.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\344\\344_rubric.json"
+  },
+  {
+    "task_id": "345",
+    "instruction": "稍微降低对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\345\\evaluation_report_20260723_133616.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\345\\345_rubric.json"
+  },
+  {
+    "task_id": "346",
+    "instruction": "稍微降低锐度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\346\\evaluation_report_20260723_133630.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\346\\346_rubric.json"
+  },
+  {
+    "task_id": "347",
+    "instruction": "将图像变为单色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\347\\evaluation_report_20260723_012130.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\347\\347_rubric.json"
+  },
+  {
+    "task_id": "348",
+    "instruction": "翻转、旋转并转换为灰度图。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\348\\evaluation_report_20260723_173654.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\348\\348_rubric.json"
+  },
+  {
+    "task_id": "349",
+    "instruction": "压暗顶部区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\349\\evaluation_report_20260723_012151.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\349\\349_rubric.json"
+  },
+  {
+    "task_id": "350",
+    "instruction": "稍微锐化图像。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\350\\evaluation_report_20260723_012159.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\350\\350_rubric.json"
+  },
+  {
+    "task_id": "351",
+    "instruction": "压暗边缘。将图像转换为黑白。使中心区域显得更明亮。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\351\\evaluation_report_20260723_012207.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\351\\351_rubric.json"
+  },
+  {
+    "task_id": "352",
+    "instruction": "使整个图像的细节显得更清晰。整体饱和度略微提高。整体亮度略微提高。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\352\\evaluation_report_20260723_012214.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\352\\352_rubric.json"
+  },
+  {
+    "task_id": "353",
+    "instruction": "提高整体对比度。整体亮度略微提高。使整个图像的细节显得更清晰。整体饱和度略微提高。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\353\\evaluation_report_20260723_012242.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\353\\353_rubric.json"
+  },
+  {
+    "task_id": "354",
+    "instruction": "使图像呈现柔和的模糊效果。整体亮度略微提高。整体饱和度略微提高。使整个图像的细节显得更清晰。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\354\\evaluation_report_20260723_161847.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\354\\354_rubric.json"
+  },
+  {
+    "task_id": "355",
+    "instruction": "整体饱和度略微提高。整体亮度略微提高。提高整体对比度。使图像呈现柔和的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\355\\evaluation_report_20260723_133727.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\355\\355_rubric.json"
+  },
+  {
+    "task_id": "356",
+    "instruction": "使图像呈现柔和的模糊效果。整体亮度略微提高。整体饱和度略微提高。提高整体对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\356\\evaluation_report_20260723_133734.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\356\\356_rubric.json"
+  },
+  {
+    "task_id": "357",
+    "instruction": "整体饱和度略微提高。整体亮度略微提高。使整个图像的细节显得更清晰。使图像呈现柔和的模糊效果。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\357\\evaluation_report_20260723_133750.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\357\\357_rubric.json"
+  },
+  {
+    "task_id": "358",
+    "instruction": "使中心区域显得更明亮。压暗边缘。只显示图像的左半部分。将图像转换为黑白。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\358\\evaluation_report_20260723_133759.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\358\\358_rubric.json"
+  },
+  {
+    "task_id": "359",
+    "instruction": "提高整体对比度。整体饱和度略微提高。整体亮度略微提高。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\359\\evaluation_report_20260723_012351.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\359\\359_rubric.json"
+  },
+  {
+    "task_id": "360",
+    "instruction": "压暗边缘。使顶部区域更暗。使中心区域显得更明亮。将图像转换为黑白。",
+    "criteria_count": 4,
+    "report_source": "E:\\PSBench\\rubric_calibration\\360\\evaluation_report_20260723_012359.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\360\\360_rubric.json"
+  },
+  {
+    "task_id": "361",
+    "instruction": "只显示图像的左半部分。使顶部区域更暗。使中心区域显得更明亮。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\361\\evaluation_report_20260723_133812.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\361\\361_rubric.json"
+  },
+  {
+    "task_id": "362",
+    "instruction": "将图像转换为黑白。只显示图像的左半部分。使中心区域显得更明亮。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\362\\evaluation_report_20260723_012421.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\362\\362_rubric.json"
+  },
+  {
+    "task_id": "363",
+    "instruction": "使顶部区域更暗。将图像转换为黑白。压暗边缘。只显示图像的左半部分。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\363\\evaluation_report_20260723_012435.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\363\\363_rubric.json"
+  },
+  {
+    "task_id": "364",
+    "instruction": "整体亮度略微提高。整体饱和度略微提高。提高整体对比度。使图像呈现柔和的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\364\\evaluation_report_20260723_012444.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\364\\364_rubric.json"
+  },
+  {
+    "task_id": "365",
+    "instruction": "提高整体对比度。使整个图像的细节显得更清晰。整体饱和度略微提高。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\365\\evaluation_report_20260723_012453.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\365\\365_rubric.json"
+  },
+  {
+    "task_id": "366",
+    "instruction": "使整个图像的细节显得更清晰。整体亮度略微提高。提高整体对比度。整体饱和度略微提高。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\366\\evaluation_report_20260723_012501.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\366\\366_rubric.json"
+  },
+  {
+    "task_id": "367",
+    "instruction": "提高整体对比度。整体亮度略微提高。使整个图像的细节显得更清晰。整体饱和度略微提高。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\367\\evaluation_report_20260723_012512.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\367\\367_rubric.json"
+  },
+  {
+    "task_id": "368",
+    "instruction": "整体饱和度略微提高。使图像呈现柔和的模糊效果。提高整体对比度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\368\\evaluation_report_20260723_133821.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\368\\368_rubric.json"
+  },
+  {
+    "task_id": "369",
+    "instruction": "整体饱和度略微提高。整体亮度略微提高。提高整体对比度。使图像呈现柔和的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\369\\evaluation_report_20260723_012531.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\369\\369_rubric.json"
+  },
+  {
+    "task_id": "370",
+    "instruction": "使图像呈现柔和的模糊效果。使整个图像的细节显得更清晰。整体亮度略微提高。提高整体对比度。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\370\\evaluation_report_20260723_161901.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\370\\370_rubric.json"
+  },
+  {
+    "task_id": "371",
+    "instruction": "整体亮度略微提高。提高整体对比度。使整个图像的细节显得更清晰。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\371\\evaluation_report_20260723_133836.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\371\\371_rubric.json"
+  },
+  {
+    "task_id": "372",
+    "instruction": "使整个图像的细节显得更清晰。整体亮度略微提高。提高整体对比度。使图像呈现柔和的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\372\\evaluation_report_20260723_012602.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\372\\372_rubric.json"
+  },
+  {
+    "task_id": "373",
+    "instruction": "整体饱和度略微提高。整体亮度略微提高。使整个图像的细节显得更清晰。提高整体对比度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\373\\evaluation_report_20260723_012615.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\373\\373_rubric.json"
+  },
+  {
+    "task_id": "374",
+    "instruction": "使中心区域显得更明亮。只显示图像的左半部分。压暗边缘。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\374\\evaluation_report_20260723_012624.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\374\\374_rubric.json"
+  },
+  {
+    "task_id": "375",
+    "instruction": "整体饱和度略微提高。使整个图像的细节显得更清晰。使图像呈现柔和的模糊效果。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\375\\evaluation_report_20260723_133850.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\375\\375_rubric.json"
+  },
+  {
+    "task_id": "376",
+    "instruction": "提高整体对比度。稍微提高整体亮度。让整张图像中的细节看起来更清晰。让图像呈现柔和的模糊效果。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\376\\evaluation_report_20260723_133901.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\376\\376_rubric.json"
+  },
+  {
+    "task_id": "377",
+    "instruction": "提高整体对比度。让图像呈现柔和的模糊效果。稍微提高整体饱和度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\377\\evaluation_report_20260723_133909.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\377\\377_rubric.json"
+  },
+  {
+    "task_id": "378",
+    "instruction": "让整张图像中的细节看起来更清晰。提高整体对比度。让图像呈现柔和的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\378\\evaluation_report_20260723_133932.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\378\\378_rubric.json"
+  },
+  {
+    "task_id": "379",
+    "instruction": "压暗边缘。将图像转换为黑白。让中心区域看起来更亮。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\379\\evaluation_report_20260723_012713.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\379\\379_rubric.json"
+  },
+  {
+    "task_id": "380",
+    "instruction": "提高整体对比度。稍微提高整体亮度。让图像呈现柔和的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\380\\evaluation_report_20260723_133940.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\380\\380_rubric.json"
+  },
+  {
+    "task_id": "381",
+    "instruction": "稍微提高整体亮度。让整张图像中的细节看起来更清晰。让图像呈现柔和的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\381\\evaluation_report_20260723_160227.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\381\\381_rubric.json"
+  },
+  {
+    "task_id": "382",
+    "instruction": "让顶部区域更暗。将图像转换为黑白。让中心区域看起来更亮。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\382\\evaluation_report_20260723_012740.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\382\\382_rubric.json"
+  },
+  {
+    "task_id": "383",
+    "instruction": "让中心区域看起来更亮。压暗边缘。只显示图像的左半部分。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\383\\evaluation_report_20260723_133959.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\383\\383_rubric.json"
+  },
+  {
+    "task_id": "384",
+    "instruction": "稍微提高整体亮度。提高整体对比度。让整张图像中的细节看起来更清晰。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\384\\evaluation_report_20260723_134005.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\384\\384_rubric.json"
+  },
+  {
+    "task_id": "385",
+    "instruction": "让中心区域看起来更亮。只显示图像的左半部分。将图像转换为黑白。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\385\\evaluation_report_20260723_134022.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\385\\385_rubric.json"
+  },
+  {
+    "task_id": "386",
+    "instruction": "提高整体对比度。让图像呈现柔和的模糊效果。让整张图像中的细节看起来更清晰。稍微提高整体亮度。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\386\\evaluation_report_20260723_160240.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\386\\386_rubric.json"
+  },
+  {
+    "task_id": "387",
+    "instruction": "稍微提高整体亮度。稍微提高整体饱和度。让图像呈现柔和的模糊效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\387\\evaluation_report_20260723_012843.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\387\\387_rubric.json"
+  },
+  {
+    "task_id": "388",
+    "instruction": "只显示图像的左半部分。压暗边缘。将图像转换为黑白。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\388\\evaluation_report_20260723_012854.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\388\\388_rubric.json"
+  },
+  {
+    "task_id": "389",
+    "instruction": "让顶部区域更暗。只显示图像的左半部分。让中心区域看起来更亮。将图像转换为黑白。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\389\\evaluation_report_20260723_012904.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\389\\389_rubric.json"
+  },
+  {
+    "task_id": "390",
+    "instruction": "让整张图像中的细节看起来更清晰。稍微提高整体亮度。提高整体对比度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\390\\evaluation_report_20260723_012911.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\390\\390_rubric.json"
+  },
+  {
+    "task_id": "391",
+    "instruction": "将图像转换为黑白。压暗边缘。只显示图像的左半部分。让中心区域看起来更亮。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\391\\evaluation_report_20260723_012922.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\391\\391_rubric.json"
+  },
+  {
+    "task_id": "392",
+    "instruction": "让图像呈现柔和的模糊效果。让整张图像中的细节看起来更清晰。稍微提高整体饱和度。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\392\\evaluation_report_20260723_160249.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\392\\392_rubric.json"
+  },
+  {
+    "task_id": "393",
+    "instruction": "稍微提高整体饱和度。让整张图像中的细节看起来更清晰。稍微提高整体亮度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\393\\evaluation_report_20260723_134103.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\393\\393_rubric.json"
+  },
+  {
+    "task_id": "394",
+    "instruction": "将图像转换为黑白。只显示图像的左半部分。让中心区域看起来更亮。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\394\\evaluation_report_20260723_012951.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\394\\394_rubric.json"
+  },
+  {
+    "task_id": "395",
+    "instruction": "让中心区域看起来更亮。压暗边缘。将图像转换为黑白。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\395\\evaluation_report_20260723_012959.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\395\\395_rubric.json"
+  },
+  {
+    "task_id": "396",
+    "instruction": "稍微提高整体亮度。提高整体对比度。让整张图像中的细节看起来更清晰。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\396\\evaluation_report_20260723_013013.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\396\\396_rubric.json"
+  },
+  {
+    "task_id": "397",
+    "instruction": "稍微提高整体饱和度。让整张图像中的细节看起来更清晰。稍微提高整体亮度。提高整体对比度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\397\\evaluation_report_20260723_134110.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\397\\397_rubric.json"
+  },
+  {
+    "task_id": "398",
+    "instruction": "让整张图像中的细节看起来更清晰。让图像呈现柔和的模糊效果。提高整体对比度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\398\\evaluation_report_20260723_152202.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\398\\398_rubric.json"
+  },
+  {
+    "task_id": "399",
+    "instruction": "压暗边缘。只显示图像的左半部分。让中心区域看起来更亮。让顶部区域更暗。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\399\\evaluation_report_20260723_134136.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\399\\399_rubric.json"
+  },
+  {
+    "task_id": "400",
+    "instruction": "提高整体对比度。让图像呈现柔和的模糊效果。稍微提高整体亮度。稍微提高整体饱和度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\400\\evaluation_report_20260723_134144.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\400\\400_rubric.json"
+  },
+  {
+    "task_id": "401",
+    "instruction": "移除打开的书本左页上的所有印刷文字，并重建干净的空白纸张，使其符合页面弯曲、光照、阴影、纹理和边缘。书本其余部分和周围背景保持不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\401\\evaluation_report_20260723_013114.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\401\\401_rubric.json"
+  },
+  {
+    "task_id": "402",
+    "instruction": "在黑色竖版画布中央添加高大的白色大写单词“STRETCH”。使用非常狭长的粗体风格，字形显著拉长，边缘清晰，字距均匀，并在纯黑背景上保持很强的可读性。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\402\\evaluation_report_20260723_013121.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\402\\402_rubric.json"
+  },
+  {
+    "task_id": "403",
+    "instruction": "在深色混凝土纹理中央添加大型大写单词“METAL”。使字母呈现非常深色的金属外观，带有细微表面纹理、边缘高光和立体纵深，同时与粗糙背景保持可区分。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\403\\evaluation_report_20260723_013131.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\403\\403_rubric.json"
+  },
+  {
+    "task_id": "404",
+    "instruction": "在图像右上区域添加醒目的白色大写励志标题“TURN YOUR DREAMS INTO YOUR REALITY”。将其排成紧凑的三行，第一行和最后一行比中间一行更大，并保持宇航员不被遮挡。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\404\\evaluation_report_20260723_013200.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\404\\404_rubric.json"
+  },
+  {
+    "task_id": "405",
+    "instruction": "在木质背景右侧添加一整块白色左对齐的摄影主题文字。使用清晰的层级结构，包含若干加粗短语和较小的辅助文字，同时保持左侧相机不被遮挡。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\405\\evaluation_report_20260723_013240.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\405\\405_rubric.json"
+  },
+  {
+    "task_id": "406",
+    "instruction": "在图像中右部水平添加白色句子“Turn your dreams into your reality”，使用干净的粗体无衬线风格，并在深色背景上保持清晰易读。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\406\\evaluation_report_20260723_013251.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\406\\406_rubric.json"
+  },
+  {
+    "task_id": "407",
+    "instruction": "在红色织物图像靠近中央的位置添加白色大写文字“BLEND ANYTHING”。将单词分成两行堆叠，采用高挑狭长的粗体风格，并让字样与织物褶皱融合，同时保持可读。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\407\\evaluation_report_20260723_013301.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\407\\407_rubric.json"
+  },
+  {
+    "task_id": "408",
+    "instruction": "在浅黄色表面中央创建单词“Send”，做成大型凸起的浮雕手写体字样。使字样颜色与背景匹配，并使用高光和阴影让它看起来像被压入或雕塑在表面中。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\408\\evaluation_report_20260723_013309.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\408\\408_rubric.json"
+  },
+  {
+    "task_id": "409",
+    "instruction": "将普通的黑色字母“S”变成深紫色背景上的光泽三维霓虹字母。使用发光的青色、蓝色、洋红色和粉色带状效果，并带有明亮高光和柔和的周围辉光。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\409\\evaluation_report_20260723_013318.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\409\\409_rubric.json"
+  },
+  {
+    "task_id": "410",
+    "instruction": "将大型白色大写单词“QUICK”放在女人身后，使她的身体与文字重叠并部分遮住字样中间部分。保持女人完全可见，并让文字横跨图像的大部分宽度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\410\\evaluation_report_20260723_013327.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\410\\410_rubric.json"
+  },
+  {
+    "task_id": "411",
+    "instruction": "在木质背景上横向添加单词“Wood”，做成大型厚重字样。使用匹配的木纹纹理、边缘高光和深色纵深阴影，使字母呈现逼真的雕刻木质或凸起木质外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\411\\evaluation_report_20260723_013337.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\411\\411_rubric.json"
+  },
+  {
+    "task_id": "412",
+    "instruction": "在黑色背景上使用重复排列的“ROUND TEXT”字样行，创建一个白色三维圆柱形文字形态。让字样包裹并弯曲在圆柱表面上，使两侧以自然透视向后退去。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\412\\evaluation_report_20260723_013344.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\412\\412_rubric.json"
+  },
+  {
+    "task_id": "413",
+    "instruction": "为白色单词“SPEED”添加强烈的垂直速度效果，将其下部向下延展并淡出成长长的明暗条纹。保持原始单词顶部清晰锐利且在黑色背景上可读。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\413\\evaluation_report_20260723_013351.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\413\\413_rubric.json"
+  },
+  {
+    "task_id": "414",
+    "instruction": "在城市照片中央横向添加一个宽的半透明白色矩形横幅，然后在其中显著放置黑色手写体文字“New York”。保持城市在横幅内外都可见。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\414\\evaluation_report_20260723_013401.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\414\\414_rubric.json"
+  },
+  {
+    "task_id": "415",
+    "instruction": "在浅色背景中央创建单词“LOVE”，做成大型三维块状字母。用摄影般的色彩和纹理填充字母正面，为侧面添加可见纵深，并形成不规则的碎裂或滴落式下边缘，同时加上柔和的落地阴影。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\415\\evaluation_report_20260723_013410.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\415\\415_rubric.json"
+  },
+  {
+    "task_id": "416",
+    "instruction": "在夜晚城市图像中央横向添加大型大写单词“MUSIC”。将其置于干净的白色水平色带内，同时让城市照片通过字母形状显现，形成镂空效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\416\\evaluation_report_20260723_013421.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\416\\416_rubric.json"
+  },
+  {
+    "task_id": "417",
+    "instruction": "将这张人像变成由重复单词“LOVE”构成的深色排版构图。主要使用浅灰色和白色文字，并加入少量暖黄色点缀，同时在文字图案下保留女人可辨认的脸部和头发。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\417\\evaluation_report_20260723_013431.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\417\\417_rubric.json"
+  },
+  {
+    "task_id": "418",
+    "instruction": "在蓝色剥落油漆纹理中央横向添加大型大写单词“PHOTOSHOP”。将浅色字样融合进开裂风化的表面，使纹理能透过文字保持可见，同时单词仍然可读。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\418\\evaluation_report_20260723_013442.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\418\\418_rubric.json"
+  },
+  {
+    "task_id": "419",
+    "instruction": "在男人身上创建向右的粒子扩散效果，将他头部右后侧、肩膀和躯干打散成细小碎片，并让碎片扩散到图像右半部分。保持他的脸部、前侧手臂、手机和左侧完整且可辨认。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\419\\evaluation_report_20260723_013454.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\419\\419_rubric.json"
+  },
+  {
+    "task_id": "420",
+    "instruction": "用一条厚实、光泽的金属棕色缎带以大螺旋形式缠绕站立的女人，从她头顶上方一直延伸到膝盖下方。让缎带自然地在她身体前后交替穿插，以形成可信的纵深感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\420\\evaluation_report_20260723_013505.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\420\\420_rubric.json"
+  },
+  {
+    "task_id": "421",
+    "instruction": "在浅灰色背景上创建双重曝光人像，将男人的侧面剪影与秋季森林和山地风景结合。保留他部分脸部的浅灰度可见，并在他头部后上方添加一小群正在散开的鸟。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\421\\evaluation_report_20260723_152208.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\421\\421_rubric.json"
+  },
+  {
+    "task_id": "422",
+    "instruction": "创建粒子扩散人像效果，将女人头部右上侧和身体右侧打散成许多向右飘散的小碎片。保持她脸部左侧和她的表情清晰且可辨认。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\422\\evaluation_report_20260723_013527.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\422\\422_rubric.json"
+  },
+  {
+    "task_id": "423",
+    "instruction": "将这张跳跃双腿照片转换为近乎黑色背景上的戏剧性红青双色调图像。沿左侧添加红色轮廓光，沿右侧添加明亮的青色光，同时让鞋子和双腿保持清晰可辨。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\423\\evaluation_report_20260723_013538.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\423\\423_rubric.json"
+  },
+  {
+    "task_id": "424",
+    "instruction": "创建橙红色烟雾和粒子扩散效果，使男人的右侧破碎并在图像右半部分大范围拖尾扩散。保留他的脸、帽子、双手、手表和左侧，同时将背景替换为柔和的中性色渐变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\424\\evaluation_report_20260723_013549.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\424\\424_rubric.json"
+  },
+  {
+    "task_id": "425",
+    "instruction": "将这个男人转换为大胆的高对比度插画式或色调分离式剪影，移除原始灰色背景，并在白色背景上于他身后放置一个不规则的亮黄色几何形状。保留他可辨认的姿势和黑色服装。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\425\\evaluation_report_20260723_013559.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\425\\425_rubric.json"
+  },
+  {
+    "task_id": "426",
+    "instruction": "基于这位女子的肖像创建一幅超现实双重曝光合成图：保留她脸部的大型浅色灰度视图，在右上区域放置一个较小的跳跃男子，并将深色山脉风景以柔和朦胧的过渡融合进下方轮廓中。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\426\\evaluation_report_20260723_013608.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\426\\426_rubric.json"
+  },
+  {
+    "task_id": "427",
+    "instruction": "将这张肖像转换为水下场景，整体调成深青蓝色。将水、气泡和流动的水生纹理融合到女子的头发、抬起的手臂和右侧周围，同时保持她的面部可辨认。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\427\\evaluation_report_20260723_013619.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\427\\427_rubric.json"
+  },
+  {
+    "task_id": "428",
+    "instruction": "在浅粉色背景上创建风格化的切片肖像效果。将该男子大部分渲染为单色，把他的头部和上半身分成若干狭窄的竖向区域，并将这些区域向上和向侧面错位或拉伸，同时保留他的侧脸轮廓和服装。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\428\\evaluation_report_20260723_013627.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\428\\428_rubric.json"
+  },
+  {
+    "task_id": "429",
+    "instruction": "在白色背景上，通过几道宽阔、粗糙的黑色笔刷笔触显现一张暖色调的熟睡女子及周围灯光的照片。保留不规则的涂绘边缘可见，并将照片主要限制在笔刷痕迹的形状内。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\429\\evaluation_report_20260723_152217.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\429\\429_rubric.json"
+  },
+  {
+    "task_id": "430",
+    "instruction": "在白色背景上，通过一叠粗糙的水平黑色笔刷笔触显现女子的脸和肩膀。使照片在笔触边缘处保持部分透明，并保留手绘的空隙和纹理。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\430\\evaluation_report_20260723_013644.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\430\\430_rubric.json"
+  },
+  {
+    "task_id": "431",
+    "instruction": "创建一幅超现实悬浮肖像，使女子的脸部融合到一只放大的手的手掌和手指中。将这只手放在干净的浅灰色背景前，并在其下方添加柔和的椭圆形阴影，使其看起来像是悬浮着。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\431\\evaluation_report_20260723_152229.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\431\\431_rubric.json"
+  },
+  {
+    "task_id": "432",
+    "instruction": "将这张肖像转换为黑暗恐怖风格图像：将女子和她的手从背景中分离并置于黑色背景上，使她大部分皮肤接近灰度，保留鲜艳的红唇和指尖，并在她脸部右侧添加逼真的深色裂纹蔓延效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\432\\evaluation_report_20260723_152237.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\432\\432_rubric.json"
+  },
+  {
+    "task_id": "433",
+    "instruction": "让道路明显更暗、更浓郁，提升对比度，使沥青呈现深木炭灰色，同时让黄色中心线和白色边线清晰突出。保留蓝色天空和沙漠景观，呈现自然但更具戏剧性的效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\433\\evaluation_report_20260723_152546.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\433\\433_rubric.json"
+  },
+  {
+    "task_id": "434",
+    "instruction": "在智能手机上方创建一个超现实微缩合成场景：在手机屏幕上横放一个倾倒的红色汽水罐，添加一名站在罐上踢球的小型足球运动员，并加入逼真的深色接触阴影，使这些物体看起来稳固地落在设备上。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\434\\evaluation_report_20260723_013727.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\434\\434_rubric.json"
+  },
+  {
+    "task_id": "435",
+    "instruction": "将白天天空替换为富有戏剧性的紫洋红色夜空和发光的云层，压暗田野和女孩以匹配新的光照，并在右上方天空中添加一弯小新月。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\435\\evaluation_report_20260723_152556.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\435\\435_rubric.json"
+  },
+  {
+    "task_id": "436",
+    "instruction": "在草地小路场景的中右部添加一名身穿飘逸白裙的女子。按自然方式缩放并放置她在小路上，并使她的颜色、光照和边缘与户外背景匹配。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\436\\evaluation_report_20260723_152606.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\436\\436_rubric.json"
+  },
+  {
+    "task_id": "437",
+    "instruction": "围绕坐着的女子创建戏剧性的火焰合成效果：在她身后添加一排火焰，并在前景铺路石之间添加发光的熔岩般裂缝。保持女子不被遮挡，并使橙色火光与场景匹配。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\437\\evaluation_report_20260723_013800.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\437\\437_rubric.json"
+  },
+  {
+    "task_id": "438",
+    "instruction": "在风景的中右部添加一名身穿飘逸白裙的女子，站在狭窄小路上或旁边。使她的比例、光照、颜色和边缘与田野和天空匹配，让她看起来自然地存在于场景中。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\438\\evaluation_report_20260723_013811.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\438\\438_rubric.json"
+  },
+  {
+    "task_id": "439",
+    "instruction": "将绿色山谷转换为温暖的秋季场景，把草地和植被转向金橙色和棕色，添加更浓郁的日落般对比度，并让天空更具戏剧性，同时保留道路和山体细节。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\439\\evaluation_report_20260723_013823.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\439\\439_rubric.json"
+  },
+  {
+    "task_id": "440",
+    "instruction": "将湖边图像中的跳跃人物完全移除，并重建浅色水面、远处山脉、岸线和前景岩石，使人物不留下任何可见痕迹。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\440\\evaluation_report_20260723_013831.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\440\\440_rubric.json"
+  },
+  {
+    "task_id": "441",
+    "instruction": "移除金属杯正面的雕刻单词“Love”，并重建干净、连续的金属表面，使其纹理、明暗和反射相匹配。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\441\\evaluation_report_20260723_013841.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\441\\441_rubric.json"
+  },
+  {
+    "task_id": "442",
+    "instruction": "通过在道路更远处的右侧添加两个逐渐变小的女子副本来创建动态序列合成图。保留前景中的原始女子，并使所有副本与道路透视和雾气光照相匹配。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\442\\evaluation_report_20260723_013852.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\442\\442_rubric.json"
+  },
+  {
+    "task_id": "443",
+    "instruction": "在星系图像的中右部添加一颗带有明亮橙色环带的大型细节丰富行星。以真实光照、暗部阴影面以及自然从其前后穿过的环带，将这颗行星融入星场中。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\443\\evaluation_report_20260723_152613.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\443\\443_rubric.json"
+  },
+  {
+    "task_id": "444",
+    "instruction": "在智能手机上创建一个超现实微缩合成场景，在屏幕上横放一个倾倒的红色汽水罐，并添加一名站在罐上的小型足球运动员。添加一致的光照，并在罐子下方加入强烈的接触阴影，使这些物体看起来像是放置在手机上。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\444\\evaluation_report_20260723_152627.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\444\\444_rubric.json"
+  },
+  {
+    "task_id": "445",
+    "instruction": "对这位女子的身形进行细微调整，使轮廓略微更苗条、更平滑，尤其是在腰部、臀部、手臂和腿部周围。保持她的姿势、面部外观、黑色连衣裙、鞋子、背景和整体身体比例自然。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\445\\evaluation_report_20260723_134324.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\445\\445_rubric.json"
+  },
+  {
+    "task_id": "446",
+    "instruction": "保持穿黄色连衣裙的女子清晰，同时对树木、小路和周围背景应用强烈的浅景深模糊。保留她周围干净自然的轮廓，并保持明亮的户外色彩。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\446\\evaluation_report_20260723_013938.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\446\\446_rubric.json"
+  },
+  {
+    "task_id": "447",
+    "instruction": "保持女子清晰，同时将树叶和户外背景强烈模糊为平滑的绿色散景效果。保留她头发和身体周围的自然边缘，并使她的肤色和服装颜色保持真实。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\447\\evaluation_report_20260723_013950.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\447\\447_rubric.json"
+  },
+  {
+    "task_id": "448",
+    "instruction": "创建一张温暖梦幻的人像：保持穿绿色和白色连衣裙的女子相对清晰，同时大幅柔化公园背景。在上方背景周围添加金黄色光晕和轻柔薄雾，但不要遮挡主体。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\448\\evaluation_report_20260723_014020.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\448\\448_rubric.json"
+  },
+  {
+    "task_id": "449",
+    "instruction": "在智能手机上创建一个超现实微缩场景，在其屏幕上横放一个倾倒的红色汽水罐，并添加一名站在罐上的小型足球运动员。匹配透视和光照，并在罐子下方添加逼真的深色阴影。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\449\\evaluation_report_20260723_014046.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\449\\449_rubric.json"
+  },
+  {
+    "task_id": "450",
+    "instruction": "保持穿粉色裙子的女子清晰，同时强烈模糊林荫道路和周围背景。添加温暖的金色电影感调色，使她身后及周围的光线更明亮，同时保留她的服装颜色和可辨认的外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\450\\evaluation_report_20260723_014100.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\450\\450_rubric.json"
+  },
+  {
+    "task_id": "451",
+    "instruction": "从图像中心裁剪一个 300×300 的正方形。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\451\\evaluation_report_20260723_014112.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\451\\451_rubric.json"
+  },
+  {
+    "task_id": "452",
+    "instruction": "将图像从左到右水平翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\452\\evaluation_report_20260723_014128.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\452\\452_rubric.json"
+  },
+  {
+    "task_id": "453",
+    "instruction": "将图像从上到下垂直翻转。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\453\\evaluation_report_20260723_014140.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\453\\453_rubric.json"
+  },
+  {
+    "task_id": "454",
+    "instruction": "将图像顺时针旋转 90 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\454\\evaluation_report_20260723_014152.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\454\\454_rubric.json"
+  },
+  {
+    "task_id": "455",
+    "instruction": "将图像旋转 180 度，使其上下颠倒。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\455\\evaluation_report_20260723_014203.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\455\\455_rubric.json"
+  },
+  {
+    "task_id": "456",
+    "instruction": "将图像亮度提高 25%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\456\\evaluation_report_20260723_014215.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\456\\456_rubric.json"
+  },
+  {
+    "task_id": "457",
+    "instruction": "将图像的亮度降低 20%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\457\\evaluation_report_20260723_014226.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\457\\457_rubric.json"
+  },
+  {
+    "task_id": "458",
+    "instruction": "使用基本锐化滤镜将图像轻微锐化。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\458\\evaluation_report_20260723_134341.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\458\\458_rubric.json"
+  },
+  {
+    "task_id": "459",
+    "instruction": "对图像应用半径为 3 的高斯模糊。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\459\\evaluation_report_20260723_014251.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\459\\459_rubric.json"
+  },
+  {
+    "task_id": "460",
+    "instruction": "将图像去色以去除所有颜色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\460\\evaluation_report_20260723_014301.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\460\\460_rubric.json"
+  },
+  {
+    "task_id": "461",
+    "instruction": "从图像左上角裁剪一个 200×200 的正方形。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\461\\evaluation_report_20260723_152654.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\461\\461_rubric.json"
+  },
+  {
+    "task_id": "462",
+    "instruction": "从右下区域裁剪一个 400×300 的矩形。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\462\\evaluation_report_20260723_134409.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\462\\462_rubric.json"
+  },
+  {
+    "task_id": "463",
+    "instruction": "将图像逆时针旋转 90 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\463\\evaluation_report_20260723_014343.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\463\\463_rubric.json"
+  },
+  {
+    "task_id": "464",
+    "instruction": "将图像顺时针旋转 270 度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\464\\evaluation_report_20260723_134423.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\464\\464_rubric.json"
+  },
+  {
+    "task_id": "465",
+    "instruction": "将图像水平翻转，使其左右镜像。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\465\\evaluation_report_20260723_014601.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\465\\465_rubric.json"
+  },
+  {
+    "task_id": "466",
+    "instruction": "将图像垂直翻转，颠倒其上下。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\466\\evaluation_report_20260723_014646.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\466\\466_rubric.json"
+  },
+  {
+    "task_id": "467",
+    "instruction": "对整个图像应用 2px 的高斯模糊。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\467\\evaluation_report_20260723_134440.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\467\\467_rubric.json"
+  },
+  {
+    "task_id": "468",
+    "instruction": "应用 5px 的高斯模糊，以更强烈地柔化图像。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\468\\evaluation_report_20260723_014714.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\468\\468_rubric.json"
+  },
+  {
+    "task_id": "469",
+    "instruction": "使用 USM 锐化对图像进行强烈锐化。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\469\\evaluation_report_20260723_134453.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\469\\469_rubric.json"
+  },
+  {
+    "task_id": "470",
+    "instruction": "非常轻柔地锐化图像，以增强细微边缘。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\470\\evaluation_report_20260723_014744.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\470\\470_rubric.json"
+  },
+  {
+    "task_id": "471",
+    "instruction": "将图像亮度降低 40%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\471\\evaluation_report_20260723_014757.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\471\\471_rubric.json"
+  },
+  {
+    "task_id": "472",
+    "instruction": "将图像亮度提高 10%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\472\\evaluation_report_20260723_014809.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\472\\472_rubric.json"
+  },
+  {
+    "task_id": "473",
+    "instruction": "将图像对比度降低 25%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\473\\evaluation_report_20260723_014820.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\473\\473_rubric.json"
+  },
+  {
+    "task_id": "474",
+    "instruction": "将图像对比度提高 30%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\474\\evaluation_report_20260723_014833.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\474\\474_rubric.json"
+  },
+  {
+    "task_id": "475",
+    "instruction": "将图像转换为灰度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\475\\evaluation_report_20260723_014843.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\475\\475_rubric.json"
+  },
+  {
+    "task_id": "476",
+    "instruction": "通过降低图像的颜色强度来降低饱和度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\476\\evaluation_report_20260723_014854.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\476\\476_rubric.json"
+  },
+  {
+    "task_id": "477",
+    "instruction": "反相图像中的所有颜色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\477\\evaluation_report_20260723_014907.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\477\\477_rubric.json"
+  },
+  {
+    "task_id": "478",
+    "instruction": "交换图像中的红色和蓝色通道。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\478\\evaluation_report_20260723_014921.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\478\\478_rubric.json"
+  },
+  {
+    "task_id": "479",
+    "instruction": "完全移除绿色通道。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\479\\evaluation_report_20260723_014934.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\479\\479_rubric.json"
+  },
+  {
+    "task_id": "480",
+    "instruction": "应用阈值，将图像转换为黑白。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\480\\evaluation_report_20260723_014944.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\480\\480_rubric.json"
+  },
+  {
+    "task_id": "481",
+    "instruction": "使用高级滤镜增强图像边缘。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\481\\evaluation_report_20260723_014957.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\481\\481_rubric.json"
+  },
+  {
+    "task_id": "482",
+    "instruction": "对整个图像应用 4 像素的高斯模糊。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\482\\evaluation_report_20260723_015033.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\482\\482_rubric.json"
+  },
+  {
+    "task_id": "483",
+    "instruction": "使用中间值滤镜平滑来减少图像噪点。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\483\\evaluation_report_20260723_134506.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\483\\483_rubric.json"
+  },
+  {
+    "task_id": "484",
+    "instruction": "对图像应用浮雕效果以突出轮廓。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\484\\evaluation_report_20260723_015056.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\484\\484_rubric.json"
+  },
+  {
+    "task_id": "485",
+    "instruction": "转换为灰度并将图像稍微调亮。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\485\\evaluation_report_20260723_015110.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\485\\485_rubric.json"
+  },
+  {
+    "task_id": "486",
+    "instruction": "从左上角裁剪出一个小正方形。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\486\\evaluation_report_20260723_015128.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\486\\486_rubric.json"
+  },
+  {
+    "task_id": "487",
+    "instruction": "裁剪掉图像底部的四分之一区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\487\\evaluation_report_20260723_015138.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\487\\487_rubric.json"
+  },
+  {
+    "task_id": "488",
+    "instruction": "对中间调区域应用曝光过度效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\488\\evaluation_report_20260723_015154.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\488\\488_rubric.json"
+  },
+  {
+    "task_id": "489",
+    "instruction": "将图像旋转 -15 度，轻微逆时针。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\489\\evaluation_report_20260723_015208.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\489\\489_rubric.json"
+  },
+  {
+    "task_id": "490",
+    "instruction": "以双倍强度锐化图像。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\490\\evaluation_report_20260723_134521.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\490\\490_rubric.json"
+  },
+  {
+    "task_id": "491",
+    "instruction": "将图像对比度降低到 60%，以获得柔和效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\491\\evaluation_report_20260723_015230.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\491\\491_rubric.json"
+  },
+  {
+    "task_id": "492",
+    "instruction": "裁剪出一个居中的 200x200 区域。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\492\\evaluation_report_20260723_134540.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\492\\492_rubric.json"
+  },
+  {
+    "task_id": "493",
+    "instruction": "垂直翻转并只保留上半部分。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\493\\evaluation_report_20260723_015256.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\493\\493_rubric.json"
+  },
+  {
+    "task_id": "494",
+    "instruction": "将图像水平方向拉伸到双倍宽度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\494\\evaluation_report_20260723_015306.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\494\\494_rubric.json"
+  },
+  {
+    "task_id": "495",
+    "instruction": "同时增强红色并锐化。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\495\\evaluation_report_20260723_134603.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\495\\495_rubric.json"
+  },
+  {
+    "task_id": "496",
+    "instruction": "为图像叠加一层淡淡的蓝色色调。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\496\\evaluation_report_20260723_015340.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\496\\496_rubric.json"
+  },
+  {
+    "task_id": "497",
+    "instruction": "高亮边缘并混合以提高清晰度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\497\\evaluation_report_20260723_134619.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\497\\497_rubric.json"
+  },
+  {
+    "task_id": "498",
+    "instruction": "轻微提高亮度 10%。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\498\\evaluation_report_20260723_015406.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\498\\498_rubric.json"
+  },
+  {
+    "task_id": "499",
+    "instruction": "将图像去饱和到 25% 的颜色强度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\499\\evaluation_report_20260723_015515.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\499\\499_rubric.json"
+  },
+  {
+    "task_id": "500",
+    "instruction": "偏移图像色相以产生颜色变化效果。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\500\\evaluation_report_20260723_015527.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\500\\500_rubric.json"
+  },
+  {
+    "task_id": "501",
+    "instruction": "增强中央区域的视觉冲击力：提高该区域的对比度，将其转换为单色效果，添加轻柔的柔化，然后提升其亮度，最后加一点细微的清晰感，同时保持图像其余部分不变。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\501\\evaluation_report_20260723_134632.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\501\\501_rubric.json"
+  },
+  {
+    "task_id": "502",
+    "instruction": "通过将中心的设备区域变成柔和、更明亮的单色效果来吸引注意，同时保持周围区域为彩色；外部区域保持不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\502\\evaluation_report_20260723_134648.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\502\\502_rubric.json"
+  },
+  {
+    "task_id": "503",
+    "instruction": "请增强中央区域的对比度，然后稍微提高亮度，再在中心恢复一点清晰感，同时保持外部区域不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\503\\evaluation_report_20260723_134700.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\503\\503_rubric.json"
+  },
+  {
+    "task_id": "504",
+    "instruction": "请增强中央区域的对比度，然后稍微提高亮度，再在该处添加轻柔的虚化，同时保持外部区域不变。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\504\\evaluation_report_20260723_134711.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\504\\504_rubric.json"
+  },
+  {
+    "task_id": "505",
+    "instruction": "请增强中央区域的对比度，然后将其转换为单色效果，再在中心恢复一点清晰感，同时保持外部区域不变。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\505\\evaluation_report_20260723_015642.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\505\\505_rubric.json"
+  },
+  {
+    "task_id": "506",
+    "instruction": "请稍微提高亮度，然后提升整体清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\506\\evaluation_report_20260723_134728.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\506\\506_rubric.json"
+  },
+  {
+    "task_id": "507",
+    "instruction": "请增强中央区域的对比度，然后将其转换为单色效果，再稍微提高亮度，最后在中心恢复一点清晰感，同时保持外部区域不变。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\507\\evaluation_report_20260723_134739.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\507\\507_rubric.json"
+  },
+  {
+    "task_id": "508",
+    "instruction": "请将其转换为单色效果，然后在中心恢复一点清晰感，同时保持外部区域不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\508\\evaluation_report_20260723_152705.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\508\\508_rubric.json"
+  },
+  {
+    "task_id": "509",
+    "instruction": "请增强中央区域的对比度，然后将其转换为单色效果，再稍微提高亮度，最后在中心恢复一点清晰感，同时保持外部区域不变。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\509\\evaluation_report_20260723_015734.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\509\\509_rubric.json"
+  },
+  {
+    "task_id": "510",
+    "instruction": "请增强中央区域的对比度，然后稍微提高亮度，再在中心恢复一点清晰感，同时保持外部区域不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\510\\evaluation_report_20260723_134808.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\510\\510_rubric.json"
+  },
+  {
+    "task_id": "511",
+    "instruction": "请增强图像的对比度，然后将整张图像转换为单色效果，再稍微提高亮度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\511\\evaluation_report_20260723_134823.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\511\\511_rubric.json"
+  },
+  {
+    "task_id": "512",
+    "instruction": "请增强中央区域的对比度，然后将其转换为单色效果，再在该处添加轻柔的虚化，同时保持外部区域不变。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\512\\evaluation_report_20260723_134835.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\512\\512_rubric.json"
+  },
+  {
+    "task_id": "513",
+    "instruction": "请增强中央区域的对比度，然后将其转换为单色效果，再稍微提高亮度，同时保持外部区域不变。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\513\\evaluation_report_20260723_134845.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\513\\513_rubric.json"
+  },
+  {
+    "task_id": "514",
+    "instruction": "请增强中央区域的对比度，然后将其转换为单色效果，再在中心恢复一点清晰感，同时保持外部区域不变。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\514\\evaluation_report_20260723_134856.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\514\\514_rubric.json"
+  },
+  {
+    "task_id": "515",
+    "instruction": "请将图像稍微柔化。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\515\\evaluation_report_20260723_015851.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\515\\515_rubric.json"
+  },
+  {
+    "task_id": "516",
+    "instruction": "使用矩形选框工具选择位于中心的矩形区域，该区域大约覆盖图像宽度和高度中间一半的范围，然后仅提高该选区内部的对比度，同时保持周围区域不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\516\\evaluation_report_20260723_015903.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\516\\516_rubric.json"
+  },
+  {
+    "task_id": "517",
+    "instruction": "请将其转换为单色效果，然后在该处添加轻柔的虚化，同时保持外部区域不变。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\517\\evaluation_report_20260723_152713.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\517\\517_rubric.json"
+  },
+  {
+    "task_id": "518",
+    "instruction": "使用矩形选区隔离包含笔记本电脑和桌面的中央纵向区域，然后提亮并略微增强该区域的清晰度，同时使左右外侧部分基本保持不变，并以柔和混合的边界过渡。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\518\\evaluation_report_20260723_152723.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\518\\518_rubric.json"
+  },
+  {
+    "task_id": "519",
+    "instruction": "略微提高图像的整体对比度和色彩丰富度，使发光的红色“500”和屏幕细节显得更加生动，同时保留办公室背景并避免高光剪切。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\519\\evaluation_report_20260723_015941.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\519\\519_rubric.json"
+  },
+  {
+    "task_id": "520",
+    "instruction": "请增强中央区域的对比度，然后将其转换为单色效果，再稍微提高亮度，最后在中心恢复一点清晰感，同时保持外部区域不变。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\520\\evaluation_report_20260723_015957.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\520\\520_rubric.json"
+  },
+  {
+    "task_id": "521",
+    "instruction": "请增强图像的对比度，然后将图像稍微柔化。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\521\\evaluation_report_20260723_020018.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\521\\521_rubric.json"
+  },
+  {
+    "task_id": "522",
+    "instruction": "请增强图像的对比度，然后稍微提高亮度，再提升整体清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\522\\evaluation_report_20260723_134946.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\522\\522_rubric.json"
+  },
+  {
+    "task_id": "523",
+    "instruction": "请增强中央区域的对比度，然后将其转换为单色效果，同时保持外部区域不变。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\523\\evaluation_report_20260723_020047.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\523\\523_rubric.json"
+  },
+  {
+    "task_id": "524",
+    "instruction": "请增强图像的对比度，然后稍微提高亮度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\524\\evaluation_report_20260723_134956.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\524\\524_rubric.json"
+  },
+  {
+    "task_id": "525",
+    "instruction": "请增强中央区域的对比度，然后稍微提高亮度，再将其转换为单色效果，接着在该处添加轻柔的虚化，同时保持外部区域不变。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\525\\evaluation_report_20260723_135010.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\525\\525_rubric.json"
+  },
+  {
+    "task_id": "526",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，让中央恢复一点清晰度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\526\\evaluation_report_20260723_020131.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\526\\526_rubric.json"
+  },
+  {
+    "task_id": "527",
+    "instruction": "请提高图像的对比度，然后稍微提亮一些，再提升整体清晰度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\527\\evaluation_report_20260723_152734.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\527\\527_rubric.json"
+  },
+  {
+    "task_id": "528",
+    "instruction": "请提高中央区域的对比度，然后将其转为黑白效果，再在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\528\\evaluation_report_20260723_020202.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\528\\528_rubric.json"
+  },
+  {
+    "task_id": "529",
+    "instruction": "请提高图像的对比度，然后稍微提亮一些，再将整张图像转为黑白效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\529\\evaluation_report_20260723_135033.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\529\\529_rubric.json"
+  },
+  {
+    "task_id": "530",
+    "instruction": "使用矩形选框工具选择居中的矩形区域，覆盖图像宽度和高度大约中间一半的范围，然后仅提高所选区域内的对比度，同时保留其外部区域的原始外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\530\\evaluation_report_20260723_135042.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\530\\530_rubric.json"
+  },
+  {
+    "task_id": "531",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，让中央恢复一点清晰度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\531\\evaluation_report_20260723_020326.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\531\\531_rubric.json"
+  },
+  {
+    "task_id": "532",
+    "instruction": "请提高图像的对比度，然后稍微提亮一些，再将整张图像转为黑白效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\532\\evaluation_report_20260723_135058.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\532\\532_rubric.json"
+  },
+  {
+    "task_id": "533",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，让中央恢复一点清晰度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\533\\evaluation_report_20260723_020403.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\533\\533_rubric.json"
+  },
+  {
+    "task_id": "534",
+    "instruction": "请提高图像的对比度，然后稍微提亮一些，再提升整体清晰度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\534\\evaluation_report_20260723_135114.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\534\\534_rubric.json"
+  },
+  {
+    "task_id": "535",
+    "instruction": "请提高图像的对比度，然后稍微提亮一些，再提升整体清晰度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\535\\evaluation_report_20260723_152749.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\535\\535_rubric.json"
+  },
+  {
+    "task_id": "536",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，让中央恢复一点清晰度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\536\\evaluation_report_20260723_135141.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\536\\536_rubric.json"
+  },
+  {
+    "task_id": "537",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再在保持外部区域不变的情况下，将其转为黑白效果。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\537\\evaluation_report_20260723_020539.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\537\\537_rubric.json"
+  },
+  {
+    "task_id": "538",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\538\\evaluation_report_20260723_135158.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\538\\538_rubric.json"
+  },
+  {
+    "task_id": "539",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，让中央恢复一点清晰度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\539\\evaluation_report_20260723_020620.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\539\\539_rubric.json"
+  },
+  {
+    "task_id": "540",
+    "instruction": "请提高图像的对比度，然后稍微提亮一些。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\540\\evaluation_report_20260723_152805.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\540\\540_rubric.json"
+  },
+  {
+    "task_id": "541",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，让中央恢复一点清晰度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\541\\evaluation_report_20260723_020648.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\541\\541_rubric.json"
+  },
+  {
+    "task_id": "542",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\542\\evaluation_report_20260723_020702.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\542\\542_rubric.json"
+  },
+  {
+    "task_id": "543",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，让中央恢复一点清晰度。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\543\\evaluation_report_20260723_135229.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\543\\543_rubric.json"
+  },
+  {
+    "task_id": "544",
+    "instruction": "请稍微提亮一些，然后将其转为黑白效果，再在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\544\\evaluation_report_20260723_020732.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\544\\544_rubric.json"
+  },
+  {
+    "task_id": "545",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\545\\evaluation_report_20260723_020747.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\545\\545_rubric.json"
+  },
+  {
+    "task_id": "546",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\546\\evaluation_report_20260723_020801.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\546\\546_rubric.json"
+  },
+  {
+    "task_id": "547",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\547\\evaluation_report_20260723_020815.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\547\\547_rubric.json"
+  },
+  {
+    "task_id": "548",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\548\\evaluation_report_20260723_020828.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\548\\548_rubric.json"
+  },
+  {
+    "task_id": "549",
+    "instruction": "请提高中央区域的对比度，然后稍微提亮一些，再将其转为黑白效果，然后在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\549\\evaluation_report_20260723_135242.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\549\\549_rubric.json"
+  },
+  {
+    "task_id": "550",
+    "instruction": "请提高中央区域的对比度，然后将其转为黑白效果，再在保持外部区域不变的情况下，在该区域添加轻微的柔和模糊。",
+    "criteria_count": 3,
+    "report_source": "E:\\PSBench\\rubric_calibration\\550\\evaluation_report_20260723_020901.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\550\\550_rubric.json"
+  },
+  {
+    "task_id": "551",
+    "instruction": "打造精致的电影感：为整个图像加入温暖的金色色调；轻柔提升色彩丰富度；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\551\\evaluation_report_20260723_020911.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\551\\551_rubric.json"
+  },
+  {
+    "task_id": "552",
+    "instruction": "打造精致的电影感：为整个图像加入温暖的金色色调；加深阴影；轻微提亮高光；提高整体对比度；轻柔提升色彩丰富度；添加细微的边缘暗角以将注意力引向画面中心；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\552\\evaluation_report_20260723_020923.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\552\\552_rubric.json"
+  },
+  {
+    "task_id": "553",
+    "instruction": "创建浓郁的风格化效果：加深阴影；提高整体对比度；轻微压暗画面；降低饱和度以呈现克制的感觉；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\553\\evaluation_report_20260723_020933.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\553\\553_rubric.json"
+  },
+  {
+    "task_id": "554",
+    "instruction": "以雅致的电影调色为目标：略微提高整体亮度；降低饱和度以呈现克制的感觉；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\554\\evaluation_report_20260723_020945.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\554\\554_rubric.json"
+  },
+  {
+    "task_id": "555",
+    "instruction": "以雅致的电影调色为目标：为整个图像加入温暖的金色色调；加深阴影；轻微提亮高光；提高整体对比度；轻微压暗画面；降低饱和度以呈现克制的感觉；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\555\\evaluation_report_20260723_020954.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\555\\555_rubric.json"
+  },
+  {
+    "task_id": "556",
+    "instruction": "以雅致的电影调色为目标：为整个图像加入温暖的金色色调；加深阴影；提高整体对比度；略微提高整体亮度；轻柔提升色彩丰富度；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\556\\evaluation_report_20260723_021006.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\556\\556_rubric.json"
+  },
+  {
+    "task_id": "557",
+    "instruction": "打造精致的电影感：应用电影式分离色调，使高光偏暖、阴影偏冷；轻微提亮高光；提高整体对比度；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\557\\evaluation_report_20260723_021015.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\557\\557_rubric.json"
+  },
+  {
+    "task_id": "558",
+    "instruction": "构建统一的色彩氛围：加深阴影；提高整体对比度；轻微压暗画面；轻柔提升色彩丰富度；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\558\\evaluation_report_20260723_021025.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\558\\558_rubric.json"
+  },
+  {
+    "task_id": "559",
+    "instruction": "创建精致的电影调色效果，带有轻微提亮的高光、平滑的中间调过渡、略微加深的阴影，以及克制的色彩丰富度。保留明亮区域的细节，并使结果保持自然，而不是发灰或对比过强。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\559\\evaluation_report_20260723_152816.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\559\\559_rubric.json"
+  },
+  {
+    "task_id": "560",
+    "instruction": "构建统一的色彩氛围：应用电影式分离色调，使高光偏暖、阴影偏冷；轻微提亮高光；轻柔提升色彩丰富度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\560\\evaluation_report_20260723_135303.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\560\\560_rubric.json"
+  },
+  {
+    "task_id": "561",
+    "instruction": "营造统一的电影氛围：柔化对比度以获得更平坦的色调曲线；轻微压暗画面；细腻增强色彩丰富度；为细节添加轻微清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\561\\evaluation_report_20260723_135313.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\561\\561_rubric.json"
+  },
+  {
+    "task_id": "562",
+    "instruction": "为画面赋予富有戏剧性的色彩效果：为整个场景加入柔和的暖色偏移；轻微提亮高光以保留余量；适度提高整体亮度；降低饱和度以获得柔和低饱和外观；为细节添加轻微清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\562\\evaluation_report_20260723_135327.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\562\\562_rubric.json"
+  },
+  {
+    "task_id": "563",
+    "instruction": "以高级、风格化外观为目标：为色彩方案加入冷调的青蓝色倾向；轻微压暗画面；降低饱和度以获得柔和低饱和外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\563\\evaluation_report_20260723_021122.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\563\\563_rubric.json"
+  },
+  {
+    "task_id": "564",
+    "instruction": "打造精致的电影调色：加深阴影以增强纵深感；提高全局对比度以增强冲击力；轻微压暗画面；细腻增强色彩丰富度；为细节添加轻微清晰感；最后加上轻微的边缘暗角以将视线拉向画面中心。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\564\\evaluation_report_20260723_021131.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\564\\564_rubric.json"
+  },
+  {
+    "task_id": "565",
+    "instruction": "打造精致的电影调色：为整个场景加入柔和的暖色偏移；加深阴影以增强纵深感；降低饱和度以获得柔和低饱和外观；为细节添加轻微清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\565\\evaluation_report_20260723_021140.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\565\\565_rubric.json"
+  },
+  {
+    "task_id": "566",
+    "instruction": "构建平衡、现代的调色：应用分离色调，使高光偏暖、阴影偏冷并略偏青色；轻微提亮高光以保留余量；适度提高整体亮度；降低饱和度以获得柔和低饱和外观；为细节添加轻微清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\566\\evaluation_report_20260723_021151.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\566\\566_rubric.json"
+  },
+  {
+    "task_id": "567",
+    "instruction": "打造精致的电影调色：为整个场景加入柔和的暖色偏移；加深阴影以增强纵深感；轻微压暗画面；降低饱和度以获得柔和低饱和外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\567\\evaluation_report_20260723_021201.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\567\\567_rubric.json"
+  },
+  {
+    "task_id": "568",
+    "instruction": "营造统一的电影氛围：轻微压暗画面；为细节添加轻微清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\568\\evaluation_report_20260723_021212.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\568\\568_rubric.json"
+  },
+  {
+    "task_id": "569",
+    "instruction": "构建平衡、现代的调色：加深阴影以增强纵深感；柔化对比度以获得更平坦的色调曲线；轻微压暗画面；降低饱和度以获得柔和低饱和外观；轻微柔化纹理。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\569\\evaluation_report_20260723_135335.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\569\\569_rubric.json"
+  },
+  {
+    "task_id": "570",
+    "instruction": "打造精致的电影调色：为色彩方案加入冷调的青蓝色倾向；轻微提亮高光以保留余量；提高全局对比度以增强冲击力；适度提高整体亮度；降低饱和度以获得柔和低饱和外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\570\\evaluation_report_20260723_135345.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\570\\570_rubric.json"
+  },
+  {
+    "task_id": "571",
+    "instruction": "浓郁的电影调色，色彩方案带有冷调的青蓝色倾向；整体亮度适度提升；降低饱和度以保持克制；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\571\\evaluation_report_20260723_021244.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\571\\571_rubric.json"
+  },
+  {
+    "task_id": "572",
+    "instruction": "目标是平衡的电影感外观：加深阴影以增加纵深感；增强整体对比度；轻微压暗画面；提升色彩丰富度；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\572\\evaluation_report_20260723_021255.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\572\\572_rubric.json"
+  },
+  {
+    "task_id": "573",
+    "instruction": "整体外观：色彩方案带有冷调的青蓝色倾向；加深阴影以增加纵深感；增强整体对比度；提升色彩丰富度；增加一丝清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\573\\evaluation_report_20260723_021304.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\573\\573_rubric.json"
+  },
+  {
+    "task_id": "574",
+    "instruction": "这种处理会带来更深的阴影以增加纵深感；更强的整体对比度；轻微压暗画面；提升色彩丰富度。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\574\\evaluation_report_20260723_021313.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\574\\574_rubric.json"
+  },
+  {
+    "task_id": "575",
+    "instruction": "目标外观：加深阴影以增加纵深感；轻微提亮高光；增强整体对比度；提升色彩丰富度；增加一丝清晰感；添加轻微的边缘暗角以将注意力引向画面中心。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\575\\evaluation_report_20260723_135354.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\575\\575_rubric.json"
+  },
+  {
+    "task_id": "576",
+    "instruction": "创建浓郁的电影感调色，使色彩明显更饱满，阴影更深但保留细节，高光受到控制，主体与背景之间的分离感更强。保持肤色和中性色区域真实可信，避免过度饱和。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\576\\evaluation_report_20260723_021340.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\576\\576_rubric.json"
+  },
+  {
+    "task_id": "577",
+    "instruction": "目标是呈现一种平衡的电影感外观，色彩倾向带有冷调的青蓝偏色；高光略微提亮；整体亮度适度提升；降低饱和度以保持克制；纹理略微柔化。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\577\\evaluation_report_20260723_152824.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\577\\577_rubric.json"
+  },
+  {
+    "task_id": "578",
+    "instruction": "整体外观：加深阴影以增加层次感；场景轻微变暗；色彩更加浓郁。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\578\\evaluation_report_20260723_021359.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\578\\578_rubric.json"
+  },
+  {
+    "task_id": "579",
+    "instruction": "这种处理会带来更深的阴影以增加层次感；更柔和的对比曲线；场景轻微变暗；色彩更加浓郁；纹理略微柔化。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\579\\evaluation_report_20260723_021416.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\579\\579_rubric.json"
+  },
+  {
+    "task_id": "580",
+    "instruction": "去除强烈的洋红-青色偏色，营造更冷、更自然的色彩平衡。减少中间调和阴影中的红色与洋红，保持肤色真实可信，略微增强有用的色彩，轻微锐化主体，并避免高光剪切。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\580\\evaluation_report_20260723_152832.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\580\\580_rubric.json"
+  },
+  {
+    "task_id": "581",
+    "instruction": "目标是呈现一种平衡的电影感外观，特点是暖高光搭配偏冷、略偏青色的阴影；整体亮度适度提升。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\581\\evaluation_report_20260723_021439.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\581\\581_rubric.json"
+  },
+  {
+    "task_id": "582",
+    "instruction": "整体外观：暖高光搭配偏冷、略偏青色的阴影；整体亮度适度提升；色彩更加浓郁。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\582\\evaluation_report_20260723_021448.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\582\\582_rubric.json"
+  },
+  {
+    "task_id": "583",
+    "instruction": "这种处理会带来更深的阴影以增加层次感；场景轻微变暗；色彩更加浓郁；略微增加清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\583\\evaluation_report_20260723_021459.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\583\\583_rubric.json"
+  },
+  {
+    "task_id": "584",
+    "instruction": "目标外观：色彩倾向带有冷调的青蓝偏色；高光略微提亮；整体对比更强；整体亮度适度提升；降低饱和度以保持克制；略微增加清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\584\\evaluation_report_20260723_135434.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\584\\584_rubric.json"
+  },
+  {
+    "task_id": "585",
+    "instruction": "浓郁的电影感调色，带有场景轻微变暗；降低饱和度以保持克制；略微增加清晰感；添加轻微的边缘暗角，将视觉焦点向内收拢。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\585\\evaluation_report_20260723_021520.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\585\\585_rubric.json"
+  },
+  {
+    "task_id": "586",
+    "instruction": "目标是呈现一种平衡的电影感外观，特点是高光略微提亮；整体对比更强；整体亮度适度提升；色彩更加浓郁。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\586\\evaluation_report_20260723_135449.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\586\\586_rubric.json"
+  },
+  {
+    "task_id": "587",
+    "instruction": "整体外观：色彩倾向带有冷调的青蓝偏色；加深阴影以增加层次感；整体亮度适度提升；色彩更加浓郁；添加轻微的边缘暗角，将视觉焦点向内收拢。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\587\\evaluation_report_20260723_021546.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\587\\587_rubric.json"
+  },
+  {
+    "task_id": "588",
+    "instruction": "这种处理会带来更深的阴影以增加层次感；色彩更加浓郁；略微增加清晰感；添加轻微的边缘暗角，将视觉焦点向内收拢。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\588\\evaluation_report_20260723_021556.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\588\\588_rubric.json"
+  },
+  {
+    "task_id": "589",
+    "instruction": "目标外观：色彩倾向带有冷调的青蓝偏色；高光略微提亮；整体亮度适度提升；色彩更加浓郁；略微增加清晰感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\589\\evaluation_report_20260723_021611.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\589\\589_rubric.json"
+  },
+  {
+    "task_id": "590",
+    "instruction": "浓郁的电影感调色，带有更深的阴影以增加层次感；场景轻微变暗；色彩更加浓郁。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\590\\evaluation_report_20260723_021621.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\590\\590_rubric.json"
+  },
+  {
+    "task_id": "591",
+    "instruction": "降低整体曝光，营造更有氛围感的人像，同时提升色彩鲜艳度以获得更有冲击力的色调；将色彩平衡稍微偏向更冷的阴影，并添加轻微暗角以聚焦主体。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\591\\evaluation_report_20260723_021631.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\591\\591_rubric.json"
+  },
+  {
+    "task_id": "592",
+    "instruction": "将这张明亮且高饱和的图像转换为一张黑暗、低饱和、富有氛围感的人像：大幅降低曝光和整体饱和度，然后为高光加入轻微的暖色偏移以增加层次感。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\592\\evaluation_report_20260723_135459.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\592\\592_rubric.json"
+  },
+  {
+    "task_id": "593",
+    "instruction": "打造富有氛围感的电影人像：降低整体曝光，略微增加对比度，降低整体色彩饱和度，并将阴影推向冷调的蓝灰色。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\593\\evaluation_report_20260723_021652.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\593\\593_rubric.json"
+  },
+  {
+    "task_id": "594",
+    "instruction": "营造阳光亲吻般的电影感外观：从右上角添加柔和的光晕，整体色调调暖，略微加深对比，并保持主体干净清晰，同时让边缘带有轻柔的暗角感。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\594\\evaluation_report_20260723_021703.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\594\\594_rubric.json"
+  },
+  {
+    "task_id": "595",
+    "instruction": "通过去除强烈的紫色叠加效果来改造这张人像，恢复自然的背景和肤色，同时保持主体的红色连衣裙和嘴唇鲜艳且真实。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\595\\evaluation_report_20260723_152841.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\595\\595_rubric.json"
+  },
+  {
+    "task_id": "596",
+    "instruction": "通过将绿色植被转为温暖的橙色和金色色调、增强对比度，并在左上角加入发光的阳光效果，将场景转变为生动的秋日氛围，营造梦幻的季节感外观。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\596\\evaluation_report_20260723_021753.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\596\\596_rubric.json"
+  },
+  {
+    "task_id": "597",
+    "instruction": "将场景推向鲜艳、有冲击力的外观：提升整体饱和度，加深天空中的蓝色和草地中的绿色，并略微增加对比度，同时保持细节清晰锐利。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\597\\evaluation_report_20260723_021805.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\597\\597_rubric.json"
+  },
+  {
+    "task_id": "598",
+    "instruction": "提高整体亮度；降低全局对比度；降低整体饱和度；在右上角添加柔和的光晕。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\598\\evaluation_report_20260723_021815.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\598\\598_rubric.json"
+  },
+  {
+    "task_id": "599",
+    "instruction": "降低整体曝光，增加全局对比度，降低整体饱和度，冷却阴影/色调，并在左上角添加柔和的光晕。",
+    "criteria_count": 1,
+    "report_source": "E:\\PSBench\\rubric_calibration\\599\\evaluation_report_20260723_021827.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\599\\599_rubric.json"
+  },
+  {
+    "task_id": "600",
+    "instruction": "打造富有氛围感的人像：将背景去饱和至接近单色，同时保持主体自然，略微降低整体曝光，增加全局对比度，将阴影偏向更冷的色调（蓝色/青色），并添加轻微的边缘暗角。",
+    "criteria_count": 2,
+    "report_source": "E:\\PSBench\\rubric_calibration\\600\\evaluation_report_20260723_021839.json",
+    "rubric_output": "E:\\PSBench\\recovery_exact\\600\\600_rubric.json"
+  }
+]

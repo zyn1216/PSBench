@@ -1,0 +1,15 @@
+{
+  "id": "019",
+  "instruction": "Use the Type Tool to add the word 'HELLO' in green Arial text at 48 px near the upper-center area of the sky.",
+  "difficulty_level": "easy",
+  "type": "Text",
+  "resources": {
+    "input_file": "019_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "019_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "019_rubric.json"
+}

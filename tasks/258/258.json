@@ -1,0 +1,15 @@
+{
+  "id": "258",
+  "instruction": "Convert the scene largely to black and white while making the flowers emit a vivid luminous glow. Keep petal shapes recognizable with bright centers, soft halos, and subtle light spill against the monochrome surroundings.",
+  "difficulty_level": "hard",
+  "type": "Glowing Effect",
+  "resources": {
+    "input_file": "258_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "258_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "258_rubric.json"
+}

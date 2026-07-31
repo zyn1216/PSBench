@@ -1,0 +1,15 @@
+{
+  "id": "002",
+  "instruction": "Flip the image vertically.",
+  "difficulty_level": "easy",
+  "type": "Flip",
+  "resources": {
+    "input_file": "002_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "002_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "002_rubric.json"
+}

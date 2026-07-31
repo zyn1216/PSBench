@@ -1,0 +1,15 @@
+{
+  "id": "186",
+  "instruction": "Add noise to the entire image.",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "186_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "186_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "186_rubric.json"
+}

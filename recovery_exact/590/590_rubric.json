@@ -1,0 +1,10 @@
+{
+  "task_id": "590",
+  "instruction": "A rich cinematic grade with deeper shadows for added depth; a subtle darkening of the scene; more color richness.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: A rich cinematic grade with deeper shadows for added depth; a subtle darkening of the scene; more color richness. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

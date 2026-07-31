@@ -1,0 +1,15 @@
+{
+  "id": "064",
+  "instruction": "Flip horizontally, increase contrast by 20%, then sharpen using Unsharp Mask (amount 100%, radius 1, threshold 2).",
+  "difficulty_level": "medium",
+  "type": "Transform + Color Adjustment + Filter",
+  "resources": {
+    "input_file": "064_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "064_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "064_rubric.json"
+}

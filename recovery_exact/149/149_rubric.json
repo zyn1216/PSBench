@@ -1,0 +1,10 @@
+{
+  "task_id": "149",
+  "instruction": "Convert the image to a dramatic black and white effect with visible grain.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Convert the image to a dramatic black and white effect with visible grain. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

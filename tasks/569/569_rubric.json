@@ -1,0 +1,22 @@
+{
+  "task_id": "569",
+  "instruction": "Build a balanced, modern grade: deepen the shadows for stronger depth; soften contrast for a flatter tone curve; darken the scene a touch; subdue saturation for a muted look; soften textures subtly.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Build a balanced, modern grade: deepen the shadows for stronger depth. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: soften contrast for a flatter tone curve. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: darken the scene a touch; subdue saturation for a muted look. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_4",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: soften textures subtly. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

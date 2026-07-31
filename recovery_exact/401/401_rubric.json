@@ -1,0 +1,10 @@
+{
+  "task_id": "401",
+  "instruction": "Remove all printed text from the open book's left page and reconstruct clean blank paper that follows the page curvature, lighting, shadows, texture, and edges. Leave the rest of the book and surrounding background unchanged.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Remove all printed text from the open book's left page and reconstruct clean blank paper that follows the page curvature, lighting, shadows, texture, and edges. Leave the rest of the book and surrounding background unchanged. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

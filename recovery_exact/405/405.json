@@ -1,0 +1,15 @@
+{
+  "id": "405",
+  "instruction": "Add a dense block of white, left-aligned text about photography on the right side of the wooden background. Use a clear hierarchy with several bold phrases and smaller supporting text, while keeping the camera unobstructed on the left.",
+  "difficulty_level": "hard",
+  "type": "Typography+Layout",
+  "resources": {
+    "input_file": "405_start.png"
+  },
+  "reference_output": {
+    "expected_file": "405_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "405_rubric.json"
+}

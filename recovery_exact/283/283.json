@@ -1,0 +1,15 @@
+{
+  "id": "283",
+  "instruction": "Change the yellow foliage to natural fresh green tones while preserving the leaves' original brightness variations, veins, shadows, and surrounding branches. Leave non-leaf areas and the rest of the scene unchanged.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "283_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "283_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "283_rubric.json"
+}

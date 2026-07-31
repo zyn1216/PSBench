@@ -1,0 +1,15 @@
+{
+  "id": "583",
+  "instruction": "This treatment leads to deeper shadows for added depth; a subtle darkening of the scene; more color richness; a touch of added crispness.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "583_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "583_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "583_rubric.json"
+}

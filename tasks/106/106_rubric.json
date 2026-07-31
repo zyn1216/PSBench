@@ -1,0 +1,18 @@
+{
+  "task_id": "106",
+  "instruction": "Create a dark black-theme portrait grade: strongly subdue background colors, deepen shadows and contrast, keep skin slightly warm and natural, and add a subtle edge vignette without losing shadow detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a dark black-theme portrait grade: strongly subdue background colors, deepen shadows and contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: keep skin slightly warm and natural. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a subtle edge vignette without losing shadow detail. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

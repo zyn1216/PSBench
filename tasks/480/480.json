@@ -1,0 +1,15 @@
+{
+  "id": "480",
+  "instruction": "Apply threshold to convert the image to black and white.",
+  "difficulty_level": "easy",
+  "type": "Threshold",
+  "resources": {
+    "input_file": "480_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "480_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "480_rubric.json"
+}

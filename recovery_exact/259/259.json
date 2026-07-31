@@ -1,0 +1,15 @@
+{
+  "id": "259",
+  "instruction": "Surround the person with a clean electric-blue triangular neon frame. Use bright blue-white line cores, soft cyan halos, and realistic light spill while keeping the person sharply visible inside and in front of the triangle.",
+  "difficulty_level": "hard",
+  "type": "Glowing Effect",
+  "resources": {
+    "input_file": "259_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "259_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "259_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "072",
+  "instruction": "Rotate 15° clockwise, Smart Sharpen (amount 50%, radius 1.0px, reduce noise 10%), Warm shadows (red and yellow increase)",
+  "difficulty_level": "medium",
+  "type": "Transform + Sharpen + Color Adjustment",
+  "resources": {
+    "input_file": "072_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "072_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "072_rubric.json"
+}

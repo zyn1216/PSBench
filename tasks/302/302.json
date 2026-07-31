@@ -1,0 +1,15 @@
+{
+  "id": "302",
+  "instruction": "Flip the image vertically.",
+  "difficulty_level": "easy",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "302_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "302_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "302_rubric.json"
+}

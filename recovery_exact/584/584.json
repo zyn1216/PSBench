@@ -1,0 +1,15 @@
+{
+  "id": "584",
+  "instruction": "Target look: a cool, teal‑blue bias in the palette; slightly lifted highlights; stronger overall contrast; a modest rise in overall brightness; muted saturation for restraint; a touch of added crispness.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "584_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "584_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "584_rubric.json"
+}

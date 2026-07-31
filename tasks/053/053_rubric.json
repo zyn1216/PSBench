@@ -1,0 +1,22 @@
+{
+  "task_id": "053",
+  "instruction": "Resize the image to 1920 x 1080 pixels, rotate it 10 degrees clockwise with black exposed corners, sharpen the result, and increase contrast.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Resize the image to 1920 x 1080 pixels. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: rotate it 10 degrees clockwise with black exposed corners. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: sharpen the result. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_4",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

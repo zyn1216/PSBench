@@ -1,0 +1,15 @@
+{
+  "id": "442",
+  "instruction": "Create a motion-sequence composite by adding two progressively smaller copies of the woman farther down the road to the right. Preserve the original woman in the foreground and match all copies to the road perspective and misty lighting.",
+  "difficulty_level": "hard",
+  "type": "SubjectDuplication+Perspective",
+  "resources": {
+    "input_file": "442_start.png"
+  },
+  "reference_output": {
+    "expected_file": "442_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "442_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "115",
+  "instruction": "Create a deep moody cinematic grade by reducing color intensity, deepening shadows with cool tones, adding subtle warmth to highlights, and preserving recognizable facial detail.",
+  "difficulty_level": "hard",
+  "type": "Adjustment+ColorBalance+Curves",
+  "resources": {
+    "input_file": "115_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "115_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "115_rubric.json"
+}

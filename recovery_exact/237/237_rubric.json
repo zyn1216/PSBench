@@ -1,0 +1,10 @@
+{
+  "task_id": "237",
+  "instruction": "Give the image a watercolor-painting appearance while retaining some of the original photographic structure beneath it. Blend the painted texture softly so the result is bright and partially translucent rather than fully opaque.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly have a watercolor-painting appearance blended at moderate strength with recognizable original detail still showing through."
+    }
+  ]
+}

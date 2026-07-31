@@ -1,0 +1,15 @@
+{
+  "id": "110",
+  "instruction": "Create a romantic moody wedding grade with soft warm skin and highlights, a slightly desaturated background, muted green shadows, and gentle contrast that preserves facial and fabric texture.",
+  "difficulty_level": "hard",
+  "type": "Adjustment+ColorBalance+Curves",
+  "resources": {
+    "input_file": "110_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "110_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "110_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "053",
+  "instruction": "Resize the image to 1920x1080 pixels, rotate clockwise by 10 degrees with white background fill, apply Unsharp Mask (amount 150%, radius 1.5, threshold 3), and increase contrast by 12%.",
+  "difficulty_level": "medium",
+  "type": "Transform + Filter + Color Adjustment",
+  "resources": {
+    "input_file": "053_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "053_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "053_rubric.json"
+}

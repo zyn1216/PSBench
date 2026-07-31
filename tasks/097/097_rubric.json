@@ -1,0 +1,18 @@
+{
+  "task_id": "097",
+  "instruction": "Rotate image -20 degrees counterclockwise, add 4% uniform monochromatic noise, increase contrast by 10%",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Rotate image -20 degrees counterclockwise. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add 4% uniform monochromatic noise. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase contrast by 10%. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "568",
+  "instruction": "Create a cohesive cinematic mood: darken the scene a touch; add a light crispness to fine details.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "568_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "568_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "568_rubric.json"
+}

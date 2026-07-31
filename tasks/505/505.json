@@ -1,0 +1,15 @@
+{
+  "id": "505",
+  "instruction": "Please boost contrast in the central area, then turn it to a monochrome look, then restore a touch of crispness in the center while keeping the outer area unchanged.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "505_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "505_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "505_rubric.json"
+}

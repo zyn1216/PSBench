@@ -1,0 +1,15 @@
+{
+  "id": "425",
+  "instruction": "Convert the man into a bold high-contrast illustrated or posterized cutout, remove the original gray background, and place an irregular bright yellow geometric shape behind him on white. Preserve his recognizable pose and black clothing.",
+  "difficulty_level": "hard",
+  "type": "PosterIllustration",
+  "resources": {
+    "input_file": "425_start.png"
+  },
+  "reference_output": {
+    "expected_file": "425_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "425_rubric.json"
+}

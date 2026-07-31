@@ -1,0 +1,15 @@
+{
+  "id": "333",
+  "instruction": "Enhance brightness and contrast.",
+  "difficulty_level": "easy",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "333_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "333_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "333_rubric.json"
+}

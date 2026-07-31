@@ -1,0 +1,10 @@
+{
+  "task_id": "491",
+  "instruction": "Lower the image contrast to 60% for a soft look.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Lower the image contrast to 60% for a soft look. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "238",
+  "instruction": "Give the image a vintage brown tone, add a fading effect on the top half from left to right, and make that area brighter.",
+  "difficulty_level": "medium",
+  "type": "Filter+Mask+Adjustment",
+  "resources": {
+    "input_file": "238_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "238_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "238_rubric.json"
+}

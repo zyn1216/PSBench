@@ -1,0 +1,15 @@
+{
+  "id": "540",
+  "instruction": "Please boost contrast in the image, then lift the brightness a bit.",
+  "difficulty_level": "medium",
+  "type": "Adjustment",
+  "resources": {
+    "input_file": "540_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "540_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "540_rubric.json"
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "497",
+  "instruction": "Make prominent edges clearer and blend that enhancement back into the image for a crisp but natural result.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make prominent edges clearer. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: blend that enhancement back into the image for a crisp but natural result. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

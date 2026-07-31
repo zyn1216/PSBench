@@ -1,0 +1,15 @@
+{
+  "id": "211",
+  "instruction": "Make the top third of the image warmer with a brown tint, add a fading effect from left to right, and add a gentle blur to that area.",
+  "difficulty_level": "medium",
+  "type": "Selection+Filter+Mask+Blur",
+  "resources": {
+    "input_file": "211_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "211_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "211_rubric.json"
+}

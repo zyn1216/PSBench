@@ -1,0 +1,10 @@
+{
+  "task_id": "084",
+  "instruction": "Create a bright soft-focus overlay effect across the image: smooth fine detail with moderate blur while retaining enough underlying structure to produce a pale, low-saturation blended result.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply Gaussian Blur with radius 3. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

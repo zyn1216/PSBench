@@ -1,0 +1,15 @@
+{
+  "id": "103",
+  "instruction": "Create a dark, moody blue cinematic grade by cooling the overall palette toward deep blue and cyan, slightly lowering exposure, desaturating the shadows, and strengthening contrast while preserving important subject detail.",
+  "difficulty_level": "hard",
+  "type": "Adjustment+Filter+Action",
+  "resources": {
+    "input_file": "103_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "103_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "103_rubric.json"
+}

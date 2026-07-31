@@ -1,0 +1,15 @@
+{
+  "id": "469",
+  "instruction": "Invert all colors in the image.",
+  "difficulty_level": "easy",
+  "type": "Sharpen",
+  "resources": {
+    "input_file": "469_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "469_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "469_rubric.json"
+}

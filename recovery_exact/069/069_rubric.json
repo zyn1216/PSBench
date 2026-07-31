@@ -1,0 +1,11 @@
+{
+  "task_id": "069",
+  "instruction": "Resize to 800×800, Soft light glow (via blurred duplicate), Contrast -5%",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Resize to 800×800, Soft light glow (via blurred duplicate), Contrast -5%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

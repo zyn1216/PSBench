@@ -1,0 +1,10 @@
+{
+  "task_id": "489",
+  "instruction": "Rotate the image -15 degrees slightly counterclockwise.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Rotate the image -15 degrees slightly counterclockwise. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

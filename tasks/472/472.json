@@ -1,0 +1,15 @@
+{
+  "id": "472",
+  "instruction": "Increase image brightness by 10%.",
+  "difficulty_level": "easy",
+  "type": "Brightness",
+  "resources": {
+    "input_file": "472_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "472_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "472_rubric.json"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "127",
+  "instruction": "Create a tropical orange-and-teal grade with deep aqua water and background tones, warm soft-orange skin and highlights, and clear cinematic separation between cool shadows and warm areas without excessive saturation.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a tropical orange-and-teal grade with deep aqua water and background tones, warm soft-orange skin and highlights, and clear cinematic separation between cool shadows and warm areas without excessive saturation. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

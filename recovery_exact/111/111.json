@@ -1,0 +1,15 @@
+{
+  "id": "111",
+  "instruction": "Create a rich red-theme grade by shifting background foliage toward deep red and crimson, keeping the subject's skin natural, warming the shadows slightly, and preserving clear detail in the face and clothing.",
+  "difficulty_level": "hard",
+  "type": "Adjustment+SelectiveColor+HueSaturation+ColorBalance",
+  "resources": {
+    "input_file": "111_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "111_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "111_rubric.json"
+}

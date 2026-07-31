@@ -1,0 +1,15 @@
+{
+  "id": "136",
+  "instruction": "Create an orange-and-teal cinematic grade with warm orange skin and highlights, teal-cyan shadows and background tones, and balanced saturation that keeps the subject natural and clearly separated.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading",
+  "resources": {
+    "input_file": "136_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "136_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "136_rubric.json"
+}

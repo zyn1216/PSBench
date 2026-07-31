@@ -1,0 +1,15 @@
+{
+  "id": "444",
+  "instruction": "Add a large detailed planet with bright orange rings to the center-right of the galaxy image. Integrate it into the star field with realistic lighting, a shadowed side, and rings that pass naturally in front of and behind the planet.",
+  "difficulty_level": "hard",
+  "type": "PhotoComposite",
+  "resources": {
+    "input_file": "444_start.png"
+  },
+  "reference_output": {
+    "expected_file": "444_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "444_rubric.json"
+}

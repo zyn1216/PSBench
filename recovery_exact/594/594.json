@@ -1,0 +1,15 @@
+{
+  "id": "594",
+  "instruction": "Introduce a sun-kissed, cinematic look: add a soft light bloom from the top-right, warm up the overall tones, slightly deepen contrast, and keep the subject clean while edges feel gently vignetted.",
+  "difficulty_level": "hard",
+  "type": "Lighting+Color Styling",
+  "resources": {
+    "input_file": "594_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "594_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "594_rubric.json"
+}

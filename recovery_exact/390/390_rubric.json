@@ -1,0 +1,10 @@
+{
+  "task_id": "390",
+  "instruction": "Make details appear crisper across the image., Slightly increase overall brightness., Increase overall contrast.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Make details appear crisper across the image., Slightly increase overall brightness., Increase overall contrast. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

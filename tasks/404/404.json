@@ -1,0 +1,15 @@
+{
+  "id": "404",
+  "instruction": "Add a bold, uppercase white motivational title reading 'TURN YOUR DREAMS INTO YOUR REALITY' in the upper-right portion of the image. Arrange it as three compact lines, with the first and last lines larger than the middle line, and keep the astronaut unobstructed.",
+  "difficulty_level": "hard",
+  "type": "Typography",
+  "resources": {
+    "input_file": "404_start.png"
+  },
+  "reference_output": {
+    "expected_file": "404_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "404_rubric.json"
+}

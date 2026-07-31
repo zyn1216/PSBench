@@ -1,0 +1,15 @@
+{
+  "id": "225",
+  "instruction": "Reduce the image to 6 distinct color levels, focus on a rectangular area in the center, and make that area softly blurry.",
+  "difficulty_level": "medium",
+  "type": "Filter+Selection+Blur",
+  "resources": {
+    "input_file": "225_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "225_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "225_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "443",
+  "instruction": "Create a large transparent glass sphere around the distant person and reflected landscape, centered in the scene. Add realistic refraction, highlights, edge definition, and a soft shadow beneath the sphere while softly blurring the surrounding background.",
+  "difficulty_level": "hard",
+  "type": "SpaceComposite",
+  "resources": {
+    "input_file": "443_start.png"
+  },
+  "reference_output": {
+    "expected_file": "443_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "443_rubric.json"
+}

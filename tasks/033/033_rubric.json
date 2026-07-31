@@ -1,0 +1,10 @@
+{
+  "task_id": "033",
+  "instruction": "Use the Blur Tool to soften the clouds and distant mountains in the upper half of the image, while keeping the foreground grass relatively sharp.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Use the Blur Tool to soften the clouds and distant mountains in the upper half of the image, while keeping the foreground grass relatively sharp. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

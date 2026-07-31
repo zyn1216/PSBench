@@ -1,0 +1,18 @@
+{
+  "task_id": "286",
+  "instruction": "Give the person's skin a polished luminous finish with smooth tonal transitions, clean highlights on the forehead, cheeks, nose, and shoulders, and subtle healthy color. Retain pores and facial definition so the glossy appearance remains realistic.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the person's skin a polished luminous finish with smooth tonal transitions. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: clean highlights on the forehead, cheeks, nose, and shoulders, and subtle healthy color. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Retain pores and facial definition so the glossy appearance remains realistic. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

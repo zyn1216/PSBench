@@ -1,0 +1,18 @@
+{
+  "task_id": "112",
+  "instruction": "Create a sunlit golden grade with warm gold in the highlights and midtones, especially across the subject's skin and surroundings. Keep shadows slightly cooler for separation and retain texture without clipping bright areas.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a sunlit golden grade with warm gold in the highlights and midtones, especially across the subject's skin and surroundings. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep shadows slightly cooler for separation. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: retain texture without clipping bright areas. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "579",
+  "instruction": "This treatment leads to deeper shadows for added depth; a softened contrast curve; a subtle darkening of the scene; more color richness; slightly softened textures.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: This treatment leads to deeper shadows for added depth; a softened contrast curve; a subtle darkening of the scene; more color richness; slightly softened textures. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

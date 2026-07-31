@@ -1,0 +1,15 @@
+{
+  "id": "138",
+  "instruction": "Create a rich chocolate color grade with warm brown shadows, softly warmed midtones, restrained highlights, and natural skin tones. Keep the finish polished and avoid crushing dark detail.",
+  "difficulty_level": "hard",
+  "type": "ColorAdjustment",
+  "resources": {
+    "input_file": "138_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "138_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "138_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "511",
+  "instruction": "Please boost contrast in the image, then convert the whole image to a monochrome look, then lift the brightness a bit.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "511_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "511_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "511_rubric.json"
+}

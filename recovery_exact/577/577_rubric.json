@@ -1,0 +1,11 @@
+{
+  "task_id": "577",
+  "instruction": "Create a soft warm filmic look with a pink-beige color bias, slightly lifted brightness and highlights, reduced saturation, and gently softened texture.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Create a soft warm filmic look with a pink-beige color bias, slightly lifted brightness and highlights, reduced saturation, and gently softened texture."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

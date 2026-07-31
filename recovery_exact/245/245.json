@@ -1,0 +1,15 @@
+{
+  "id": "245",
+  "instruction": "Make the image less dramatic with softer contrast, focus on a round area in the center, and smooth out any graininess in that area.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Selection+Filter",
+  "resources": {
+    "input_file": "245_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "245_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "245_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "017",
+  "instruction": "Change the image canvas size to 1000x800 pixels.",
+  "difficulty_level": "easy",
+  "type": "Canvas",
+  "resources": {
+    "input_file": "017_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "017_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "017_rubric.json"
+}

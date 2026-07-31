@@ -1,0 +1,15 @@
+{
+  "id": "424",
+  "instruction": "Create an orange-red smoke and particle dispersion effect that breaks apart the man's right side and trails broadly across the right half of the image. Preserve his face, cap, hands, watch, and left side while replacing the background with a soft neutral gradient.",
+  "difficulty_level": "hard",
+  "type": "DispersionEffect",
+  "resources": {
+    "input_file": "424_start.png"
+  },
+  "reference_output": {
+    "expected_file": "424_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "424_rubric.json"
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "410",
+  "instruction": "Place the large uppercase white word 'QUICK' behind the woman so that her body overlaps and partially hides the middle of the lettering. Keep the woman fully visible and make the text span most of the image width.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Place the large uppercase white word 'QUICK' behind the woman so that her body overlaps and partially hides the middle of the lettering. Keep the woman fully visible. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: make the text span most of the image width. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

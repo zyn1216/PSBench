@@ -1,0 +1,15 @@
+{
+  "id": "031",
+  "instruction": "Apply Levels adjustment to increase black point by 10.",
+  "difficulty_level": "easy",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "031_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "031_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "031_rubric.json"
+}

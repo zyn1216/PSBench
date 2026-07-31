@@ -1,0 +1,18 @@
+{
+  "task_id": "436",
+  "instruction": "Replace the daytime sky with a dramatic purple-magenta night sky and glowing clouds, darken the field and woman to match the new lighting, and add a moon in the upper sky.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Replace the daytime sky with a dramatic purple-magenta night sky and glowing clouds. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: darken the field and woman to match the new lighting. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a moon in the upper sky. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

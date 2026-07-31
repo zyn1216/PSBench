@@ -1,0 +1,10 @@
+{
+  "task_id": "134",
+  "instruction": "Create a soft pastel wedding look with bright creamy whites, gentle blush-pink and peach tones, lifted shadows, low-to-moderate contrast, and preserved detail in skin, hair, and wedding clothing.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a soft pastel wedding look with bright creamy whites, gentle blush-pink and peach tones, lifted shadows, low-to-moderate contrast, and preserved detail in skin, hair, and wedding clothing. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "256",
+  "instruction": "Wrap both trees with numerous warm-white string lights that follow their trunks and branches. Give each bulb a small bright core and gentle golden halo, balance the density across both trees, and retain the nighttime surroundings.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Wrap both trees with numerous warm-white string lights that follow their trunks and branches. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give each bulb a small bright core and gentle golden halo, balance the density across both trees. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: retain the nighttime surroundings. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

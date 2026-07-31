@@ -1,0 +1,15 @@
+{
+  "id": "034",
+  "instruction": "Use the Brush Tool to paint a solid red circle approximately 100 pixels in diameter in the upper-right area of the blue sky.",
+  "difficulty_level": "easy",
+  "type": "Selection",
+  "resources": {
+    "input_file": "034_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "034_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "034_rubric.json"
+}

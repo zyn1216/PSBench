@@ -1,0 +1,15 @@
+{
+  "id": "040",
+  "instruction": "Convert the image to grayscale.",
+  "difficulty_level": "easy",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "040_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "040_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "040_rubric.json"
+}

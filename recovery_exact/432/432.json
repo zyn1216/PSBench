@@ -1,0 +1,15 @@
+{
+  "id": "432",
+  "instruction": "Transform the woman's portrait into a dark horror-style image on a black background. Separate the woman and her hand from the original background, render most of her skin nearly grayscale, retain vivid red lips and fingertips, and add realistic dark cracks spreading across the right side of her face.",
+  "difficulty_level": "hard",
+  "type": "HorrorPortraitEffect",
+  "resources": {
+    "input_file": "432_start.png"
+  },
+  "reference_output": {
+    "expected_file": "432_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "432_rubric.json"
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "238",
+  "instruction": "Rotate the image 90 degrees clockwise, convert it to black and white, and add the large white uppercase word 'FLOWER' near the bottom.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Rotate the image 90 degrees clockwise. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: convert it to black and white. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add the large white uppercase word 'FLOWER' near the bottom. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

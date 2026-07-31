@@ -1,0 +1,15 @@
+{
+  "id": "350",
+  "instruction": "Flip the entire image horizontally.",
+  "difficulty_level": "easy",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "350_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "350_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "350_rubric.json"
+}

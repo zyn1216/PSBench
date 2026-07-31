@@ -1,0 +1,15 @@
+{
+  "id": "413",
+  "instruction": "Give the white word 'SPEED' a strong vertical speed effect by extending and fading its lower portions downward into long dark-and-light streaks. Keep the original word sharp and readable at the top against the black background.",
+  "difficulty_level": "hard",
+  "type": "Typography+MotionEffect",
+  "resources": {
+    "input_file": "413_start.png"
+  },
+  "reference_output": {
+    "expected_file": "413_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "413_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "346",
+  "instruction": "Slightly reduce sharpness.",
+  "difficulty_level": "easy",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "346_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "346_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "346_rubric.json"
+}

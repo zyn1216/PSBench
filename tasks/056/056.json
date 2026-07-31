@@ -1,0 +1,15 @@
+{
+  "id": "056",
+  "instruction": "Flip the image vertically, resize to 1600x1600 pixels, apply Gaussian Blur radius 2, and increase exposure by +0.5.",
+  "difficulty_level": "medium",
+  "type": "Transform + Filter + Color Adjustment",
+  "resources": {
+    "input_file": "056_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "056_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "056_rubric.json"
+}

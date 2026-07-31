@@ -1,0 +1,15 @@
+{
+  "id": "320",
+  "instruction": "Posterize the image.",
+  "difficulty_level": "easy",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "320_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "320_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "320_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "307",
+  "instruction": "Increase brightness slightly.",
+  "difficulty_level": "easy",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "307_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "307_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "307_rubric.json"
+}

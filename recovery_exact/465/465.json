@@ -1,0 +1,15 @@
+{
+  "id": "465",
+  "instruction": "Flip the image horizontally to mirror it left-to-right.",
+  "difficulty_level": "easy",
+  "type": "Flip",
+  "resources": {
+    "input_file": "465_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "465_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "465_rubric.json"
+}

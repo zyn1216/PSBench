@@ -1,0 +1,15 @@
+{
+  "id": "558",
+  "instruction": "Build a cohesive color mood: deepen the shadows; increase overall contrast; darken the scene subtly; gently boost color richness; add a touch of crispness.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "558_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "558_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "558_rubric.json"
+}

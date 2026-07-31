@@ -1,0 +1,10 @@
+{
+  "task_id": "143",
+  "instruction": "Create a balanced teal-and-orange grade with teal shadows and environmental tones, warm orange skin and highlights, moderate cinematic contrast, and no excessive saturation.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a balanced teal-and-orange grade with teal shadows and environmental tones, warm orange skin and highlights, moderate cinematic contrast, and no excessive saturation. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

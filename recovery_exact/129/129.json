@@ -1,0 +1,15 @@
+{
+  "id": "129",
+  "instruction": "Create a red-and-teal portrait grade: shift the red top toward a richer warm red-orange, introduce teal-cyan into cooler shadows and background areas, and retain natural skin tone with stronger color separation.",
+  "difficulty_level": "hard",
+  "type": "Color Grading",
+  "resources": {
+    "input_file": "129_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "129_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "129_rubric.json"
+}

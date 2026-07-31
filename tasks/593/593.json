@@ -1,0 +1,15 @@
+{
+  "id": "593",
+  "instruction": "Create a moody cinematic portrait: lower overall exposure, slightly increase contrast, desaturate overall colors, and push shadows toward a cool blue-gray tone.",
+  "difficulty_level": "hard",
+  "type": "Lighting+Color Styling",
+  "resources": {
+    "input_file": "593_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "593_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "593_rubric.json"
+}

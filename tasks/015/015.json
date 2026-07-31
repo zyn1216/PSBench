@@ -1,0 +1,15 @@
+{
+  "id": "015",
+  "instruction": "Rotate the image 180 degrees.",
+  "difficulty_level": "easy",
+  "type": "Transform",
+  "resources": {
+    "input_file": "015_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "015_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "015_rubric.json"
+}

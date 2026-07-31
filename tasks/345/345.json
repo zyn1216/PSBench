@@ -1,0 +1,15 @@
+{
+  "id": "345",
+  "instruction": "Apply a black-to-white Gradient Map to convert the entire image to high-contrast monochrome.",
+  "difficulty_level": "easy",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "345_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "345_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "345_rubric.json"
+}

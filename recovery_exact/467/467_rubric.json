@@ -1,0 +1,11 @@
+{
+  "task_id": "467",
+  "instruction": "Apply a light, even blur across the entire image so edges and fine texture become slightly softer.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply a 2px Gaussian blur to the entire image. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

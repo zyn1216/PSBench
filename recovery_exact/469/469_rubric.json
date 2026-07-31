@@ -1,0 +1,11 @@
+{
+  "task_id": "469",
+  "instruction": "Sharpen the image strongly, making edges and fine textures much more pronounced while avoiding severe halos or noise amplification.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must show a strong visible increase in edge and fine-detail sharpness across the image while keeping the content recognizable."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

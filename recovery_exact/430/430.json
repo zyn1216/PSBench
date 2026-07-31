@@ -1,0 +1,15 @@
+{
+  "id": "430",
+  "instruction": "Reveal the woman's face and shoulders through a stack of rough horizontal black brush strokes on a white background. Keep the photograph partially transparent toward the stroke edges and preserve the hand-painted gaps and texture.",
+  "difficulty_level": "hard",
+  "type": "BrushRevealEffect",
+  "resources": {
+    "input_file": "430_start.png"
+  },
+  "reference_output": {
+    "expected_file": "430_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "430_rubric.json"
+}

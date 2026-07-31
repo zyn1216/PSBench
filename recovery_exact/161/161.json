@@ -1,0 +1,15 @@
+{
+  "id": "161",
+  "instruction": "Increase the contrast of the image",
+  "difficulty_level": "easy",
+  "type": "Color",
+  "resources": {
+    "input_file": "161_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "161_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "161_rubric.json"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "031",
+  "instruction": "Apply Levels adjustment to increase black point by 10.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply Levels adjustment to increase black point by 10. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

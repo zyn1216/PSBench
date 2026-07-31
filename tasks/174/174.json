@@ -1,0 +1,15 @@
+{
+  "id": "174",
+  "instruction": "Apply photo filter with warming filter to enhance the image.",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "174_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "174_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "174_rubric.json"
+}

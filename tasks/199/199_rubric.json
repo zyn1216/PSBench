@@ -1,0 +1,10 @@
+{
+  "task_id": "199",
+  "instruction": "Increase the brightness of the entire image using brightness/contrast adjustment",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Increase the brightness of the entire image using brightness/contrast adjustment. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

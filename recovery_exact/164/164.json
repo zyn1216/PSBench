@@ -1,0 +1,15 @@
+{
+  "id": "164",
+  "instruction": "Apply Gaussian blur with radius 5 pixels to the image",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "164_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "164_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "164_rubric.json"
+}

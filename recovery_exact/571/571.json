@@ -1,0 +1,15 @@
+{
+  "id": "571",
+  "instruction": "A rich cinematic grade with a cool, teal‑blue bias in the palette; a modest rise in overall brightness; muted saturation for restraint; a touch of added crispness.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "571_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "571_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "571_rubric.json"
+}

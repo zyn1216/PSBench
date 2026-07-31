@@ -1,0 +1,15 @@
+{
+  "task_id": "074",
+  "instruction": "Apply moderate HDR toning to increase dynamic range, Add 1.5% uniform monochromatic noise, Increase highlights +15%",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply moderate HDR toning to increase dynamic range. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add 1.5% uniform monochromatic noise, Increase highlights +15%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

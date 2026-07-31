@@ -1,0 +1,14 @@
+{
+  "task_id": "597",
+  "instruction": "Push the scene toward a vibrant, punchy look: boost overall saturation, deepen blues in the sky and greens in the grass, and add a touch more contrast while keeping details crisp.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Push the scene toward a vibrant, punchy look: boost overall saturation, deepen blues in the sky and greens in the grass. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a touch more contrast while keeping details crisp. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

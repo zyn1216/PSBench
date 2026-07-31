@@ -1,0 +1,10 @@
+{
+  "task_id": "129",
+  "instruction": "Create a red-and-teal portrait grade: shift the red top toward a richer warm red-orange, introduce teal-cyan into cooler shadows and background areas, and retain natural skin tone with stronger color separation.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a red-and-teal portrait grade: shift the red top toward a richer warm red-orange, introduce teal-cyan into cooler shadows and background areas, and retain natural skin tone with stronger color separation. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

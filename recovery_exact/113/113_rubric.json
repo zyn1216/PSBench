@@ -1,0 +1,18 @@
+{
+  "task_id": "113",
+  "instruction": "Give the portrait a polished golden-skin treatment: warm the skin toward a luminous honey-gold tone, brighten the facial highlights, retain natural shadow depth and skin texture, and keep the surrounding colors balanced rather than uniformly yellow.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Give the portrait a polished golden-skin treatment: warm the skin toward a luminous honey-gold tone. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: brighten the facial highlights, retain natural shadow depth and skin texture. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: keep the surrounding colors balanced rather than uniformly yellow. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

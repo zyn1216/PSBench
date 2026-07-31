@@ -1,0 +1,15 @@
+{
+  "id": "386",
+  "instruction": "Increase overall contrast., Make the image appear softly blurred., Make details appear crisper across the image., Slightly increase overall brightness.",
+  "difficulty_level": "medium",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "386_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "386_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "386_rubric.json"
+}

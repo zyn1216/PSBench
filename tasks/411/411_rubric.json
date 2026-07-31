@@ -1,0 +1,14 @@
+{
+  "task_id": "411",
+  "instruction": "Add the word 'Wood' as large thick lettering across the wooden background. Give the letters a realistic carved or raised wood appearance using matching wood texture, edge highlights, and dark depth shadows.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add the word 'Wood' as large thick lettering across the wooden background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the letters a realistic carved or raised wood appearance using matching wood texture, edge highlights, and dark depth shadows. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

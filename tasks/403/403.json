@@ -1,0 +1,15 @@
+{
+  "id": "403",
+  "instruction": "Add the large uppercase word 'METAL' across the center of the dark concrete texture. Give the letters a very dark metallic appearance with subtle surface texture, edge highlights, and dimensional depth while keeping them distinguishable from the gritty background.",
+  "difficulty_level": "hard",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "403_start.png"
+  },
+  "reference_output": {
+    "expected_file": "403_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "403_rubric.json"
+}

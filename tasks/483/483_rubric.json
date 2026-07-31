@@ -1,0 +1,10 @@
+{
+  "task_id": "483",
+  "instruction": "Apply the Find Edges filter to the entire image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply the Find Edges filter to the entire image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "045",
+  "instruction": "Add +10 to the red channel using Levels for midtones.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add +10 to the red channel using Levels for midtones. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

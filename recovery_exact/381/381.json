@@ -1,0 +1,15 @@
+{
+  "id": "381",
+  "instruction": "Slightly increase overall brightness., Make details appear crisper across the image., Make the image appear softly blurred.",
+  "difficulty_level": "medium",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "381_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "381_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "381_rubric.json"
+}

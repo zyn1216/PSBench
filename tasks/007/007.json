@@ -1,0 +1,15 @@
+{
+  "id": "007",
+  "instruction": "Convert the image to grayscale.",
+  "difficulty_level": "easy",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "007_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "007_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "007_rubric.json"
+}

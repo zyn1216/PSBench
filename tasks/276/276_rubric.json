@@ -1,0 +1,14 @@
+{
+  "task_id": "276",
+  "instruction": "Remove acne, scars, and uneven patches from the face, gently smooth the complexion while retaining pores, and enrich the lips and hair with deeper, healthier color. Keep the person's facial features and identity unchanged.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Remove acne, scars, and uneven patches from the face, gently smooth the complexion while retaining pores, and enrich the lips and hair with deeper, healthier color. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the person's facial features and identity unchanged. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "298",
+  "instruction": "Add a clean, thick white outline that closely follows the full silhouette of the person, including the hat, raised hand, clothing, and outer arm, while leaving the original background visible.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "298_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "298_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "298_rubric.json"
+}

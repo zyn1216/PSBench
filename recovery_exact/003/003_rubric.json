@@ -1,0 +1,10 @@
+{
+  "task_id": "003",
+  "instruction": "Resize the image to 800x600 pixels using bicubic interpolation.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Resize the image to 800x600 pixels using bicubic interpolation. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

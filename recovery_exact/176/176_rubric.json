@@ -1,0 +1,10 @@
+{
+  "task_id": "176",
+  "instruction": "Apply threshold adjustment to create a high contrast black and white effect.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply threshold adjustment to create a high contrast black and white effect. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

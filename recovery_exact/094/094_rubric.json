@@ -1,0 +1,14 @@
+{
+  "task_id": "094",
+  "instruction": "Flip the image vertically, apply a Lens Flare filter at the center, and increase brightness by 10%.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must be a top-to-bottom mirror of START: visible content swaps vertical position while the left-to-right orientation remains unchanged."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: apply a Lens Flare filter at the center, and increase brightness by 10%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

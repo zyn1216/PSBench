@@ -1,0 +1,15 @@
+{
+  "id": "020",
+  "instruction": "Adjust the hue of the image by +30 degrees.",
+  "difficulty_level": "easy",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "020_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "020_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "020_rubric.json"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "470",
+  "instruction": "Sharpen the image very gently to enhance subtle edges.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Sharpen the image very gently to enhance subtle edges. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

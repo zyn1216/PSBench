@@ -1,0 +1,10 @@
+{
+  "task_id": "419",
+  "instruction": "Create a rightward particle-dispersion effect on the man, breaking the back-right side of his head, shoulder, and torso into fine fragments that spread across the right half of the image. Keep his face, front arm, phone, and left side intact and recognizable.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a rightward particle-dispersion effect on the man, breaking the back-right side of his head, shoulder, and torso into fine fragments that spread across the right half of the image. Keep his face, front arm, phone, and left side intact and recognizable. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

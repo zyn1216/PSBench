@@ -1,0 +1,15 @@
+{
+  "id": "289",
+  "instruction": "Transform the mountain landscape into a convincing winter scene with white snow covering the ground, peaks, and suitable surfaces. Cool the overall atmosphere toward blue-gray, retain rock contours and depth, and keep the snow highlights detailed rather than pure white.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "289_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "289_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "289_rubric.json"
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "251",
+  "instruction": "Make the kangaroo the luminous focal point by surrounding its silhouette with a warm golden-orange glow. Add a brighter rim along the body and a soft light spill into the nearby dark surroundings while keeping the animal recognizable and the night background subdued.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make the kangaroo the luminous focal point by surrounding its silhouette with a warm golden-orange glow. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add a brighter rim along the body and a soft light spill into the nearby dark surroundings while keeping the animal recognizable and the night background subdued. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

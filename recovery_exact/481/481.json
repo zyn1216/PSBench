@@ -1,0 +1,15 @@
+{
+  "id": "481",
+  "instruction": "Emphasize the image's contours and important boundaries, producing clearer, more prominent edges while retaining the underlying scene.",
+  "difficulty_level": "easy",
+  "type": "edge_enhance",
+  "resources": {
+    "input_file": "481_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "481_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "481_rubric.json"
+}

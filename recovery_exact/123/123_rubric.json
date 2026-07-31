@@ -1,0 +1,10 @@
+{
+  "task_id": "123",
+  "instruction": "Create a dark, moody brown grade by shifting the scene toward deep chocolate and muted amber tones, lowering overall brightness, strengthening shadow depth, and retaining controlled highlights and recognizable subject detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a dark, moody brown grade by shifting the scene toward deep chocolate and muted amber tones, lowering overall brightness, strengthening shadow depth, and retaining controlled highlights and recognizable subject detail. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

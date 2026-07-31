@@ -1,0 +1,15 @@
+{
+  "id": "093",
+  "instruction": "Rotate the image approximately 10 degrees clockwise with gray exposed corners, then create a gray high-pass-style result that strongly emphasizes edges and fine texture across the image.",
+  "difficulty_level": "medium",
+  "type": "Transform + Filter + Color Adjustment",
+  "resources": {
+    "input_file": "093_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "093_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "093_rubric.json"
+}

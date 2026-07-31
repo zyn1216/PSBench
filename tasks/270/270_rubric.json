@@ -1,0 +1,10 @@
+{
+  "task_id": "270",
+  "instruction": "Add lighting to the person's face to create strong contrast between light and shadow areas.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add lighting to the person's face to create strong contrast between light and shadow areas. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

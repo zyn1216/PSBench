@@ -1,0 +1,10 @@
+{
+  "task_id": "034",
+  "instruction": "Use the Brush Tool to paint a solid red circle approximately 100 pixels in diameter in the upper-right area of the blue sky.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Use the Brush Tool to paint a solid red circle approximately 100 pixels in diameter in the upper-right area of the blue sky. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
+    }
+  ]
+}

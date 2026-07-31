@@ -1,0 +1,10 @@
+{
+  "task_id": "412",
+  "instruction": "Create a white three-dimensional cylindrical text form on the black background using repeated rows of the words 'ROUND TEXT'. Wrap and curve the lettering around the cylinder so the sides recede naturally in perspective.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a white three-dimensional cylindrical text form on the black background using repeated rows of the words 'ROUND TEXT'. Wrap and curve the lettering around the cylinder so the sides recede naturally in perspective. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "121",
+  "instruction": "Give the portrait a bright mango-inspired grade with warm yellow-orange clothing and skin highlights, a pale creamy background, softened contrast, and a clean airy finish while keeping skin natural.",
+  "difficulty_level": "hard",
+  "type": "Color Grading",
+  "resources": {
+    "input_file": "121_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "121_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "121_rubric.json"
+}

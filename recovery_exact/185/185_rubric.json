@@ -1,0 +1,10 @@
+{
+  "task_id": "185",
+  "instruction": "Add a green ellipse shape to the bottom-left corner of the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add a green ellipse shape to the bottom-left corner of the image. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "141",
+  "instruction": "Create a brown-and-white grade with warm brown shadows and midtones, clean creamy-white highlights, restrained saturation, and a soft polished contrast that preserves important texture.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a brown-and-white grade with warm brown shadows and midtones. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: clean creamy-white highlights, restrained saturation, and a soft polished contrast that preserves important texture. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

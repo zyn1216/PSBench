@@ -1,0 +1,11 @@
+{
+  "task_id": "571",
+  "instruction": "A rich cinematic grade with a cool, teal‑blue bias in the palette; a modest rise in overall brightness; muted saturation for restraint; a touch of added crispness.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: A rich cinematic grade with a cool, teal‑blue bias in the palette; a modest rise in overall brightness; muted saturation for restraint; a touch of added crispness. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

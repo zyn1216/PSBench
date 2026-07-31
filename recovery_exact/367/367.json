@@ -1,0 +1,15 @@
+{
+  "id": "367",
+  "instruction": "Increase overall contrast., Slightly increase overall brightness., Make details appear crisper across the image., Increase overall saturation slightly.",
+  "difficulty_level": "medium",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "367_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "367_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "367_rubric.json"
+}

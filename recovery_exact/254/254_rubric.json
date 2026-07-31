@@ -1,0 +1,10 @@
+{
+  "task_id": "254",
+  "instruction": "Turn the moose's antlers into a warm golden light source with bright cream-colored cores, orange outer glow, and soft illumination spreading onto the head and nearby dark background. Keep the antler shape clearly defined.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Turn the moose's antlers into a warm golden light source with bright cream-colored cores, orange outer glow, and soft illumination spreading onto the head and nearby dark background. Keep the antler shape clearly defined. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

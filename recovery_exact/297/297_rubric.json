@@ -1,0 +1,10 @@
+{
+  "task_id": "297",
+  "instruction": "Transform the scene into autumn by changing green foliage to a varied palette of yellow, orange, copper, and red-brown. Add gentle warm sunlight and richer contrast while preserving leaf texture, subject colors, and natural depth.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Transform the scene into autumn by changing green foliage to a varied palette of yellow, orange, copper, and red-brown. Add gentle warm sunlight and richer contrast while preserving leaf texture, subject colors, and natural depth. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

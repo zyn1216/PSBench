@@ -1,0 +1,15 @@
+{
+  "id": "435",
+  "instruction": "Replace the daytime sky with a dramatic purple-magenta night sky and glowing clouds, darken the field and girl to match the new lighting, and add a small crescent moon in the upper-right sky.",
+  "difficulty_level": "hard",
+  "type": "SkyReplacement+ColorGrading",
+  "resources": {
+    "input_file": "435_start.png"
+  },
+  "reference_output": {
+    "expected_file": "435_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "435_rubric.json"
+}

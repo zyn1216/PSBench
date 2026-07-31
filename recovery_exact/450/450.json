@@ -1,0 +1,15 @@
+{
+  "id": "450",
+  "instruction": "Keep the woman in the pink skirt sharp while strongly blurring the tree-lined road and surrounding background. Add a warm golden cinematic grade with brighter light behind and around her, while preserving her clothing colors and recognizable appearance.",
+  "difficulty_level": "hard",
+  "type": "BackgroundBlur+WarmColorGrading",
+  "resources": {
+    "input_file": "450_start.png"
+  },
+  "reference_output": {
+    "expected_file": "450_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "450_rubric.json"
+}

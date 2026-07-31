@@ -1,0 +1,11 @@
+{
+  "task_id": "189",
+  "instruction": "Remove the sepia appearance and restore natural color throughout the image, including the orange-red drink and purple flowers.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Remove the sepia appearance and restore natural color throughout the image, including the orange-red drink and purple flowers."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

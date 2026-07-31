@@ -1,0 +1,10 @@
+{
+  "task_id": "115",
+  "instruction": "Create a deep moody cinematic grade by reducing color intensity, deepening shadows with cool tones, adding subtle warmth to highlights, and preserving recognizable facial detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a deep moody cinematic grade by reducing color intensity, deepening shadows with cool tones, adding subtle warmth to highlights, and preserving recognizable facial detail. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

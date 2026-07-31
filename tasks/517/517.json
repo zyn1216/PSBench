@@ -1,0 +1,15 @@
+{
+  "id": "517",
+  "instruction": "Use a rectangular central region to create a much brighter, softly blurred effect while keeping the outer area unchanged.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "517_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "517_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "517_rubric.json"
+}

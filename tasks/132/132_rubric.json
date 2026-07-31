@@ -1,0 +1,10 @@
+{
+  "task_id": "132",
+  "instruction": "Create a luminous golden grade by warming highlights and midtones toward rich gold, keeping shadows slightly deeper and more neutral for separation, and preserving natural skin and texture without overexposing bright areas.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a luminous golden grade by warming highlights and midtones toward rich gold, keeping shadows slightly deeper and more neutral for separation, and preserving natural skin and texture without overexposing bright areas. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

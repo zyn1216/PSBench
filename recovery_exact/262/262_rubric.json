@@ -1,0 +1,11 @@
+{
+  "task_id": "262",
+  "instruction": "Make the small mushroom-like subject emit warm yellow-orange light, with a bright luminous cap and soft golden illumination spilling onto the nearby ground and dark background.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Make the small mushroom-like subject emit warm yellow-orange light, with a bright luminous cap and soft golden illumination spilling onto the nearby ground and dark background."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

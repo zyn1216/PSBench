@@ -1,0 +1,15 @@
+{
+  "id": "410",
+  "instruction": "Place the large uppercase white word 'QUICK' behind the woman so that her body overlaps and partially hides the middle of the lettering. Keep the woman fully visible and make the text span most of the image width.",
+  "difficulty_level": "hard",
+  "type": "Typography+SubjectOverlap",
+  "resources": {
+    "input_file": "410_start.png"
+  },
+  "reference_output": {
+    "expected_file": "410_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "410_rubric.json"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "524",
+  "instruction": "Please boost contrast in the image, then lift the brightness a bit.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Please boost contrast in the image, then lift the brightness a bit. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

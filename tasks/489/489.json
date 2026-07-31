@@ -1,0 +1,15 @@
+{
+  "id": "489",
+  "instruction": "Rotate the image -15 degrees slightly counterclockwise.",
+  "difficulty_level": "easy",
+  "type": "rotate_slightly",
+  "resources": {
+    "input_file": "489_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "489_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "489_rubric.json"
+}

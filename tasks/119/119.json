@@ -1,0 +1,15 @@
+{
+  "id": "119",
+  "instruction": "Colorize the black-and-white portrait with realistic warm skin, brown-blonde hair, defined red lips, subtle cool-toned eye makeup, and natural clothing colors while preserving facial detail and tonal depth.",
+  "difficulty_level": "hard",
+  "type": "Colorization+Retouching",
+  "resources": {
+    "input_file": "119_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "119_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "119_rubric.json"
+}

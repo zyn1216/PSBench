@@ -1,0 +1,14 @@
+{
+  "task_id": "108",
+  "instruction": "Shift the image's greens toward a warmer yellow-green palette, increase contrast moderately, preserve natural skin tones, and add a subtle edge vignette that draws attention toward the subject.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Shift the image's greens toward a warmer yellow-green palette, increase contrast moderately, preserve natural skin tones. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: add a subtle edge vignette that draws attention toward the subject. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

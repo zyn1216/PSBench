@@ -1,0 +1,18 @@
+{
+  "task_id": "557",
+  "instruction": "Craft a polished filmic look: apply a cinematic split‑tone with warm highlights and cooler shadows; lift the highlights slightly; increase overall contrast; add a touch of crispness.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Craft a polished filmic look: apply a cinematic split‑tone with warm highlights and cooler shadows; lift the highlights slightly. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase overall contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a touch of crispness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

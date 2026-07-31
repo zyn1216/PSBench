@@ -1,0 +1,11 @@
+{
+  "task_id": "575",
+  "instruction": "Target look: deeper shadows for added depth; slightly lifted highlights; stronger overall contrast; more color richness; a touch of added crispness; a faint edge vignette that pulls focus inward.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Target look: deeper shadows for added depth; slightly lifted highlights; stronger overall contrast; more color richness; a touch of added crispness; a faint edge vignette that pulls focus inward. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "332",
+  "instruction": "Add a soft vignette around the edges as a separate layer.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must show a soft vignette that gradually darkens the outer edges while leaving the central subject area comparatively brighter."
+    }
+  ]
+}

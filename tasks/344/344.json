@@ -1,0 +1,15 @@
+{
+  "id": "344",
+  "instruction": "Flip the image horizontally and increase its overall contrast.",
+  "difficulty_level": "easy",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "344_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "344_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "344_rubric.json"
+}

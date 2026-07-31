@@ -1,0 +1,15 @@
+{
+  "id": "195",
+  "instruction": "Apply a brown photo filter to the entire image",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "195_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "195_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "195_rubric.json"
+}

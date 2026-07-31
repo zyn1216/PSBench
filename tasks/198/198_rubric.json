@@ -1,0 +1,10 @@
+{
+  "task_id": "198",
+  "instruction": "Add a red horizontal line to the top of the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add a red horizontal line to the top of the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

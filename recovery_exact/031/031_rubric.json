@@ -1,0 +1,11 @@
+{
+  "task_id": "031",
+  "instruction": "Deepen the darkest tones slightly so blacks and deep shadows become richer, while retaining highlight detail and the original colors.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply Levels adjustment to increase black point by 10. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

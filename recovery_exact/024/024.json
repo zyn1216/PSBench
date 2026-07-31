@@ -1,0 +1,15 @@
+{
+  "id": "024",
+  "instruction": "Use the Type Tool to add the small white word 'sky' near the upper-center area of the sky without covering the main landscape.",
+  "difficulty_level": "easy",
+  "type": "Text",
+  "resources": {
+    "input_file": "024_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "024_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "024_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "265",
+  "instruction": "Beautify the portrait with cleaner, more even skin tone, softened blemishes and under-eye discoloration, subtly brighter facial highlights, and healthy color. Keep natural pores and facial structure and avoid a plastic or over-smoothed appearance.",
+  "difficulty_level": "hard",
+  "type": "Skin Retouching",
+  "resources": {
+    "input_file": "265_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "265_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "265_rubric.json"
+}

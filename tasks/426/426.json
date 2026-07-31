@@ -1,0 +1,15 @@
+{
+  "id": "426",
+  "instruction": "Create a surreal double-exposure composition from the woman's portrait: keep a large pale grayscale view of her face, place a smaller jumping man across the upper-right area, and blend a dark mountain landscape into the lower silhouette with soft misty transitions.",
+  "difficulty_level": "hard",
+  "type": "DoubleExposure+Composite",
+  "resources": {
+    "input_file": "426_start.png"
+  },
+  "reference_output": {
+    "expected_file": "426_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "426_rubric.json"
+}

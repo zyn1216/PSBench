@@ -1,0 +1,15 @@
+{
+  "id": "039",
+  "instruction": "Flip the image horizontally.",
+  "difficulty_level": "easy",
+  "type": "Transform",
+  "resources": {
+    "input_file": "039_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "039_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "039_rubric.json"
+}

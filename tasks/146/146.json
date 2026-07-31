@@ -1,0 +1,15 @@
+{
+  "id": "146",
+  "instruction": "Create an orange-and-black grade by shifting the subject and key highlights toward warm orange while darkening the background and shadows toward near-black. Keep the subject readable and retain texture in dark areas.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading",
+  "resources": {
+    "input_file": "146_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "146_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "146_rubric.json"
+}

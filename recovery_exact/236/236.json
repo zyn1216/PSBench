@@ -1,0 +1,15 @@
+{
+  "id": "236",
+  "instruction": "Reduce the image to 8 distinct color levels, add a circular fading effect from the center, and add a lens blur to that area.",
+  "difficulty_level": "medium",
+  "type": "Filter+Mask+Blur",
+  "resources": {
+    "input_file": "236_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "236_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "236_rubric.json"
+}

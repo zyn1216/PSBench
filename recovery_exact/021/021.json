@@ -1,0 +1,15 @@
+{
+  "id": "021",
+  "instruction": "Adjust the brightness of the image.",
+  "difficulty_level": "easy",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "021_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "021_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "021_rubric.json"
+}

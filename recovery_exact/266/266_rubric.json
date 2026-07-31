@@ -1,0 +1,10 @@
+{
+  "task_id": "266",
+  "instruction": "Create a high-end beauty-retouch result with even skin color, reduced blemishes and fine lines, refined highlight and shadow transitions, and crisp eyes, brows, lips, and hair. Preserve realistic skin texture and the person's identity.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a high-end beauty-retouch result with even skin color, reduced blemishes and fine lines, refined highlight and shadow transitions, and crisp eyes, brows, lips, and hair. Preserve realistic skin texture and the person's identity. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

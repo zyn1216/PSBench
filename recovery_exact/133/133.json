@@ -1,0 +1,15 @@
+{
+  "id": "133",
+  "instruction": "Create an orange-and-gray grade by warming the main subject and highlights toward orange while muting the background and cooler regions toward neutral gray, with clear contrast and natural detail.",
+  "difficulty_level": "hard",
+  "type": "Color Grading",
+  "resources": {
+    "input_file": "133_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "133_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "133_rubric.json"
+}

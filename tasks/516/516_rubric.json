@@ -1,0 +1,14 @@
+{
+  "task_id": "516",
+  "instruction": "Use the Rectangular Marquee Tool to select the centered rectangular region covering approximately the middle half of the image's width and height, then increase contrast only inside that selection while leaving the surrounding area unchanged.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Use the Rectangular Marquee Tool to select the centered rectangular region covering approximately the middle half of the image's width and height. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase contrast only inside that selection while leaving the surrounding area unchanged. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

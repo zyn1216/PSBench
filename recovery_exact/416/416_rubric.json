@@ -1,0 +1,10 @@
+{
+  "task_id": "416",
+  "instruction": "Add the large uppercase word 'MUSIC' across the center of the night city image. Place it within a clean white horizontal band while allowing the city photograph to show through the letter shapes as a cutout effect.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add the large uppercase word 'MUSIC' across the center of the night city image. Place it within a clean white horizontal band while allowing the city photograph to show through the letter shapes as a cutout effect. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

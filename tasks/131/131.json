@@ -1,0 +1,15 @@
+{
+  "id": "131",
+  "instruction": "Correct the image to a neutral, vivid appearance by removing unwanted color casts, balancing white and gray areas, improving tonal accuracy, and increasing color richness without oversaturation.",
+  "difficulty_level": "medium",
+  "type": "Color Correction",
+  "resources": {
+    "input_file": "131_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "131_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "131_rubric.json"
+}

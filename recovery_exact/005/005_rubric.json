@@ -1,0 +1,10 @@
+{
+  "task_id": "005",
+  "instruction": "Rotate the image 90 degrees clockwise.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must show START rotated 90 degrees clockwise, with the visible content and canvas orientation consistent with that rotation."
+    }
+  ]
+}

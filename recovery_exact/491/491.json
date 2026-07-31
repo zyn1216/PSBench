@@ -1,0 +1,15 @@
+{
+  "id": "491",
+  "instruction": "Lower the image contrast to 60% for a soft look.",
+  "difficulty_level": "easy",
+  "type": "adjust_contrast_low",
+  "resources": {
+    "input_file": "491_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "491_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "491_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "470",
+  "instruction": "Sharpen the image very gently to enhance subtle edges.",
+  "difficulty_level": "easy",
+  "type": "Sharpen",
+  "resources": {
+    "input_file": "470_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "470_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "470_rubric.json"
+}

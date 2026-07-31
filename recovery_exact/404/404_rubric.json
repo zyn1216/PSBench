@@ -1,0 +1,14 @@
+{
+  "task_id": "404",
+  "instruction": "Add a bold, uppercase white motivational title reading 'TURN YOUR DREAMS INTO YOUR REALITY' in the upper-right portion of the image. Arrange it as three compact lines, with the first and last lines larger than the middle line, and keep the astronaut unobstructed.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add a bold, uppercase white motivational title reading 'TURN YOUR DREAMS INTO YOUR REALITY' in the upper-right portion of the image. Arrange it as three compact lines, with the first and last lines larger than the middle line. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: keep the astronaut unobstructed. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "033",
+  "instruction": "Use the Blur Tool to soften the clouds and distant mountains in the upper half of the image, while keeping the foreground grass relatively sharp.",
+  "difficulty_level": "easy",
+  "type": "Selection",
+  "resources": {
+    "input_file": "033_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "033_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "033_rubric.json"
+}

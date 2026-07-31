@@ -1,0 +1,10 @@
+{
+  "task_id": "295",
+  "instruction": "Create a gold-and-blue grade by warming illuminated areas toward amber-gold and shifting shadows and environmental tones toward deep blue. Maintain clear subject separation, realistic skin, and detail at both ends of the tonal range.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a gold-and-blue grade by warming illuminated areas toward amber-gold and shifting shadows and environmental tones toward deep blue. Maintain clear subject separation, realistic skin, and detail at both ends of the tonal range. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

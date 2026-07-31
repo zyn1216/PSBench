@@ -1,0 +1,11 @@
+{
+  "task_id": "580",
+  "instruction": "Create a stylized magenta-and-cyan portrait grade with cool pink skin and shadows, vivid color separation, brighter highlights, and a subtly sharpened main subject.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Create a stylized magenta-and-cyan portrait grade with cool pink skin and shadows, vivid color separation, brighter highlights, and a subtly sharpened main subject."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "329",
+  "instruction": "Lighten only the center region .",
+  "difficulty_level": "easy",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "329_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "329_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "329_rubric.json"
+}

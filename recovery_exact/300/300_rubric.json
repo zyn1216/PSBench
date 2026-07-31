@@ -1,0 +1,10 @@
+{
+  "task_id": "300",
+  "instruction": "Create a teal-and-orange cinematic grade with cool teal shadows and background areas, warm orange skin and highlights, and enhanced contrast. Keep the subject natural and recognizable, preserve highlight and shadow detail, and avoid oversaturation.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a teal-and-orange cinematic grade with cool teal shadows and background areas, warm orange skin and highlights, and enhanced contrast. Keep the subject natural and recognizable, preserve highlight and shadow detail, and avoid oversaturation. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

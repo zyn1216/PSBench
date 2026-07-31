@@ -1,0 +1,14 @@
+{
+  "task_id": "387",
+  "instruction": "Slightly increase overall brightness., Increase overall saturation slightly., Make the image appear softly blurred.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Slightly increase overall brightness., Increase overall saturation slightly. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Make the image appear softly blurred. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "386",
+  "instruction": "Flip the image vertically, increase the overall saturation by about 35%, and use the Gradient Tool to add a black-to-transparent gradient that darkens the bottom third of the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must be a top-to-bottom mirror of START while preserving the left-to-right orientation."
+    },
+    {
+      "id": "criterion_2",
+      "description": "RESULT must show a clear overall increase in color saturation, approximately consistent with 35%."
+    },
+    {
+      "id": "criterion_3",
+      "description": "RESULT must show a black-to-transparent gradient that progressively darkens the bottom third of the image."
+    }
+  ]
+}

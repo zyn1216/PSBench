@@ -1,0 +1,15 @@
+{
+  "id": "233",
+  "instruction": "Make all the colors less vibrant, focus on the main subject, and make that area more dramatic with stronger contrast.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Selection+Adjustment",
+  "resources": {
+    "input_file": "233_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "233_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "233_rubric.json"
+}

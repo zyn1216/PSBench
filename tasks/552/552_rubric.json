@@ -1,0 +1,22 @@
+{
+  "task_id": "552",
+  "instruction": "Craft a polished filmic look: introduce a warm, golden cast across the image; deepen the shadows; lift the highlights slightly; increase overall contrast; gently boost color richness; add a subtle edge vignette to draw attention inward; add a touch of crispness.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Craft a polished filmic look: introduce a warm, golden cast across the image; deepen the shadows; lift the highlights slightly. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase overall contrast; gently boost color richness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a subtle edge vignette to draw attention inward. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_4",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a touch of crispness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

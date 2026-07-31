@@ -1,0 +1,15 @@
+{
+  "id": "315",
+  "instruction": "Crop left 20% of the image.",
+  "difficulty_level": "easy",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "315_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "315_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "315_rubric.json"
+}

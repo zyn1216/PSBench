@@ -1,0 +1,10 @@
+{
+  "task_id": "593",
+  "instruction": "Create a moody cinematic portrait: lower overall exposure, slightly increase contrast, desaturate overall colors, and push shadows toward a cool blue-gray tone.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a moody cinematic portrait: lower overall exposure, slightly increase contrast, desaturate overall colors, and push shadows toward a cool blue-gray tone. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

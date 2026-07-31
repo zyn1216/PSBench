@@ -1,0 +1,18 @@
+{
+  "task_id": "102",
+  "instruction": "Create a professional teal-and-orange cinematic grade: shift shadows and background tones toward teal, keep skin and warm highlights orange, and add strong but controlled contrast without clipping detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a professional teal-and-orange cinematic grade: shift shadows and background tones toward teal. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: keep skin and warm highlights orange. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add strong but controlled contrast without clipping detail. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

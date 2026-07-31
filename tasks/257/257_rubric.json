@@ -1,0 +1,14 @@
+{
+  "task_id": "257",
+  "instruction": "Make the globe model appear internally illuminated with a bright warm golden-orange core and a soft orange halo. Preserve the spherical form, stand, sleeping woman, and darkened surroundings.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make the globe model appear internally illuminated with a bright warm golden-orange core and a soft orange halo. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve the spherical form, stand, sleeping woman, and darkened surroundings. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

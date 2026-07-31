@@ -1,0 +1,11 @@
+{
+  "task_id": "294",
+  "instruction": "Apply a teal-and-gold cinematic grade with teal or cyan shadows and background tones, warm golden highlights and skin, and strong but controlled contrast. Preserve natural detail and avoid contaminating neutral areas with excessive color.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply a teal-and-gold cinematic grade with teal or cyan shadows and background tones, warm golden highlights and skin, and strong but controlled contrast. Preserve natural detail and avoid contaminating neutral areas with excessive color. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

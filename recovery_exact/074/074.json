@@ -1,0 +1,15 @@
+{
+  "id": "074",
+  "instruction": "Apply moderate HDR toning to increase dynamic range, Add 1.5% uniform monochromatic noise, Increase highlights +15%",
+  "difficulty_level": "medium",
+  "type": "Tone Mapping + Noise + Color Adjustment",
+  "resources": {
+    "input_file": "074_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "074_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "074_rubric.json"
+}

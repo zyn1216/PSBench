@@ -1,0 +1,15 @@
+{
+  "id": "270",
+  "instruction": "Add lighting to the person's face to create strong contrast between light and shadow areas.",
+  "difficulty_level": "hard",
+  "type": "Skin Retouching",
+  "resources": {
+    "input_file": "270_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "270_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "270_rubric.json"
+}

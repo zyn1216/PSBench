@@ -1,0 +1,10 @@
+{
+  "task_id": "103",
+  "instruction": "Create a dark, moody blue cinematic grade by cooling the overall palette toward deep blue and cyan, slightly lowering exposure, desaturating the shadows, and strengthening contrast while preserving important subject detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a dark, moody blue cinematic grade by cooling the overall palette toward deep blue and cyan, slightly lowering exposure, desaturating the shadows, and strengthening contrast while preserving important subject detail. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

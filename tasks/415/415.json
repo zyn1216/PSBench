@@ -1,0 +1,15 @@
+{
+  "id": "415",
+  "instruction": "Create the word 'LOVE' as large three-dimensional block letters centered on the light background. Fill the letter faces with photographic color and texture, add visible depth to the sides, and form irregular fragmented or dripping lower edges with a soft grounding shadow.",
+  "difficulty_level": "hard",
+  "type": "Typography+3DEffect",
+  "resources": {
+    "input_file": "415_start.png"
+  },
+  "reference_output": {
+    "expected_file": "415_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "415_rubric.json"
+}

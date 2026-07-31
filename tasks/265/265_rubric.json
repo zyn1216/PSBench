@@ -1,0 +1,14 @@
+{
+  "task_id": "265",
+  "instruction": "Beautify the portrait with cleaner, more even skin tone, softened blemishes and under-eye discoloration, subtly brighter facial highlights, and healthy color. Keep natural pores and facial structure and avoid a plastic or over-smoothed appearance.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Beautify the portrait with cleaner, more even skin tone, softened blemishes and under-eye discoloration, subtly brighter facial highlights, and healthy color. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep natural pores and facial structure and avoid a plastic or over-smoothed appearance. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

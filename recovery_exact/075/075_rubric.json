@@ -1,0 +1,11 @@
+{
+  "task_id": "075",
+  "instruction": "Horizontal flip, Cool split toning (shadows blue, highlights cyan), Soft drop shadow on subject, Contrast +10%",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Horizontal flip, Cool split toning (shadows blue, highlights cyan), Soft drop shadow on subject, Contrast +10%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

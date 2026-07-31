@@ -1,0 +1,15 @@
+{
+  "id": "411",
+  "instruction": "Add the word 'Wood' as large thick lettering across the wooden background. Give the letters a realistic carved or raised wood appearance using matching wood texture, edge highlights, and dark depth shadows.",
+  "difficulty_level": "hard",
+  "type": "Typography+WoodEffect",
+  "resources": {
+    "input_file": "411_start.png"
+  },
+  "reference_output": {
+    "expected_file": "411_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "411_rubric.json"
+}

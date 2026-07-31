@@ -1,0 +1,10 @@
+{
+  "task_id": "120",
+  "instruction": "Give the coastal portrait a faded moody grade by cooling the scene toward muted blue-gray, slightly darkening it, reducing vivid color, and adding restrained contrast while preserving the person and landscape detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Give the coastal portrait a faded moody grade by cooling the scene toward muted blue-gray, slightly darkening it, reducing vivid color, and adding restrained contrast while preserving the person and landscape detail. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

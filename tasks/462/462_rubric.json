@@ -1,0 +1,10 @@
+{
+  "task_id": "462",
+  "instruction": "Crop a 400×300 rectangle from the bottom-right area.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Crop a 400×300 rectangle from the bottom-right area. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

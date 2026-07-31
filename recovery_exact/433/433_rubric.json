@@ -1,0 +1,11 @@
+{
+  "task_id": "433",
+  "instruction": "Transform the woman's portrait into a dark horror-style image on a black background. Render most of her skin nearly grayscale, retain vivid red lips and fingertips, and add dark cracked texture spreading across the right side of her face.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Transform the woman's portrait into a dark horror-style image on a black background. Render most of her skin nearly grayscale, retain vivid red lips and fingertips, and add dark cracked texture spreading across the right side of her face."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

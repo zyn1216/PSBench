@@ -1,0 +1,15 @@
+{
+  "id": "441",
+  "instruction": "Remove the engraved word 'Love' from the front of the metal cup and reconstruct a clean, continuous metallic surface with matching texture, shading, and reflections.",
+  "difficulty_level": "hard",
+  "type": "TextRemoval+Retouching",
+  "resources": {
+    "input_file": "441_start.png"
+  },
+  "reference_output": {
+    "expected_file": "441_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "441_rubric.json"
+}

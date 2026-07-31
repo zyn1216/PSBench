@@ -1,0 +1,14 @@
+{
+  "task_id": "449",
+  "instruction": "Create a surreal miniature scene on the smartphone by placing a tipped red soda can across its screen and a small soccer player standing on the can. Match perspective and lighting and add a realistic dark shadow beneath the can.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a surreal miniature scene on the smartphone by placing a tipped red soda can across its screen and a small soccer player standing on the can. Match perspective and lighting. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: add a realistic dark shadow beneath the can. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

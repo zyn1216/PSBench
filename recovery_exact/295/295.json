@@ -1,0 +1,15 @@
+{
+  "id": "295",
+  "instruction": "Create a gold-and-blue grade by warming illuminated areas toward amber-gold and shifting shadows and environmental tones toward deep blue. Maintain clear subject separation, realistic skin, and detail at both ends of the tonal range.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "295_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "295_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "295_rubric.json"
+}

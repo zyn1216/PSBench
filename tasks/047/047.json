@@ -1,0 +1,15 @@
+{
+  "id": "047",
+  "instruction": "Apply Motion Blur with angle 0 degrees and distance 30 pixels.",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "047_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "047_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "047_rubric.json"
+}

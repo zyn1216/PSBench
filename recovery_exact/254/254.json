@@ -1,0 +1,15 @@
+{
+  "id": "254",
+  "instruction": "Turn the moose's antlers into a warm golden light source with bright cream-colored cores, orange outer glow, and soft illumination spreading onto the head and nearby dark background. Keep the antler shape clearly defined.",
+  "difficulty_level": "hard",
+  "type": "Glowing Effect",
+  "resources": {
+    "input_file": "254_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "254_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "254_rubric.json"
+}

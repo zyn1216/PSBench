@@ -1,0 +1,11 @@
+{
+  "task_id": "222",
+  "instruction": "Rotate the image 90 degrees clockwise and give the result a gently softened appearance while preserving the recognizable subject.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Rotate the image 90 degrees clockwise and give the result a gently softened appearance while preserving the recognizable subject."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

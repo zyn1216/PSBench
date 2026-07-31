@@ -1,0 +1,10 @@
+{
+  "task_id": "500",
+  "instruction": "Shift the image hue to give a color change effect.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Shift the image hue to give a color change effect. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

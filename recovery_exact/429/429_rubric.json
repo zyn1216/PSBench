@@ -1,0 +1,11 @@
+{
+  "task_id": "429",
+  "instruction": "Reveal a warm photograph of a reclining woman and surrounding lights inside several broad, rough black brush strokes on a white background. Keep the irregular painted edges visible and confine the photograph primarily to the brush-mark shape.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Reveal a warm photograph of a reclining woman and surrounding lights inside several broad, rough black brush strokes on a white background. Keep the irregular painted edges visible and confine the photograph primarily to the brush-mark shape."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

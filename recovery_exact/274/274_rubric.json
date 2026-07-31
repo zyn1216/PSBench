@@ -1,0 +1,14 @@
+{
+  "task_id": "274",
+  "instruction": "Smooth uneven facial skin and reduce small blemishes and rough patches while keeping pores, facial contours, eyes, lips, eyebrows, and hair crisp. The final skin should look clean and natural rather than blurred or plastic.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Smooth uneven facial skin. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: reduce small blemishes and rough patches while keeping pores, facial contours, eyes, lips, eyebrows, and hair crisp. The final skin should look clean and natural rather than blurred or plastic. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "091",
+  "instruction": "Resize image width to 1024 px maintaining aspect ratio, apply Gaussian Blur with radius 5, increase contrast by 15%",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Resize image width to 1024 px maintaining aspect ratio. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: apply Gaussian Blur with radius 5, increase contrast by 15%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "038",
+  "instruction": "Rotate the image clockwise by 90 degrees.",
+  "difficulty_level": "easy",
+  "type": "Transform",
+  "resources": {
+    "input_file": "038_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "038_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "038_rubric.json"
+}

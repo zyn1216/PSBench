@@ -1,0 +1,15 @@
+{
+  "id": "171",
+  "instruction": "Adjust hue/saturation to make the image more vibrant.",
+  "difficulty_level": "easy",
+  "type": "Color",
+  "resources": {
+    "input_file": "171_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "171_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "171_rubric.json"
+}

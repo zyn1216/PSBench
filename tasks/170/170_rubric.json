@@ -1,0 +1,10 @@
+{
+  "task_id": "170",
+  "instruction": "Apply curves adjustment to create an S-curve for better contrast.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply curves adjustment to create an S-curve for better contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

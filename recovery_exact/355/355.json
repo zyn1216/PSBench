@@ -1,0 +1,15 @@
+{
+  "id": "355",
+  "instruction": "Increase overall saturation slightly., Slightly increase overall brightness., Increase overall contrast., Make the image appear softly blurred.",
+  "difficulty_level": "medium",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "355_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "355_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "355_rubric.json"
+}

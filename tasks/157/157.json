@@ -1,0 +1,15 @@
+{
+  "id": "157",
+  "instruction": "Apply motion blur filter with angle 45 degrees and distance 20 pixels.",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "157_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "157_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "157_rubric.json"
+}

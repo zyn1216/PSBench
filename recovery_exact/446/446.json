@@ -1,0 +1,15 @@
+{
+  "id": "446",
+  "instruction": "Keep the woman in the yellow dress sharp while applying a strong shallow-depth-of-field blur to the trees, path, and surrounding background. Preserve a clean natural outline around her and retain the bright outdoor color palette.",
+  "difficulty_level": "hard",
+  "type": "BackgroundBlur",
+  "resources": {
+    "input_file": "446_start.png"
+  },
+  "reference_output": {
+    "expected_file": "446_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "446_rubric.json"
+}

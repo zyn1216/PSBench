@@ -1,0 +1,11 @@
+{
+  "task_id": "461",
+  "instruction": "Crop a 200×200 square from the top-left corner of the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must be exactly the 200x200 pixel crop from the extreme top-left corner of START. Do not require a prominent subject or balloon; compare the actual top-left texture and pixels directly."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

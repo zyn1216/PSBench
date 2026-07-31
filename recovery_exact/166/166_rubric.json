@@ -1,0 +1,11 @@
+{
+  "task_id": "166",
+  "instruction": "Increase edge definition and fine-detail clarity across the image with a restrained sharpening effect and minimal halos.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must show increased edge and fine-detail sharpness across the image without severe halos or loss of recognizable content."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

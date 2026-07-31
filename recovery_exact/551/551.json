@@ -1,0 +1,15 @@
+{
+  "id": "551",
+  "instruction": "Craft a polished filmic look: introduce a warm, golden cast across the image; gently boost color richness; add a touch of crispness.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "551_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "551_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "551_rubric.json"
+}

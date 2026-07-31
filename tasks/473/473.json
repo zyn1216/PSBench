@@ -1,0 +1,15 @@
+{
+  "id": "473",
+  "instruction": "Reduce image contrast by 25%.",
+  "difficulty_level": "easy",
+  "type": "Contrast",
+  "resources": {
+    "input_file": "473_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "473_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "473_rubric.json"
+}

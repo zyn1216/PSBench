@@ -1,0 +1,14 @@
+{
+  "task_id": "264",
+  "instruction": "Retouch the person's skin by removing noticeable blemishes, uneven patches, and distracting marks while gently smoothing rough texture. Preserve pores, facial contours, eyes, eyebrows, lips, and other defining features so the result remains natural.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Retouch the person's skin by removing noticeable blemishes, uneven patches, and distracting marks while gently smoothing rough texture. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve pores, facial contours, eyes, eyebrows, lips, and other defining features so the result remains natural. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

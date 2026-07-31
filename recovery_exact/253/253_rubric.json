@@ -1,0 +1,10 @@
+{
+  "task_id": "253",
+  "instruction": "Add a bright red social-media notification symbol near the center of the image, showing a white heart and the number '1' inside a rounded red square. Give it a strong luminous halo and reflected red light while keeping the person and dark background visible.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add a bright red social-media notification symbol near the center of the image, showing a white heart and the number '1' inside a rounded red square. Give it a strong luminous halo and reflected red light while keeping the person and dark background visible. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

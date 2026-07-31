@@ -1,0 +1,15 @@
+{
+  "id": "248",
+  "instruction": "Make the image brighter, focus on a round area in the bottom left corner, and make the colors more vibrant in that area.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Selection+Adjustment",
+  "resources": {
+    "input_file": "248_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "248_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "248_rubric.json"
+}

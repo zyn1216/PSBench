@@ -1,0 +1,15 @@
+{
+  "id": "264",
+  "instruction": "Retouch the person's skin by removing noticeable blemishes, uneven patches, and distracting marks while gently smoothing rough texture. Preserve pores, facial contours, eyes, eyebrows, lips, and other defining features so the result remains natural.",
+  "difficulty_level": "hard",
+  "type": "Skin Retouching",
+  "resources": {
+    "input_file": "264_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "264_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "264_rubric.json"
+}

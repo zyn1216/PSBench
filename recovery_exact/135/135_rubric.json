@@ -1,0 +1,10 @@
+{
+  "task_id": "135",
+  "instruction": "Create a polished blue-and-gold grade with cool blue shadows and background tones, warm golden highlights and skin, strong cinematic separation, and controlled contrast that preserves detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a polished blue-and-gold grade with cool blue shadows and background tones, warm golden highlights and skin, strong cinematic separation, and controlled contrast that preserves detail. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

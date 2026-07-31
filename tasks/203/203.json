@@ -1,0 +1,15 @@
+{
+  "id": "203",
+  "instruction": "Make a round area in the center of the image black and white, blur it softly, and add a glowing outline around it.",
+  "difficulty_level": "medium",
+  "type": "Selection+Adjustment+Filter+Effect",
+  "resources": {
+    "input_file": "203_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "203_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "203_rubric.json"
+}

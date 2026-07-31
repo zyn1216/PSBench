@@ -1,0 +1,15 @@
+{
+  "id": "272",
+  "instruction": "Give the person's skin a soft glamorous glow by evening the complexion, reducing minor imperfections, adding luminous highlights to the forehead, cheeks, and nose, and maintaining gentle shadow modeling. Preserve facial detail and realistic skin texture.",
+  "difficulty_level": "hard",
+  "type": "Skin Retouching",
+  "resources": {
+    "input_file": "272_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "272_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "272_rubric.json"
+}

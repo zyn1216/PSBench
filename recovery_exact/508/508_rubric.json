@@ -1,0 +1,11 @@
+{
+  "task_id": "508",
+  "instruction": "Apply a monochrome treatment only to the central rectangular region and slightly increase detail clarity within that region, while keeping the outer area in its original color and appearance.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Apply a monochrome treatment only to the central rectangular region and slightly increase detail clarity within that region, while keeping the outer area in its original color and appearance."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

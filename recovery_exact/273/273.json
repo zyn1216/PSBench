@@ -1,0 +1,15 @@
+{
+  "id": "273",
+  "instruction": "Remove visible acne marks, blemishes, and distracting wrinkles from the face while preserving pores and facial identity. Finish with a balanced portrait grade that improves skin warmth, contrast, and color richness without oversaturation.",
+  "difficulty_level": "hard",
+  "type": "Skin Retouching",
+  "resources": {
+    "input_file": "273_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "273_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "273_rubric.json"
+}

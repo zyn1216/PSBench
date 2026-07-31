@@ -1,0 +1,10 @@
+{
+  "task_id": "130",
+  "instruction": "Create a dreamy neon portrait grade with vibrant cyan and pink lighting, stronger contrast, crisp subject detail, and a soft luminous glow around existing lights while keeping skin tone natural.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a dreamy neon portrait grade with vibrant cyan and pink lighting, stronger contrast, crisp subject detail, and a soft luminous glow around existing lights while keeping skin tone natural. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

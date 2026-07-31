@@ -1,0 +1,15 @@
+{
+  "id": "590",
+  "instruction": "A rich cinematic grade with deeper shadows for added depth; a subtle darkening of the scene; more color richness.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "590_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "590_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "590_rubric.json"
+}

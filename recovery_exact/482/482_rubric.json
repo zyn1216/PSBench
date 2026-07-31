@@ -1,0 +1,10 @@
+{
+  "task_id": "482",
+  "instruction": "Apply a clearly visible moderate blur uniformly across the image, softening fine details and edges.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply a 4-pixel Gaussian blur across the image. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

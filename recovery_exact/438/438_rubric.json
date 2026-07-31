@@ -1,0 +1,11 @@
+{
+  "task_id": "438",
+  "instruction": "Add a woman in a flowing white dress to the center-right of the landscape, standing on or beside the narrow path. Match her scale, lighting, color, and edges to the field and sky so she appears naturally present.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add a woman in a flowing white dress to the center-right of the landscape, standing on or beside the narrow path. Match her scale, lighting, color, and edges to the field and sky so she appears naturally present. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

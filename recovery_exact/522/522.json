@@ -1,0 +1,15 @@
+{
+  "id": "522",
+  "instruction": "Please boost contrast in the image, then lift the brightness a bit, then increase overall crispness.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "522_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "522_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "522_rubric.json"
+}

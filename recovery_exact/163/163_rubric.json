@@ -1,0 +1,10 @@
+{
+  "task_id": "163",
+  "instruction": "Add a text layer with the word 'Hello' in black color.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly contain the word 'Hello' in black text."
+    }
+  ]
+}

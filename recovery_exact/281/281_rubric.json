@@ -1,0 +1,11 @@
+{
+  "task_id": "281",
+  "instruction": "Cut out the tree and its immediate ground area from the original background, preserving the foliage, branches, trunk, and natural lower edge against a transparent checkerboard background.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Cut out the tree and its immediate ground area from the original background, preserving the foliage, branches, trunk, and natural lower edge against a transparent checkerboard background."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

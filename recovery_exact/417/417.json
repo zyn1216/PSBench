@@ -1,0 +1,15 @@
+{
+  "id": "417",
+  "instruction": "Turn the portrait into a dark typographic composition made from repeated instances of the word 'LOVE'. Use mostly light gray and white text with a few warm yellow accents, while preserving the woman's recognizable face and hair beneath the text pattern.",
+  "difficulty_level": "hard",
+  "type": "Typography+PortraitEffect",
+  "resources": {
+    "input_file": "417_start.png"
+  },
+  "reference_output": {
+    "expected_file": "417_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "417_rubric.json"
+}

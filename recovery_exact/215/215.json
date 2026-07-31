@@ -1,0 +1,15 @@
+{
+  "id": "215",
+  "instruction": "Give the image a watercolor painting effect, add black text running vertically down the left side, and make the details more prominent.",
+  "difficulty_level": "medium",
+  "type": "Filter+Text+Enhancement",
+  "resources": {
+    "input_file": "215_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "215_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "215_rubric.json"
+}

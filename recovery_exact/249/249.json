@@ -1,0 +1,15 @@
+{
+  "id": "249",
+  "instruction": "Give the image a vintage brown tone, make it square by keeping only the center, and add a lens blur to the result.",
+  "difficulty_level": "medium",
+  "type": "Filter+Crop+Blur",
+  "resources": {
+    "input_file": "249_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "249_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "249_rubric.json"
+}

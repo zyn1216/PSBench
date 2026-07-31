@@ -1,0 +1,15 @@
+{
+  "id": "587",
+  "instruction": "Overall appearance: a cool, teal‑blue bias in the palette; deeper shadows for added depth; a modest rise in overall brightness; more color richness; a faint edge vignette that pulls focus inward.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "587_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "587_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "587_rubric.json"
+}

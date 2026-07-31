@@ -1,0 +1,15 @@
+{
+  "id": "180",
+  "instruction": "Apply a brown gradient map to the entire image.",
+  "difficulty_level": "easy",
+  "type": "Color",
+  "resources": {
+    "input_file": "180_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "180_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "180_rubric.json"
+}

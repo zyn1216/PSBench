@@ -1,0 +1,10 @@
+{
+  "task_id": "183",
+  "instruction": "Add a gradient mask to the bottom of the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must show a visible smooth gradient fade along the bottom of the image, with the transition progressing gradually rather than ending at a hard boundary."
+    }
+  ]
+}

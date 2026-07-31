@@ -1,0 +1,10 @@
+{
+  "task_id": "263",
+  "instruction": "Make the oil lamp look actively lit, with a bright warm flame or light center, golden-orange illumination inside the lamp, and a soft halo spreading into the surrounding darkness. Retain the lamp's metal and glass detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Make the oil lamp look actively lit, with a bright warm flame or light center, golden-orange illumination inside the lamp, and a soft halo spreading into the surrounding darkness. Retain the lamp's metal and glass detail. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

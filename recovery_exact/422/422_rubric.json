@@ -1,0 +1,10 @@
+{
+  "task_id": "422",
+  "instruction": "Create a particle-dispersion portrait by breaking away the upper-right side of the woman's head and the right side of her body into many small fragments drifting to the right. Keep the left side of her face and her expression sharp and recognizable.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a particle-dispersion portrait by breaking away the upper-right side of the woman's head and the right side of her body into many small fragments drifting to the right. Keep the left side of her face and her expression sharp and recognizable. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "554",
+  "instruction": "Aim for a tasteful cinematic grade: raise overall brightness a bit; mute the saturation for a subdued feel; add a touch of crispness.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "554_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "554_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "554_rubric.json"
+}

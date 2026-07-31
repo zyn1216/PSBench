@@ -1,0 +1,15 @@
+{
+  "id": "567",
+  "instruction": "Craft a polished filmic grade: introduce a gentle warm cast across the scene; deepen the shadows for stronger depth; darken the scene a touch; subdue saturation for a muted look.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "567_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "567_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "567_rubric.json"
+}

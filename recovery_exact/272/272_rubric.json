@@ -1,0 +1,11 @@
+{
+  "task_id": "272",
+  "instruction": "Give the person's skin a soft glamorous glow by evening the complexion, reducing minor imperfections, adding luminous highlights to the forehead, cheeks, and nose, and maintaining gentle shadow modeling. Preserve facial detail and realistic skin texture.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Give the person's skin a soft glamorous glow by evening the complexion, reducing minor imperfections, adding luminous highlights to the forehead, cheeks, and nose, and maintaining gentle shadow modeling. Preserve facial detail and realistic skin texture. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

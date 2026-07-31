@@ -1,0 +1,15 @@
+{
+  "id": "071",
+  "instruction": "Shadows add red +15, Highlights +10%, Add 2% uniform monochromatic noise",
+  "difficulty_level": "medium",
+  "type": "Color Adjustment + Noise",
+  "resources": {
+    "input_file": "071_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "071_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "071_rubric.json"
+}

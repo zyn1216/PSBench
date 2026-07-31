@@ -1,0 +1,15 @@
+{
+  "id": "433",
+  "instruction": "Make the road substantially darker and richer, increasing contrast so the asphalt appears deep charcoal while the yellow center lines and white edge lines stand out clearly. Preserve the blue sky and desert landscape for a natural but more dramatic result.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading",
+  "resources": {
+    "input_file": "433_start.png"
+  },
+  "reference_output": {
+    "expected_file": "433_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "433_rubric.json"
+}

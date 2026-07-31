@@ -1,0 +1,14 @@
+{
+  "task_id": "070",
+  "instruction": "Vertical flip, Adjust color balance (shadows add cyan, highlights add red and yellow), Sharpen entire image",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Vertical flip, Adjust color balance (shadows add cyan, highlights add red and yellow). Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Sharpen entire image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

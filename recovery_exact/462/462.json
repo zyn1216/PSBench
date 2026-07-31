@@ -1,0 +1,15 @@
+{
+  "id": "462",
+  "instruction": "Crop a 400×300 rectangle from the bottom-right area.",
+  "difficulty_level": "easy",
+  "type": "Crop",
+  "resources": {
+    "input_file": "462_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "462_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "462_rubric.json"
+}

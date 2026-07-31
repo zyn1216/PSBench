@@ -1,0 +1,15 @@
+{
+  "id": "570",
+  "instruction": "Craft a polished filmic grade: introduce a cool, teal‑blue bias to the palette; lift the highlights slightly for headroom; increase global contrast for punch; raise overall brightness moderately; subdue saturation for a muted look.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "570_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "570_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "570_rubric.json"
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "255",
+  "instruction": "Strengthen every visible light source with a soft atmospheric halo, using bright centers that fade smoothly into the surrounding darkness. Preserve the original placement of the lights and avoid obscuring nearby scene detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Strengthen every visible light source with a soft atmospheric halo, using bright centers that fade smoothly into the surrounding darkness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve the original placement of the lights and avoid obscuring nearby scene detail. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

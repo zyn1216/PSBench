@@ -1,0 +1,15 @@
+{
+  "id": "201",
+  "instruction": "Make the left side of the image brighter and add a soft, blurred effect that fades from top to bottom.",
+  "difficulty_level": "medium",
+  "type": "Selection+Adjustment+Mask+Filter",
+  "resources": {
+    "input_file": "201_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "201_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "201_rubric.json"
+}

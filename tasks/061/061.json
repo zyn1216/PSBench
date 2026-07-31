@@ -1,0 +1,15 @@
+{
+  "id": "061",
+  "instruction": "Crop the image to a centered 4:5 portrait composition, apply a warm sepia Photo Filter, and add 10% monochromatic Gaussian noise across the entire image.",
+  "difficulty_level": "medium",
+  "type": "Filter + Color Adjustment",
+  "resources": {
+    "input_file": "061_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "061_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "061_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "452",
+  "instruction": "Flip the image horizontally from left to right.",
+  "difficulty_level": "easy",
+  "type": "Flip",
+  "resources": {
+    "input_file": "452_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "452_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "452_rubric.json"
+}

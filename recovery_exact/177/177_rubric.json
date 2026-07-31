@@ -1,0 +1,10 @@
+{
+  "task_id": "177",
+  "instruction": "Crop the top-left 200x200 pixels of the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Crop the top-left 200x200 pixels of the image. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

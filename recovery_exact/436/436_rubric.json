@@ -1,0 +1,11 @@
+{
+  "task_id": "436",
+  "instruction": "Replace the daytime sky with a dramatic purple-magenta night sky and glowing clouds, darken the field and the existing girl to match the new lighting, and add a small crescent moon in the upper-right sky.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Replace the daytime sky with a dramatic purple-magenta night sky and glowing clouds, darken the field and the existing girl to match the new lighting, and add a small crescent moon in the upper-right sky."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

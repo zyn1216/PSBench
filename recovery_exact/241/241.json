@@ -1,0 +1,15 @@
+{
+  "id": "241",
+  "instruction": "Give the image a blue color scheme, focus on a round area in the top left corner, and make the colors less vibrant in that area.",
+  "difficulty_level": "medium",
+  "type": "Filter+Selection+Adjustment",
+  "resources": {
+    "input_file": "241_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "241_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "241_rubric.json"
+}

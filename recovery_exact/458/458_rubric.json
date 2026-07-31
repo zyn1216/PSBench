@@ -1,0 +1,11 @@
+{
+  "task_id": "458",
+  "instruction": "Increase fine edge clarity slightly across the image while keeping the sharpening natural and avoiding visible halos.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Sharpen the image slightly using basic sharpening filter. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

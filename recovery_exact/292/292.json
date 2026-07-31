@@ -1,0 +1,15 @@
+{
+  "id": "292",
+  "instruction": "Create a vivid blue-and-pink neon grade, placing cool blue or cyan tones in the shadows and background and bright pink-magenta tones in the lights and signage. Keep the subject readable and preserve detail in the glowing areas.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "292_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "292_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "292_rubric.json"
+}

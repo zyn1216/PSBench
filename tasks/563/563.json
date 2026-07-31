@@ -1,0 +1,15 @@
+{
+  "id": "563",
+  "instruction": "Aim for a premium, stylized look: introduce a cool, teal‑blue bias to the palette; darken the scene a touch; subdue saturation for a muted look.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "563_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "563_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "563_rubric.json"
+}

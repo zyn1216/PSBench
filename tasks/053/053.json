@@ -1,0 +1,15 @@
+{
+  "id": "053",
+  "instruction": "Resize the image to 1920 x 1080 pixels, rotate it 10 degrees clockwise with black exposed corners, sharpen the result, and increase contrast.",
+  "difficulty_level": "medium",
+  "type": "Transform + Filter + Color Adjustment",
+  "resources": {
+    "input_file": "053_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "053_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "053_rubric.json"
+}

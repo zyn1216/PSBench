@@ -1,0 +1,15 @@
+{
+  "id": "585",
+  "instruction": "A rich cinematic grade with a subtle darkening of the scene; muted saturation for restraint; a touch of added crispness; a faint edge vignette that pulls focus inward.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "585_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "585_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "585_rubric.json"
+}

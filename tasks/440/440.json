@@ -1,0 +1,15 @@
+{
+  "id": "440",
+  "instruction": "Remove the jumping person completely from the lakeside image and reconstruct the pale water, distant mountains, shoreline, and foreground rocks so no visible trace of the person remains.",
+  "difficulty_level": "hard",
+  "type": "ObjectRemoval",
+  "resources": {
+    "input_file": "440_start.png"
+  },
+  "reference_output": {
+    "expected_file": "440_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "440_rubric.json"
+}

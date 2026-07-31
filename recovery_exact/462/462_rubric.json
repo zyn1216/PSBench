@@ -1,0 +1,11 @@
+{
+  "task_id": "462",
+  "instruction": "Crop a 400×300 rectangle from the bottom-right area.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Crop a 400×300 rectangle from the bottom-right area. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

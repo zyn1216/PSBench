@@ -1,0 +1,15 @@
+{
+  "id": "227",
+  "instruction": "Convert the image to black and white and create a soft tonal fade across the right half.",
+  "difficulty_level": "medium",
+  "type": "Filter+Mask+Adjustment",
+  "resources": {
+    "input_file": "227_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "227_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "227_rubric.json"
+}

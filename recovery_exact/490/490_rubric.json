@@ -1,0 +1,11 @@
+{
+  "task_id": "490",
+  "instruction": "Apply strong sharpening across the image so fine edges and textures appear substantially crisper than in START.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Sharpen the image with double intensity. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "100",
+  "instruction": "Apply Lens Flare at bottom-left, increase brightness by 15%, rotate image 90 degrees clockwise",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Apply the requested edits in sequence. Because the lens flare is added at the bottom-left before the image is rotated 90 degrees clockwise, RESULT should show the flare near the upper-left after rotation, together with increased brightness."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "456",
+  "instruction": "Increase image brightness by 25 percent.",
+  "difficulty_level": "easy",
+  "type": "Brightness",
+  "resources": {
+    "input_file": "456_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "456_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "456_rubric.json"
+}

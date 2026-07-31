@@ -1,0 +1,15 @@
+{
+  "id": "200",
+  "instruction": "Add a purple triangle shape to the bottom-right corner of the image.",
+  "difficulty_level": "easy",
+  "type": "Shape",
+  "resources": {
+    "input_file": "200_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "200_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "200_rubric.json"
+}

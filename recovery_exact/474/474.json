@@ -1,0 +1,15 @@
+{
+  "id": "474",
+  "instruction": "Enhance contrast of the image by 30%.",
+  "difficulty_level": "easy",
+  "type": "Contrast",
+  "resources": {
+    "input_file": "474_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "474_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "474_rubric.json"
+}

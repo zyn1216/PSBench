@@ -1,0 +1,14 @@
+{
+  "task_id": "508",
+  "instruction": "Use a rectangular central region to create a bright monochrome effect and increase crispness inside that region while keeping the surrounding image in its original color.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Use a rectangular central region to create a bright monochrome effect. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase crispness inside that region while keeping the surrounding image in its original color. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "150",
+  "instruction": "Create a vintage Tumblr-style grade with softly faded contrast, muted colors, warm beige highlights, slightly cool lifted shadows, and a subtle nostalgic finish while preserving the subject and composition.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading",
+  "resources": {
+    "input_file": "150_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "150_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "150_rubric.json"
+}

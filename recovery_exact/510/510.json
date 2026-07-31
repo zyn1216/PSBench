@@ -1,0 +1,15 @@
+{
+  "id": "510",
+  "instruction": "Please boost contrast in the central area, then lift the brightness a bit, then restore a touch of crispness in the center while keeping the outer area unchanged.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "510_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "510_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "510_rubric.json"
+}

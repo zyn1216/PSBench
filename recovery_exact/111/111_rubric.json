@@ -1,0 +1,10 @@
+{
+  "task_id": "111",
+  "instruction": "Create a rich red-theme grade by shifting background foliage toward deep red and crimson, keeping the subject's skin natural, warming the shadows slightly, and preserving clear detail in the face and clothing.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a rich red-theme grade by shifting background foliage toward deep red and crimson, keeping the subject's skin natural, warming the shadows slightly, and preserving clear detail in the face and clothing. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

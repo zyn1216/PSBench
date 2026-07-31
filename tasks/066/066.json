@@ -1,0 +1,15 @@
+{
+  "id": "066",
+  "instruction": "Crop to 2:1 centered, rotate 30 degrees clockwise, apply Motion Blur (angle 30°, distance 15), and desaturate by 40%.",
+  "difficulty_level": "medium",
+  "type": "Transform + Filter + Color Adjustment",
+  "resources": {
+    "input_file": "066_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "066_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "066_rubric.json"
+}

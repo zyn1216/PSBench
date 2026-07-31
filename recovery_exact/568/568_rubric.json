@@ -1,0 +1,10 @@
+{
+  "task_id": "568",
+  "instruction": "Create a cohesive cinematic mood: darken the scene a touch; add a light crispness to fine details.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a cohesive cinematic mood: darken the scene a touch; add a light crispness to fine details. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

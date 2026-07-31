@@ -1,0 +1,15 @@
+{
+  "id": "294",
+  "instruction": "Apply a teal-and-gold cinematic grade with teal or cyan shadows and background tones, warm golden highlights and skin, and strong but controlled contrast. Preserve natural detail and avoid contaminating neutral areas with excessive color.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "294_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "294_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "294_rubric.json"
+}

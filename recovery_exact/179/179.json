@@ -1,0 +1,15 @@
+{
+  "id": "179",
+  "instruction": "Add a drop shadow effect with offset 100 pixels and color gray.",
+  "difficulty_level": "easy",
+  "type": "Effect",
+  "resources": {
+    "input_file": "179_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "179_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "179_rubric.json"
+}

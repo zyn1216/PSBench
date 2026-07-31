@@ -1,0 +1,10 @@
+{
+  "task_id": "481",
+  "instruction": "Emphasize the image's contours and important boundaries, producing clearer, more prominent edges while retaining the underlying scene.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Enhance edges of the image using advanced filter. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

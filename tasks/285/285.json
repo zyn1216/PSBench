@@ -1,0 +1,15 @@
+{
+  "id": "285",
+  "instruction": "Recover the overexposed areas so bright regions regain visible texture and tonal separation. Reduce harsh highlights and excessive glare while keeping the overall scene naturally bright and preserving the existing shadows and colors.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "285_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "285_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "285_rubric.json"
+}

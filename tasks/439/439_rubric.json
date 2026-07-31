@@ -1,0 +1,10 @@
+{
+  "task_id": "439",
+  "instruction": "Transform the green mountain valley into a warm autumn scene by shifting the grass and vegetation toward golden orange and brown, adding richer sunset-like contrast, and making the sky more dramatic while preserving the road and mountain detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Transform the green mountain valley into a warm autumn scene by shifting the grass and vegetation toward golden orange and brown, adding richer sunset-like contrast, and making the sky more dramatic while preserving the road and mountain detail. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

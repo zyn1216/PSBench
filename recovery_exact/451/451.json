@@ -1,0 +1,15 @@
+{
+  "id": "451",
+  "instruction": "Crop a 300×300 square from the center of the image.",
+  "difficulty_level": "easy",
+  "type": "Crop",
+  "resources": {
+    "input_file": "451_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "451_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "451_rubric.json"
+}

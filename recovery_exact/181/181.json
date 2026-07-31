@@ -1,0 +1,15 @@
+{
+  "id": "181",
+  "instruction": "Add vertical text 'Sample' to the left side of the image.",
+  "difficulty_level": "easy",
+  "type": "Text",
+  "resources": {
+    "input_file": "181_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "181_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "181_rubric.json"
+}

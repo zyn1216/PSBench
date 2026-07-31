@@ -1,0 +1,22 @@
+{
+  "task_id": "561",
+  "instruction": "Create a cohesive cinematic mood: soften contrast for a flatter tone curve; darken the scene a touch; enhance color richness delicately; add a light crispness to fine details.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a cohesive cinematic mood: soften contrast for a flatter tone curve. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: darken the scene a touch. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: enhance color richness delicately. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_4",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a light crispness to fine details. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "257",
+  "instruction": "Make the globe model appear internally illuminated with a bright cyan-blue core, glowing geographic outlines, and a soft blue halo around its edge. Preserve the spherical form, stand, and dark surroundings.",
+  "difficulty_level": "hard",
+  "type": "Glowing Effect",
+  "resources": {
+    "input_file": "257_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "257_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "257_rubric.json"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "247",
+  "instruction": "Give the image a watercolor painting effect / focus on the main subject / make that area darker",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the image a watercolor painting effect / focus on the main subject / make that area darker. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

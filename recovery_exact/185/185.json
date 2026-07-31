@@ -1,0 +1,15 @@
+{
+  "id": "185",
+  "instruction": "Add a green ellipse shape to the bottom-left corner of the image.",
+  "difficulty_level": "easy",
+  "type": "Shape",
+  "resources": {
+    "input_file": "185_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "185_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "185_rubric.json"
+}

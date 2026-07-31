@@ -1,0 +1,14 @@
+{
+  "task_id": "092",
+  "instruction": "Crop image to 3:2 ratio centered, apply Motion Blur with angle 45°, distance 10, increase overall saturation by 20%",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Crop image to 3:2 ratio centered. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: apply Motion Blur with angle 45°, distance 10, increase overall saturation by 20%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

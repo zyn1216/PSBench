@@ -1,0 +1,10 @@
+{
+  "task_id": "598",
+  "instruction": "increase overall brightness; reduce global contrast; reduce overall saturation; add a soft light bloom in the top-right.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: increase overall brightness; reduce global contrast; reduce overall saturation; add a soft light bloom in the top-right. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

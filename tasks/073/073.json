@@ -1,0 +1,15 @@
+{
+  "id": "073",
+  "instruction": "Scale width to 1200px (keep aspect), Sharpen entire image, Desaturate midtones 30%",
+  "difficulty_level": "medium",
+  "type": "Transform + Sharpen + Color Adjustment",
+  "resources": {
+    "input_file": "073_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "073_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "073_rubric.json"
+}

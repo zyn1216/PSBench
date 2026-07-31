@@ -1,0 +1,15 @@
+{
+  "id": "082",
+  "instruction": "Crop the image to a 4:5 portrait aspect ratio, increase brightness, and add subtle noise.",
+  "difficulty_level": "medium",
+  "type": "Crop + Adjustment + Filter",
+  "resources": {
+    "input_file": "082_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "082_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "082_rubric.json"
+}

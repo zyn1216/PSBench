@@ -1,0 +1,15 @@
+{
+  "id": "232",
+  "instruction": "Make the image brighter, focus on a round area in the center, and make that area softly blurry.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Selection+Blur",
+  "resources": {
+    "input_file": "232_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "232_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "232_rubric.json"
+}

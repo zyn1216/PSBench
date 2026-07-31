@@ -1,0 +1,10 @@
+{
+  "task_id": "258",
+  "instruction": "Convert the scene largely to black and white while making the flowers emit a vivid luminous glow. Keep petal shapes recognizable with bright centers, soft halos, and subtle light spill against the monochrome surroundings.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Convert the scene largely to black and white while making the flowers emit a vivid luminous glow. Keep petal shapes recognizable with bright centers, soft halos, and subtle light spill against the monochrome surroundings. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

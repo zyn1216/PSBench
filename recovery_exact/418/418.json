@@ -1,0 +1,15 @@
+{
+  "id": "418",
+  "instruction": "Add the large uppercase word 'PHOTOSHOP' across the center of the blue peeling-paint texture. Blend the pale lettering into the cracked and weathered surface so the texture remains visible through the text while the word stays readable.",
+  "difficulty_level": "hard",
+  "type": "Typography+TextureBlend",
+  "resources": {
+    "input_file": "418_start.png"
+  },
+  "reference_output": {
+    "expected_file": "418_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "418_rubric.json"
+}

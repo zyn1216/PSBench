@@ -1,0 +1,15 @@
+{
+  "id": "137",
+  "instruction": "Create a teal-and-yellow grade by shifting shadows and background tones toward teal while warming highlights and prominent subject areas toward yellow-gold, preserving natural detail and balanced contrast.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading",
+  "resources": {
+    "input_file": "137_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "137_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "137_rubric.json"
+}

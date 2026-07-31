@@ -1,0 +1,10 @@
+{
+  "task_id": "101",
+  "instruction": "Give the image a clear autumn grade by shifting foliage and surrounding colors toward warm orange, amber, red, and golden tones, while preserving natural detail and balanced contrast.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the image a clear autumn grade by shifting foliage and surrounding colors toward warm orange, amber, red, and golden tones, while preserving natural detail and balanced contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "041",
+  "instruction": "Sharpen the image strongly enough to make fine edges and textures more distinct, while avoiding exaggerated halos.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must show visibly stronger edge and fine-detail clarity across the image, consistent with a strong but controlled sharpening effect, without requiring the exact sharpening settings to be recoverable."
+    }
+  ]
+}

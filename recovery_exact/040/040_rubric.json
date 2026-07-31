@@ -1,0 +1,10 @@
+{
+  "task_id": "040",
+  "instruction": "Convert the im<truncated omitted_approx_tokens=\"5744\" />pness in the center while keeping the outer area unchanged.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must render the full image without visible color, using only neutral grayscale tones while preserving the original scene content."
+    }
+  ]
+}

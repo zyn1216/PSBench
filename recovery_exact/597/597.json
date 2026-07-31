@@ -1,0 +1,15 @@
+{
+  "id": "597",
+  "instruction": "Push the scene toward a vibrant, punchy look: boost overall saturation, deepen blues in the sky and greens in the grass, and add a touch more contrast while keeping details crisp.",
+  "difficulty_level": "hard",
+  "type": "Color Grading",
+  "resources": {
+    "input_file": "597_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "597_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "597_rubric.json"
+}

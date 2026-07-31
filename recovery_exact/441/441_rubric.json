@@ -1,0 +1,10 @@
+{
+  "task_id": "441",
+  "instruction": "Remove the engraved word 'Love' from the front of the metal cup and reconstruct a clean, continuous metallic surface with matching texture, shading, and reflections.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Remove the engraved word 'Love' from the front of the metal cup and reconstruct a clean, continuous metallic surface with matching texture, shading, and reflections. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

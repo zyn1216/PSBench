@@ -1,0 +1,15 @@
+{
+  "id": "319",
+  "instruction": "Make the image monochrome .",
+  "difficulty_level": "easy",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "319_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "319_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "319_rubric.json"
+}

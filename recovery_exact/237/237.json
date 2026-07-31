@@ -1,0 +1,15 @@
+{
+  "id": "237",
+  "instruction": "Give the image a watercolor painting effect, copy the layer, and blend it with the original using overlay mode at half transparency.",
+  "difficulty_level": "medium",
+  "type": "Filter+Layer+Blend",
+  "resources": {
+    "input_file": "237_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "237_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "237_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "538",
+  "instruction": "Please boost contrast in the central area, then lift the brightness a bit, then turn it to a monochrome look, then add a gentle soft blur there while keeping the outer area unchanged.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "538_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "538_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "538_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "486",
+  "instruction": "Crop a small square from the top-left corner.",
+  "difficulty_level": "easy",
+  "type": "crop_top_left_square",
+  "resources": {
+    "input_file": "486_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "486_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "486_rubric.json"
+}

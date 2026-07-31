@@ -1,0 +1,15 @@
+{
+  "id": "153",
+  "instruction": "Apply mosaic filter with cell size of 10 pixels",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "153_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "153_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "153_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "139",
+  "instruction": "Create a nature-inspired portrait grade with rich but realistic greens, earthy brown shadows, warm natural skin, and moderate contrast that keeps the subject distinct from the background.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading",
+  "resources": {
+    "input_file": "139_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "139_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "139_rubric.json"
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "089",
+  "instruction": "Crop the image to a centered square, make the composite substantially brighter and paler, and reduce overall color intensity by roughly one quarter.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must have a square 1:1 crop."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must have visibly reduced overall color saturation, approximately consistent with a 25% decrease; exact internal compositing settings are not assessed."
+    }
+  ]
+}

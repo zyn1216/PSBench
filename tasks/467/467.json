@@ -1,0 +1,15 @@
+{
+  "id": "467",
+  "instruction": "Apply Radial Blur using the Zoom method with Amount 50 and Best quality.",
+  "difficulty_level": "easy",
+  "type": "Blur",
+  "resources": {
+    "input_file": "467_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "467_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "467_rubric.json"
+}

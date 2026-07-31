@@ -1,0 +1,10 @@
+{
+  "task_id": "578",
+  "instruction": "Overall appearance: deeper shadows for added depth; a subtle darkening of the scene; more color richness.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Overall appearance: deeper shadows for added depth; a subtle darkening of the scene; more color richness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "124",
+  "instruction": "Create a moody near-black look by darkening the background, deepening shadows, reducing highlights, and slightly desaturating non-skin colors while keeping the subject visible with natural skin tone and shadow detail.",
+  "difficulty_level": "hard",
+  "type": "Color Grading",
+  "resources": {
+    "input_file": "124_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "124_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "124_rubric.json"
+}

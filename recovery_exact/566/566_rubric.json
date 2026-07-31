@@ -1,0 +1,11 @@
+{
+  "task_id": "566",
+  "instruction": "Build a balanced, modern grade: apply a split‑tone with warm highlights and cooler, teal‑leaning shadows; lift the highlights slightly for headroom; raise overall brightness moderately; subdue saturation for a muted look; add a light crispness to fine details.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Build a balanced, modern grade: apply a split‑tone with warm highlights and cooler, teal‑leaning shadows; lift the highlights slightly for headroom; raise overall brightness moderately; subdue saturation for a muted look; add a light crispness to fine details. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

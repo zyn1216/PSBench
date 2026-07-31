@@ -1,0 +1,15 @@
+{
+  "id": "325",
+  "instruction": "Desaturate the image.",
+  "difficulty_level": "easy",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "325_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "325_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "325_rubric.json"
+}

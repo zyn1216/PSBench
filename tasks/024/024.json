@@ -1,0 +1,15 @@
+{
+  "id": "024",
+  "instruction": "Use the Type Tool to add the uppercase word 'SKY' in a dark color near the upper-center area of the sky.",
+  "difficulty_level": "easy",
+  "type": "Text",
+  "resources": {
+    "input_file": "024_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "024_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "024_rubric.json"
+}

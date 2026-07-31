@@ -1,0 +1,14 @@
+{
+  "task_id": "278",
+  "instruction": "Make the water surface emit a cool blue glow, with brighter cyan highlights along moving water and reflections and a soft blue aura spreading into nearby darker areas. Keep the surrounding vegetation and waterfall detail natural and recognizable.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make the water surface emit a cool blue glow, with brighter cyan highlights along moving water and reflections and a soft blue aura spreading into nearby darker areas. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the surrounding vegetation and waterfall detail natural and recognizable. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

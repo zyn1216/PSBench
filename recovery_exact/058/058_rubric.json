@@ -1,0 +1,19 @@
+{
+  "task_id": "058",
+  "instruction": "Reduce the image's color intensity by about half, make edges and fine details strongly crisper, and rotate the final image 90 degrees clockwise.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Desaturate the image by 50%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must show the requested increase in visible edge and fine-detail sharpness, with approximate strength consistent with the instruction; exact internal sharpening settings are not required."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: rotate the image clockwise by 90 degrees. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "reference_positive_calibrated"
+}

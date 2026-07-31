@@ -1,0 +1,15 @@
+{
+  "id": "579",
+  "instruction": "This treatment leads to deeper shadows for added depth; a softened contrast curve; a subtle darkening of the scene; more color richness; slightly softened textures.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "579_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "579_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "579_rubric.json"
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "594",
+  "instruction": "Introduce a sun-kissed, cinematic look: add a soft light bloom from the top-right, warm up the overall tones, slightly deepen contrast, and keep the subject clean while edges feel gently vignetted.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Introduce a sun-kissed, cinematic look: add a soft light bloom from the top-right, warm up the overall tones, slightly deepen contrast. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: keep the subject clean while edges feel gently vignetted. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

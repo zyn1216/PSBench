@@ -1,0 +1,14 @@
+{
+  "task_id": "413",
+  "instruction": "Give the white word 'SPEED' a strong vertical speed effect by extending and fading its lower portions downward into long dark-and-light streaks. Keep the original word sharp and readable at the top against the black background.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the white word 'SPEED' a strong vertical speed effect by extending and fading its lower portions downward into long dark-and-light streaks. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the original word sharp and readable at the top against the black background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

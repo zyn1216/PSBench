@@ -1,0 +1,14 @@
+{
+  "task_id": "570",
+  "instruction": "Craft a polished filmic grade: introduce a cool, teal‑blue bias to the palette; lift the highlights slightly for headroom; increase global contrast for punch; raise overall brightness moderately; subdue saturation for a muted look.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Craft a polished filmic grade: introduce a cool, teal‑blue bias to the palette; lift the highlights slightly for headroom. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase global contrast for punch; raise overall brightness moderately; subdue saturation for a muted look. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

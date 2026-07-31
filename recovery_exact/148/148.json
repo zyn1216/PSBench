@@ -1,0 +1,15 @@
+{
+  "id": "148",
+  "instruction": "Add multiple softly blurred, glowing heart-shaped bokeh lights around the portrait, varying their size and brightness to create depth. Keep the person's face and body unobstructed and sharp, and integrate the hearts naturally with the existing lighting and background.",
+  "difficulty_level": "hard",
+  "type": "BokehEffect",
+  "resources": {
+    "input_file": "148_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "148_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "148_rubric.json"
+}

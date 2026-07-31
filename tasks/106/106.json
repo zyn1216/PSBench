@@ -1,0 +1,15 @@
+{
+  "id": "106",
+  "instruction": "Create a dark black-theme portrait grade: strongly subdue background colors, deepen shadows and contrast, keep skin slightly warm and natural, and add a subtle edge vignette without losing shadow detail.",
+  "difficulty_level": "hard",
+  "type": "Adjustment+ColorGrading",
+  "resources": {
+    "input_file": "106_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "106_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "106_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "058",
+  "instruction": "Desaturate the image by 50%, apply Unsharp Mask with amount 180%, radius 1, threshold 0, then rotate the image clockwise by 90 degrees.",
+  "difficulty_level": "medium",
+  "type": "Color Adjustment + Filter + Transform",
+  "resources": {
+    "input_file": "058_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "058_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "058_rubric.json"
+}

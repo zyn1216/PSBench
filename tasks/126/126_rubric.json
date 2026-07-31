@@ -1,0 +1,14 @@
+{
+  "task_id": "126",
+  "instruction": "Create a soft vintage wedding grade with gently faded highlights, lower contrast, warm beige-brown tones, and slightly reduced saturation. Preserve detail in the bride's face and dress and avoid an excessively yellow result.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a soft vintage wedding grade with gently faded highlights, lower contrast, warm beige-brown tones, and slightly reduced saturation. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve detail in the bride's face and dress and avoid an excessively yellow result. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

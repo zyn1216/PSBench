@@ -1,0 +1,15 @@
+{
+  "id": "586",
+  "instruction": "The intent is a balanced filmic look featuring slightly lifted highlights; stronger overall contrast; a modest rise in overall brightness; more color richness.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "586_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "586_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "586_rubric.json"
+}

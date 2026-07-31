@@ -1,0 +1,10 @@
+{
+  "task_id": "430",
+  "instruction": "Reveal the woman's face and shoulders through a stack of rough horizontal black brush strokes on a white background. Keep the photograph partially transparent toward the stroke edges and preserve the hand-painted gaps and texture.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Reveal the woman's face and shoulders through a stack of rough horizontal black brush strokes on a white background. Keep the photograph partially transparent toward the stroke edges and preserve the hand-painted gaps and texture. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

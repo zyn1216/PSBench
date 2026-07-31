@@ -1,0 +1,15 @@
+{
+  "id": "095",
+  "instruction": "Apply Emboss filter with height 3 and amount 70%, set layer opacity to 80%, decrease overall saturation by 15%",
+  "difficulty_level": "medium",
+  "type": "Filter + Layer Adjustment + Color Adjustment",
+  "resources": {
+    "input_file": "095_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "095_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "095_rubric.json"
+}

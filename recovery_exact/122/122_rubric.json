@@ -1,0 +1,10 @@
+{
+  "task_id": "122",
+  "instruction": "Make the background greens look lusher and more vibrant while keeping the subject's skin and clothing colors natural. Maintain realistic contrast and avoid excessive saturation.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Make the background greens look lusher and more vibrant while keeping the subject's skin and clothing colors natural. Maintain realistic contrast and avoid excessive saturation. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

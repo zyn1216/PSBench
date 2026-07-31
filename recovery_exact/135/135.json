@@ -1,0 +1,15 @@
+{
+  "id": "135",
+  "instruction": "Create a polished blue-and-gold grade with cool blue shadows and background tones, warm golden highlights and skin, strong cinematic separation, and controlled contrast that preserves detail.",
+  "difficulty_level": "hard",
+  "type": "Color Grading",
+  "resources": {
+    "input_file": "135_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "135_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "135_rubric.json"
+}

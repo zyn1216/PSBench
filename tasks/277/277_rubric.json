@@ -1,0 +1,18 @@
+{
+  "task_id": "277",
+  "instruction": "Give the waterfall landscape a strong autumn-orange treatment by shifting the surrounding foliage toward burnt orange, copper, and warm brown tones. Keep the waterfall bright and neutral, deepen the shadows, and preserve rock and water detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the waterfall landscape a strong autumn-orange treatment by shifting the surrounding foliage toward burnt orange, copper, and warm brown tones. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the waterfall bright and neutral, deepen the shadows. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: preserve rock and water detail. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

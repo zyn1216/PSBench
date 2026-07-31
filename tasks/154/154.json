@@ -1,0 +1,15 @@
+{
+  "id": "154",
+  "instruction": "Convert the image to grayscale.",
+  "difficulty_level": "easy",
+  "type": "Color",
+  "resources": {
+    "input_file": "154_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "154_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "154_rubric.json"
+}

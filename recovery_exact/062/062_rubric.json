@@ -1,0 +1,14 @@
+{
+  "task_id": "062",
+  "instruction": "Convert the image to grayscale, brighten it moderately, and enhance fine edge contrast for a crisp high-detail monochrome appearance.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must render the full image in neutral grayscale."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must show visible fine-detail enhancement together with an overall exposure increase approximately consistent with +0.4."
+    }
+  ]
+}

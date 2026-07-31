@@ -1,0 +1,10 @@
+{
+  "task_id": "592",
+  "instruction": "Transform the bright, highly saturated image into a dark, desaturated moody portrait: strongly reduce exposure and overall saturation, then introduce a subtle warm shift to highlights for depth.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Transform the bright, highly saturated image into a dark, desaturated moody portrait: strongly reduce exposure and overall saturation, then introduce a subtle warm shift to highlights for depth. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

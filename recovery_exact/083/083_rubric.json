@@ -1,0 +1,15 @@
+{
+  "task_id": "083",
+  "instruction": "Rotate the image 5 degrees clockwise on an expanded canvas, bring out detail in the midtones, and reveal more information in dark shadow areas.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Rotate the image by 5 degrees. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must show the requested increase in visible edge and fine-detail sharpness, with approximate strength consistent with the instruction; exact internal sharpening settings are not required. The additional requested outcome must also be visible: increase shadow detail by 15%."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

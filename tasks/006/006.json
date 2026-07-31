@@ -1,0 +1,15 @@
+{
+  "id": "006",
+  "instruction": "Use the Crop Tool to crop the image to a centered square composition, keeping the tiger's head and most of its body visible.",
+  "difficulty_level": "easy",
+  "type": "Layer",
+  "resources": {
+    "input_file": "006_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "006_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "006_rubric.json"
+}

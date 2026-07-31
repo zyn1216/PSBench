@@ -1,0 +1,18 @@
+{
+  "task_id": "426",
+  "instruction": "Create a surreal double-exposure composition from the woman's portrait: keep a large pale grayscale view of her face, place a smaller jumping man across the upper-right area, and blend a dark mountain landscape into the lower silhouette with soft misty transitions.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a surreal double-exposure composition from the woman's portrait: keep a large pale grayscale view of her face. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: place a smaller jumping man across the upper-right area. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: blend a dark mountain landscape into the lower silhouette with soft misty transitions. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

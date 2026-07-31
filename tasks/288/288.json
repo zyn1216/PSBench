@@ -1,0 +1,15 @@
+{
+  "id": "288",
+  "instruction": "Create a surreal infrared-style landscape grade: render foliage in pale white, pink, or magenta tones, shift the sky and darker areas toward cyan or blue, and increase tonal separation while keeping all landscape forms and fine detail recognizable.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "288_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "288_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "288_rubric.json"
+}

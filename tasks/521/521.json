@@ -1,0 +1,15 @@
+{
+  "id": "521",
+  "instruction": "Please boost contrast in the image, then soften the image slightly.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "521_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "521_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "521_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "365",
+  "instruction": "Increase overall contrast., Make details appear crisper across the image., Increase overall saturation slightly.",
+  "difficulty_level": "medium",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "365_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "365_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "365_rubric.json"
+}

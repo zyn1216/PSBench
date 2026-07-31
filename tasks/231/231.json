@@ -1,0 +1,15 @@
+{
+  "id": "231",
+  "instruction": "Add graininess to the whole image, focus on a rectangular area in the top right corner, and make that area darker.",
+  "difficulty_level": "medium",
+  "type": "Noise+Selection+Adjustment",
+  "resources": {
+    "input_file": "231_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "231_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "231_rubric.json"
+}

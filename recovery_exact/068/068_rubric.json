@@ -1,0 +1,10 @@
+{
+  "task_id": "068",
+  "instruction": "Radial blur (amount 15, zoom mode), Saturation +10%, Shadows add blue",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Radial blur (amount 15, zoom mode), Saturation +10%, Shadows add blue. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

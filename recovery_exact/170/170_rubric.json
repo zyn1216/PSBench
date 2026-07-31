@@ -1,0 +1,10 @@
+{
+  "task_id": "170",
+  "instruction": "Increase tonal contrast with deeper shadows, brighter highlights, and well-separated midtones while preserving detail at both ends of the tonal range.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply curves adjustment to create an S-curve for better contrast. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

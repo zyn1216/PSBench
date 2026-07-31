@@ -1,0 +1,10 @@
+{
+  "task_id": "332",
+  "instruction": "Add a soft vignette around the edges as a separate layer.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add a soft vignette around the edges as a separate layer. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

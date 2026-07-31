@@ -1,0 +1,11 @@
+{
+  "task_id": "299",
+  "instruction": "Place the large uppercase word 'AMAZING' behind the person so portions of the letters are naturally hidden by the person's silhouette. Keep the word centered, bold, clearly readable around the subject, and visually integrated with the image's pink-toned background.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Place the large uppercase word 'AMAZING' behind the person so portions of the letters are naturally hidden by the person's silhouette. Keep the word centered, bold, clearly readable around the subject, and visually integrated with the image's pink-toned background. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

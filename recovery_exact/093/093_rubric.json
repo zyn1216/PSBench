@@ -1,0 +1,15 @@
+{
+  "task_id": "093",
+  "instruction": "Rotate the image 15 degrees clockwise, enhance fine edge detail, and lift the shadows while keeping the result natural and free of obvious halos.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must be rotated approximately 15 degrees clockwise relative to START."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must show visible fine-detail sharpening together with approximately 10% brighter or more open shadow detail."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

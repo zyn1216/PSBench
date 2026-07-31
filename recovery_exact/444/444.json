@@ -1,0 +1,15 @@
+{
+  "id": "444",
+  "instruction": "Create a surreal miniature composite on the smartphone by placing a tipped red soda can across the screen and a small soccer player standing on the can. Match the lighting and add a strong contact shadow beneath the can so the objects appear to rest on the phone.",
+  "difficulty_level": "hard",
+  "type": "PhotoComposite",
+  "resources": {
+    "input_file": "444_start.png"
+  },
+  "reference_output": {
+    "expected_file": "444_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "444_rubric.json"
+}

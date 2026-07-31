@@ -1,0 +1,10 @@
+{
+  "task_id": "583",
+  "instruction": "This treatment leads to deeper shadows for added depth; a subtle darkening of the scene; more color richness; a touch of added crispness.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: This treatment leads to deeper shadows for added depth; a subtle darkening of the scene; more color richness; a touch of added crispness. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

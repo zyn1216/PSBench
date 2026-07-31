@@ -1,0 +1,15 @@
+{
+  "id": "078",
+  "instruction": "Add 5% uniform monochromatic noise, increase red channel by 30% using selective color adjustment, flip image horizontally",
+  "difficulty_level": "medium",
+  "type": "Filter + Color Adjustment + Transform",
+  "resources": {
+    "input_file": "078_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "078_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "078_rubric.json"
+}

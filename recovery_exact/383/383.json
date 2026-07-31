@@ -1,0 +1,15 @@
+{
+  "id": "383",
+  "instruction": "Make the center area appear brighter., Darken the edges., Show only the left half of the image.",
+  "difficulty_level": "medium",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "383_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "383_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "383_rubric.json"
+}

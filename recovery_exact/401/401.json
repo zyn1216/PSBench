@@ -1,0 +1,15 @@
+{
+  "id": "401",
+  "instruction": "Remove all printed text from the open book's left page and reconstruct clean blank paper that follows the page curvature, lighting, shadows, texture, and edges. Leave the rest of the book and surrounding background unchanged.",
+  "difficulty_level": "hard",
+  "type": "Hide Part",
+  "resources": {
+    "input_file": "401_start.png"
+  },
+  "reference_output": {
+    "expected_file": "401_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "401_rubric.json"
+}

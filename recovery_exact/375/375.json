@@ -1,0 +1,15 @@
+{
+  "id": "375",
+  "instruction": "Increase overall saturation slightly., Make details appear crisper across the image., Make the image appear softly blurred.",
+  "difficulty_level": "medium",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "375_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "375_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "375_rubric.json"
+}

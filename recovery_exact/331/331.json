@@ -1,0 +1,15 @@
+{
+  "id": "331",
+  "instruction": "Flip and brighten image.",
+  "difficulty_level": "easy",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "331_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "331_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "331_rubric.json"
+}

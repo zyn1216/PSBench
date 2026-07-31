@@ -1,0 +1,15 @@
+{
+  "id": "431",
+  "instruction": "Create a surreal floating portrait in which the woman's face is integrated into the palm and fingers of an enlarged hand. Place the hand against a clean light-gray background and include a soft oval shadow beneath it so it appears suspended.",
+  "difficulty_level": "hard",
+  "type": "SurrealComposite",
+  "resources": {
+    "input_file": "431_start.png"
+  },
+  "reference_output": {
+    "expected_file": "431_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "431_rubric.json"
+}

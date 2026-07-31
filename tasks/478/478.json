@@ -1,0 +1,15 @@
+{
+  "id": "478",
+  "instruction": "Swap the red and blue channels in the image.",
+  "difficulty_level": "easy",
+  "type": "Channel",
+  "resources": {
+    "input_file": "478_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "478_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "478_rubric.json"
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "154",
+  "instruction": "Convert the image to grayscale.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must render the full image without visible color, using only neutral grayscale tones while preserving the original scene content."
+    }
+  ]
+}

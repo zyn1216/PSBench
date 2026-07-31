@@ -1,0 +1,11 @@
+{
+  "task_id": "260",
+  "instruction": "Transform the panda scene into a magical night composition with a star-filled sky, a large glowing moon, dark forest silhouettes in the background, and decorative leaves in the lower-left foreground. Make the bamboo in the panda's paws and selected tree edges glow warmly while keeping the panda clearly visible.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Transform the panda scene into a magical night composition with a star-filled sky, a large glowing moon, dark forest silhouettes in the background, and decorative leaves in the lower-left foreground. Make the bamboo in the panda's paws and selected tree edges glow warmly while keeping the panda clearly visible. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

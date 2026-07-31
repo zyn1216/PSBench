@@ -1,0 +1,15 @@
+{
+  "id": "447",
+  "instruction": "Keep the woman sharp while strongly blurring the foliage and outdoor background into a smooth green bokeh effect. Preserve natural edges around her hair and body and keep her skin and clothing colors realistic.",
+  "difficulty_level": "hard",
+  "type": "BackgroundBlur",
+  "resources": {
+    "input_file": "447_start.png"
+  },
+  "reference_output": {
+    "expected_file": "447_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": false,
+  "rubric_file": "447_rubric.json"
+}

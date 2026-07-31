@@ -1,0 +1,15 @@
+{
+  "id": "114",
+  "instruction": "Apply one consistent cinematic grade across every photograph in the collage: slightly desaturate the backgrounds, strengthen contrast, and retain warmer skin tones so all panels share a cohesive appearance.",
+  "difficulty_level": "hard",
+  "type": "Adjustment+SelectiveColor+Curves+Batch",
+  "resources": {
+    "input_file": "114_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "114_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "114_rubric.json"
+}

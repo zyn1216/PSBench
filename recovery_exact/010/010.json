@@ -1,0 +1,15 @@
+{
+  "id": "010",
+  "instruction": "Apply a 3-pixel Gaussian blur to the image.",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "010_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "010_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "010_rubric.json"
+}

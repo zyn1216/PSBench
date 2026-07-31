@@ -1,0 +1,15 @@
+{
+  "id": "166",
+  "instruction": "Apply Posterize with 4 levels to the entire image.",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "166_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "166_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "166_rubric.json"
+}

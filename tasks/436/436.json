@@ -1,0 +1,15 @@
+{
+  "id": "436",
+  "instruction": "Replace the daytime sky with a dramatic purple-magenta night sky and glowing clouds, darken the field and woman to match the new lighting, and add a moon in the upper sky.",
+  "difficulty_level": "hard",
+  "type": "SubjectComposite",
+  "resources": {
+    "input_file": "436_start.png"
+  },
+  "reference_output": {
+    "expected_file": "436_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "436_rubric.json"
+}

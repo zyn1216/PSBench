@@ -1,0 +1,10 @@
+{
+  "task_id": "192",
+  "instruction": "Add white text 'Hello World' to the bottom of the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add white text 'Hello World' to the bottom of the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

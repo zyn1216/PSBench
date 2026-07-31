@@ -1,0 +1,15 @@
+{
+  "id": "573",
+  "instruction": "Overall appearance: a cool, teal‑blue bias in the palette; deeper shadows for added depth; stronger overall contrast; more color richness; a touch of added crispness.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "573_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "573_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "573_rubric.json"
+}

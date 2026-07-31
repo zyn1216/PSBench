@@ -1,0 +1,10 @@
+{
+  "task_id": "291",
+  "instruction": "Create a dark moody portrait grade with deep near-black surroundings, restrained saturation, strong facial light-and-shadow contrast, and subtle neutral-to-cool tones. Keep the person's face and important clothing detail visible rather than lost in black.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a dark moody portrait grade with deep near-black surroundings, restrained saturation, strong facial light-and-shadow contrast, and subtle neutral-to-cool tones. Keep the person's face and important clothing detail visible rather than lost in black. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

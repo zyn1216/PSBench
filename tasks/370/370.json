@@ -1,0 +1,15 @@
+{
+  "id": "370",
+  "instruction": "Rotate the image 90 degrees clockwise, invert its colors, and add the large white uppercase word 'ROTATE' near the bottom.",
+  "difficulty_level": "medium",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "370_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "370_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "370_rubric.json"
+}

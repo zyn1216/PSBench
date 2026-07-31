@@ -1,0 +1,14 @@
+{
+  "task_id": "450",
+  "instruction": "Keep the woman in the pink skirt sharp while strongly blurring the tree-lined road and surrounding background. Add a warm golden cinematic grade with brighter light behind and around her, while preserving her clothing colors and recognizable appearance.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the woman in the pink skirt sharp while strongly blurring the tree-lined road and surrounding background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add a warm golden cinematic grade with brighter light behind and around her, while preserving her clothing colors and recognizable appearance. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

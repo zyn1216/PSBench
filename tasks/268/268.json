@@ -1,0 +1,15 @@
+{
+  "id": "268",
+  "instruction": "Add lipstick, blush, eyeshadow, eyebrows, eyelashes, and highlighter makeup effects to the person in the image.",
+  "difficulty_level": "hard",
+  "type": "Skin Retouching",
+  "resources": {
+    "input_file": "268_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "268_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "268_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "163",
+  "instruction": "Add a text layer with the word 'Hello' in black color.",
+  "difficulty_level": "easy",
+  "type": "Text",
+  "resources": {
+    "input_file": "163_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "163_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "163_rubric.json"
+}

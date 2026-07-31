@@ -1,0 +1,10 @@
+{
+  "task_id": "050",
+  "instruction": "Add a Gaussian Noise effect with amount 5%.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add a Gaussian Noise effect with amount 5%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

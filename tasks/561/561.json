@@ -1,0 +1,15 @@
+{
+  "id": "561",
+  "instruction": "Create a cohesive cinematic mood: soften contrast for a flatter tone curve; darken the scene a touch; enhance color richness delicately; add a light crispness to fine details.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "561_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "561_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "561_rubric.json"
+}

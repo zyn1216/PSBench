@@ -1,0 +1,19 @@
+{
+  "task_id": "057",
+  "instruction": "Rotate the image counterclockwise by 30 degrees with white background, apply motion blur at 30° with distance 20 pixels, increase contrast by 10%, and add +15 to the red channel in midtones.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Rotate the image counterclockwise by 30 degrees with white background. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: apply motion blur at 30° with distance 20 pixels, increase contrast by 10%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: add +15 to the red channel in midtones. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

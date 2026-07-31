@@ -1,0 +1,11 @@
+{
+  "task_id": "530",
+  "instruction": "Use the Rectangular Marquee Tool to select the centered rectangular region covering approximately the middle half of the image's width and height, then boost contrast only within the selected region while preserving the original appearance outside it.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, only the centered rectangular region covering approximately the middle half of the image's width and height must show boosted contrast; the appearance outside that region must remain essentially unchanged."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

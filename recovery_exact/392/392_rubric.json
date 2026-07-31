@@ -1,0 +1,18 @@
+{
+  "task_id": "392",
+  "instruction": "Use the Crop Tool to crop the image to a centered vertical 4:5 composition, use Hue/Saturation to colorize the image with a visible teal-cyan tone, and use the Type Tool to add the uppercase word 'TEAL' in white near the upper-left corner.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "RESULT must have a centered vertical 4:5 crop that retains the main subject."
+    },
+    {
+      "id": "criterion_2",
+      "description": "RESULT must have a clearly visible teal-cyan colorized appearance across the image."
+    },
+    {
+      "id": "criterion_3",
+      "description": "RESULT must contain the uppercase white word 'TEAL' near the upper-left corner."
+    }
+  ]
+}

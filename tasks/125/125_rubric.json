@@ -1,0 +1,10 @@
+{
+  "task_id": "125",
+  "instruction": "Give the image a warm cinematic appearance with amber highlights, subtly warm skin and midtones, slightly cooler or neutral shadows, deeper contrast, and restrained saturation while preserving highlight and shadow detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the image a warm cinematic appearance with amber highlights, subtly warm skin and midtones, slightly cooler or neutral shadows, deeper contrast, and restrained saturation while preserving highlight and shadow detail. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

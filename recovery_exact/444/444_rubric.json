@@ -1,0 +1,11 @@
+{
+  "task_id": "444",
+  "instruction": "Add a large detailed planet with bright orange rings to the center-right of a dark galaxy scene. Give the planet a shadowed side and make the luminous rings pass naturally in front of and behind the sphere.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Add a large detailed planet with bright orange rings to the center-right of a dark galaxy scene. Give the planet a shadowed side and make the luminous rings pass naturally in front of and behind the sphere."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

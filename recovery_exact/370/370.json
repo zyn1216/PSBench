@@ -1,0 +1,15 @@
+{
+  "id": "370",
+  "instruction": "Make the image appear softly blurred., Make details appear crisper across the image., Slightly increase overall brightness., Increase overall contrast.",
+  "difficulty_level": "medium",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "370_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "370_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "370_rubric.json"
+}

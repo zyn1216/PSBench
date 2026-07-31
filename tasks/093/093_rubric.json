@@ -1,0 +1,14 @@
+{
+  "task_id": "093",
+  "instruction": "Rotate the image approximately 10 degrees clockwise with gray exposed corners, then create a gray high-pass-style result that strongly emphasizes edges and fine texture across the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Rotate the image approximately 10 degrees clockwise with gray exposed corners. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: create a gray high-pass-style result that strongly emphasizes edges and fine texture across the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

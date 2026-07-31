@@ -1,0 +1,11 @@
+{
+  "task_id": "431",
+  "instruction": "Remove the original background around the man's side-profile portrait and present his head and upper shoulders as a clean isolated cutout against a plain white background. Preserve his glasses, hair, beard, facial profile, and dark clothing edges.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Remove the original background around the man's side-profile portrait and present his head and upper shoulders as a clean isolated cutout against a plain white background. Preserve his glasses, hair, beard, facial profile, and dark clothing edges."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

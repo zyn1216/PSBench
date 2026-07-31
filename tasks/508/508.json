@@ -1,0 +1,15 @@
+{
+  "id": "508",
+  "instruction": "Use a rectangular central region to create a bright monochrome effect and increase crispness inside that region while keeping the surrounding image in its original color.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "508_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "508_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "508_rubric.json"
+}

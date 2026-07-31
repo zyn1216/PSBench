@@ -1,0 +1,15 @@
+{
+  "id": "224",
+  "instruction": "Give the image a brown color scheme, focus on a round area in the center, and make a blur that radiates outward from that area.",
+  "difficulty_level": "medium",
+  "type": "Filter+Selection+Blur",
+  "resources": {
+    "input_file": "224_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "224_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "224_rubric.json"
+}

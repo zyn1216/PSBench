@@ -1,0 +1,22 @@
+{
+  "task_id": "559",
+  "instruction": "Create a polished filmic grade with slightly lifted highlights, smooth midtone transitions, slightly deeper shadows, and restrained color richness. Preserve detail in bright areas and keep the result natural rather than gray or excessively contrasty.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a polished filmic grade with slightly lifted highlights. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: smooth midtone transitions, slightly deeper shadows, and restrained color richness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve detail in bright areas. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_4",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: keep the result natural rather than gray or excessively contrasty. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

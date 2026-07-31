@@ -1,0 +1,15 @@
+{
+  "id": "218",
+  "instruction": "Give the image a vintage brown tone using color channels, add a fading effect on the left side, and make the contrast stronger.",
+  "difficulty_level": "medium",
+  "type": "Filter+Mask+Adjustment",
+  "resources": {
+    "input_file": "218_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "218_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "218_rubric.json"
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "016",
+  "instruction": "Select the entire canvas and add a continuous 5-pixel bright-green (#00FF00) stroke along the inside edge of the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Select the entire canvas. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a continuous 5-pixel bright-green (#00FF00) stroke along the inside edge of the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

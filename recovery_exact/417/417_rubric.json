@@ -1,0 +1,10 @@
+{
+  "task_id": "417",
+  "instruction": "Turn the portrait into a dark typographic composition made from repeated instances of the word 'LOVE'. Use mostly light gray and white text with a few warm yellow accents, while preserving the woman's recognizable face and hair beneath the text pattern.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Turn the portrait into a dark typographic composition made from repeated instances of the word 'LOVE'. Use mostly light gray and white text with a few warm yellow accents, while preserving the woman's recognizable face and hair beneath the text pattern. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

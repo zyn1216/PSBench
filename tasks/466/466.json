@@ -1,0 +1,15 @@
+{
+  "id": "466",
+  "instruction": "Flip the image vertically to reverse its top and bottom.",
+  "difficulty_level": "easy",
+  "type": "Flip",
+  "resources": {
+    "input_file": "466_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "466_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "466_rubric.json"
+}

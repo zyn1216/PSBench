@@ -1,0 +1,15 @@
+{
+  "id": "348",
+  "instruction": "Flip, rotate, and grayscale.",
+  "difficulty_level": "easy",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "348_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "348_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "348_rubric.json"
+}

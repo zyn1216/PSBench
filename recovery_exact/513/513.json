@@ -1,0 +1,15 @@
+{
+  "id": "513",
+  "instruction": "Please boost contrast in the central area, then turn it to a monochrome look, then lift the brightness a bit while keeping the outer area unchanged.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "513_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "513_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "513_rubric.json"
+}

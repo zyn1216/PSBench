@@ -1,0 +1,18 @@
+{
+  "task_id": "146",
+  "instruction": "Create an orange-and-black grade by shifting the subject and key highlights toward warm orange while darkening the background and shadows toward near-black. Keep the subject readable and retain texture in dark areas.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create an orange-and-black grade by shifting the subject and key highlights toward warm orange while darkening the background and shadows toward near-black. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the subject readable. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: retain texture in dark areas. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "198",
+  "instruction": "Add a red horizontal line to the top of the image.",
+  "difficulty_level": "easy",
+  "type": "Shape",
+  "resources": {
+    "input_file": "198_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "198_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "198_rubric.json"
+}

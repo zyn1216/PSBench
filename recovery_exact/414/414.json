@@ -1,0 +1,15 @@
+{
+  "id": "414",
+  "instruction": "Add a wide semi-transparent white rectangular banner across the center of the city photograph, then place the black script text 'New York' prominently inside it. Keep the city visible through and around the banner.",
+  "difficulty_level": "hard",
+  "type": "Typography+Banner",
+  "resources": {
+    "input_file": "414_start.png"
+  },
+  "reference_output": {
+    "expected_file": "414_end.png"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "414_rubric.json"
+}

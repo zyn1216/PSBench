@@ -1,0 +1,10 @@
+{
+  "task_id": "159",
+  "instruction": "Shift the image's midtones noticeably toward red while keeping highlights and deepest shadows comparatively stable.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Use color balance to add more red tones to the midtones. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

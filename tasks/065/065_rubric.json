@@ -1,0 +1,18 @@
+{
+  "task_id": "065",
+  "instruction": "Apply perspective warp to make the left side taller by 10%, convert highlights to warmer tone, and sharpen using Unsharp Mask (amount 150%, radius 1, threshold 0).",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply perspective warp to make the left side taller by 10%. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: convert highlights to warmer tone. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: sharpen using Unsharp Mask (amount 150%, radius 1, threshold 0). Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

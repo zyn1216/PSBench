@@ -1,0 +1,10 @@
+{
+  "task_id": "124",
+  "instruction": "Create a moody near-black look by darkening the background, deepening shadows, reducing highlights, and slightly desaturating non-skin colors while keeping the subject visible with natural skin tone and shadow detail.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Create a moody near-black look by darkening the background, deepening shadows, reducing highlights, and slightly desaturating non-skin colors while keeping the subject visible with natural skin tone and shadow detail. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

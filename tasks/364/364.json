@@ -1,0 +1,15 @@
+{
+  "id": "364",
+  "instruction": "Slightly increase overall brightness., Increase overall saturation slightly., Increase overall contrast., Make the image appear softly blurred.",
+  "difficulty_level": "medium",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "364_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "364_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "364_rubric.json"
+}

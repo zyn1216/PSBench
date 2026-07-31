@@ -1,0 +1,11 @@
+{
+  "task_id": "157",
+  "instruction": "Apply motion blur filter with angle 45 degrees and distance 20 pixels.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Apply motion blur filter with angle 45 degrees and distance 20 pixels. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

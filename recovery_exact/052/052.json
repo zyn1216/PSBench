@@ -1,0 +1,15 @@
+{
+  "id": "052",
+  "instruction": "Crop the image to a centered square, apply Gaussian Blur with radius 3 pixels, and increase brightness by 8%.",
+  "difficulty_level": "medium",
+  "type": "Transform + Filter + Color Adjustment",
+  "resources": {
+    "input_file": "052_start.jpeg"
+  },
+  "reference_output": {
+    "expected_file": "052_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "052_rubric.json"
+}

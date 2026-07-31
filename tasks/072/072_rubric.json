@@ -1,0 +1,14 @@
+{
+  "task_id": "072",
+  "instruction": "Rotate 15° clockwise, Smart Sharpen (amount 50%, radius 1.0px, reduce noise 10%), Warm shadows (red and yellow increase)",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Rotate 15° clockwise, Smart Sharpen (amount 50%, radius 1.0px. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: reduce noise 10%), Warm shadows (red and yellow increase). Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

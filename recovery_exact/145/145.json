@@ -1,0 +1,15 @@
+{
+  "id": "145",
+  "instruction": "Convert the background to black and white while keeping the subject in color.",
+  "difficulty_level": "hard",
+  "type": "ColorSplashEffect",
+  "resources": {
+    "input_file": "145_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "145_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "145_rubric.json"
+}

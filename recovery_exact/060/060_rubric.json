@@ -1,0 +1,15 @@
+{
+  "task_id": "060",
+  "instruction": "Rotate the image counterclockwise by 15 degrees, apply Median filter with radius 3 pixels, and decrease contrast by 8%.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Rotate the image counterclockwise by 15 degrees. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: apply Median filter with radius 3 pixels, and decrease contrast by 8%. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

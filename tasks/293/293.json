@@ -1,0 +1,15 @@
+{
+  "id": "293",
+  "instruction": "Replace the existing sky with a believable detailed sky that matches the scene's horizon, perspective, and lighting. Blend it cleanly around foreground edges, maintain natural depth, and ensure the sky color and brightness fit the landscape below.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "293_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "293_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "293_rubric.json"
+}

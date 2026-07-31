@@ -1,0 +1,15 @@
+{
+  "id": "088",
+  "instruction": "Flip canvas horizontally, increase vibrance by 30%, apply Smart Sharpen filter",
+  "difficulty_level": "medium",
+  "type": "Transform + Color Adjustment + Filter",
+  "resources": {
+    "input_file": "088_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "088_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "088_rubric.json"
+}

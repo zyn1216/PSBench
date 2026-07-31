@@ -1,0 +1,11 @@
+{
+  "task_id": "298",
+  "instruction": "Add a clean, thick white outline that closely follows the full silhouette of the person, including the hat, raised hand, clothing, and outer arm, while leaving the original background visible.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Add a clean, thick white outline that closely follows the full silhouette of the person, including the hat, raised hand, clothing, and outer arm, while leaving the original background visible. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

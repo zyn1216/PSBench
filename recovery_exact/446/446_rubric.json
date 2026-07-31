@@ -1,0 +1,10 @@
+{
+  "task_id": "446",
+  "instruction": "Keep the woman in the yellow dress sharp while applying a strong shallow-depth-of-field blur to the trees, path, and surrounding background. Preserve a clean natural outline around her and retain the bright outdoor color palette.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requested outcome: Keep the woman in the yellow dress sharp while applying a strong shallow-depth-of-field blur to the trees, path, and surrounding background. Preserve a clean natural outline around her and retain the bright outdoor color palette. Judge the named subject, region, direction, color, text, dimensions, and preservation constraints exactly as stated, but assess UI-only numeric strength approximately from the rendered appearance."
+    }
+  ]
+}

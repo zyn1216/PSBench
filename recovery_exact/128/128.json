@@ -1,0 +1,15 @@
+{
+  "id": "128",
+  "instruction": "Create a rich chocolate-brown cinematic grade across highlights, midtones, and shadows while keeping skin natural. Use warm polished contrast and avoid clipped or oversaturated colors.",
+  "difficulty_level": "hard",
+  "type": "Color Grading",
+  "resources": {
+    "input_file": "128_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "128_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "128_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "386",
+  "instruction": "Flip the portrait vertically, increase color saturation, and add a dark-to-transparent gradient along the lower portion of the result.",
+  "difficulty_level": "medium",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "386_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "386_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "386_rubric.json"
+}

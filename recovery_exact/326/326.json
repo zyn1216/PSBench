@@ -1,0 +1,15 @@
+{
+  "id": "326",
+  "instruction": "Tint the image red.",
+  "difficulty_level": "easy",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "326_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "326_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "326_rubric.json"
+}

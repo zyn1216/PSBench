@@ -1,0 +1,15 @@
+{
+  "id": "084",
+  "instruction": "Apply Gaussian Blur with radius 3, set layer blending mode to Overlay, adjust layer opacity to 60%",
+  "difficulty_level": "medium",
+  "type": "Filter + Layer Blending",
+  "resources": {
+    "input_file": "084_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "084_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "084_rubric.json"
+}

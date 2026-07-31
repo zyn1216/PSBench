@@ -1,0 +1,15 @@
+{
+  "id": "482",
+  "instruction": "Flip the entire image vertically.",
+  "difficulty_level": "easy",
+  "type": "gaussian_blur",
+  "resources": {
+    "input_file": "482_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "482_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "482_rubric.json"
+}

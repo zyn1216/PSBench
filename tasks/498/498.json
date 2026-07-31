@@ -1,0 +1,15 @@
+{
+  "id": "498",
+  "instruction": "Gently increase brightness by 10 percent.",
+  "difficulty_level": "easy",
+  "type": "adjust_brightness_mid",
+  "resources": {
+    "input_file": "498_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "498_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "498_rubric.json"
+}

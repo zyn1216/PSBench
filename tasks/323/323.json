@@ -1,0 +1,15 @@
+{
+  "id": "323",
+  "instruction": "Enhance green channel.",
+  "difficulty_level": "easy",
+  "type": "Photoshop Compositing",
+  "resources": {
+    "input_file": "323_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "323_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "323_rubric.json"
+}

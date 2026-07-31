@@ -1,0 +1,15 @@
+{
+  "id": "075",
+  "instruction": "Horizontal flip, Cool split toning (shadows blue, highlights cyan), Soft drop shadow on subject, Contrast +10%",
+  "difficulty_level": "medium",
+  "type": "Transform + Color Grading + Effect + Color Adjustment",
+  "resources": {
+    "input_file": "075_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "075_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "075_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "576",
+  "instruction": "Create a rich cinematic grade with noticeably fuller color, deeper but detailed shadows, controlled highlights, and stronger separation between the subject and background. Keep skin and neutral areas believable and avoid excessive saturation.",
+  "difficulty_level": "hard",
+  "type": "ColorGrading+Adjustment",
+  "resources": {
+    "input_file": "576_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "576_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "576_rubric.json"
+}

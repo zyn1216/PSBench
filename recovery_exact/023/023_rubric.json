@@ -1,0 +1,11 @@
+{
+  "task_id": "023",
+  "instruction": "Rotate the image 90 degrees clockwise.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Rotate the image 90 degrees clockwise."
+    }
+  ],
+  "judge_policy": "false_negative_calibrated"
+}

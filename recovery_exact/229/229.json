@@ -1,0 +1,15 @@
+{
+  "id": "229",
+  "instruction": "Invert all the colors in the image, focus on a rectangular area on the left side, and make the details more crisp in that area.",
+  "difficulty_level": "medium",
+  "type": "Filter+Selection+Enhancement",
+  "resources": {
+    "input_file": "229_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "229_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "229_rubric.json"
+}

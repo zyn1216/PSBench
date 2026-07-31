@@ -1,0 +1,15 @@
+{
+  "id": "279",
+  "instruction": "Create a crisp cinematic landscape grade with a bright cyan-blue sky, warmer orange-brown foliage, deeper shadows, and increased local contrast. Preserve cloud texture and natural detail without clipping the highlights.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "279_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "279_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "279_rubric.json"
+}

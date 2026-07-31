@@ -1,0 +1,10 @@
+{
+  "task_id": "273",
+  "instruction": "Remove visible acne marks, blemishes, and distracting wrinkles from the face while preserving pores and facial identity. Finish with a balanced portrait grade that improves skin warmth, contrast, and color richness without oversaturation.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Remove visible acne marks, blemishes, and distracting wrinkles from the face while preserving pores and facial identity. Finish with a balanced portrait grade that improves skin warmth, contrast, and color richness without oversaturation. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

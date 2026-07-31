@@ -1,0 +1,15 @@
+{
+  "id": "242",
+  "instruction": "Give the image a green tint, focus on a rectangular area in the center, and make a blur that radiates outward from that area.",
+  "difficulty_level": "medium",
+  "type": "Filter+Selection+Blur",
+  "resources": {
+    "input_file": "242_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "242_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "242_rubric.json"
+}

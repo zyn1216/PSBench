@@ -1,0 +1,15 @@
+{
+  "id": "093",
+  "instruction": "Rotate image 15 degrees clockwise, duplicate layer and apply High Pass filter with radius 4, set blend mode to Overlay or Soft Light, increase shadows by 10%",
+  "difficulty_level": "medium",
+  "type": "Transform + Filter + Color Adjustment",
+  "resources": {
+    "input_file": "093_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "093_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "093_rubric.json"
+}

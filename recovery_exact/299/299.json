@@ -1,0 +1,15 @@
+{
+  "id": "299",
+  "instruction": "Place the large uppercase word 'AMAZING' behind the person so portions of the letters are naturally hidden by the person's silhouette. Keep the word centered, bold, clearly readable around the subject, and visually integrated with the image's pink-toned background.",
+  "difficulty_level": "hard",
+  "type": "1-Minute",
+  "resources": {
+    "input_file": "299_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "299_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "299_rubric.json"
+}

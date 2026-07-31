@@ -1,0 +1,15 @@
+{
+  "id": "454",
+  "instruction": "Rotate the image by 90 degrees clockwise.",
+  "difficulty_level": "easy",
+  "type": "Rotate",
+  "resources": {
+    "input_file": "454_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "454_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "454_rubric.json"
+}

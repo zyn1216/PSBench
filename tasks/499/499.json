@@ -1,0 +1,15 @@
+{
+  "id": "499",
+  "instruction": "Desaturate the image to 25% color strength.",
+  "difficulty_level": "easy",
+  "type": "desaturate_to_25",
+  "resources": {
+    "input_file": "499_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "499_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "499_rubric.json"
+}

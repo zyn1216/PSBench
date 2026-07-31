@@ -1,0 +1,15 @@
+{
+  "id": "037",
+  "instruction": "Decrease contrast by 15%.",
+  "difficulty_level": "easy",
+  "type": "Color Adjustment",
+  "resources": {
+    "input_file": "037_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "037_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "037_rubric.json"
+}

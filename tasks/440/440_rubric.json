@@ -1,0 +1,14 @@
+{
+  "task_id": "440",
+  "instruction": "Remove the jumping person completely from the lakeside image and reconstruct the pale water, distant mountains, shoreline, and foreground rocks so no visible trace of the person remains.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Remove the jumping person completely from the lakeside image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: reconstruct the pale water, distant mountains, shoreline, and foreground rocks so no visible trace of the person remains. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "047",
+  "instruction": "Apply Motion Blur with angle 0 degrees and distance 30 pixels.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply Motion Blur with angle 0 degrees and distance 30 pixels. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
+    }
+  ]
+}

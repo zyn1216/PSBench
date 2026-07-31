@@ -1,0 +1,15 @@
+{
+  "id": "193",
+  "instruction": "Flip the entire image vertically.",
+  "difficulty_level": "easy",
+  "type": "Flip",
+  "resources": {
+    "input_file": "193_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "193_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "193_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "166",
+  "instruction": "Apply unsharp mask filter to sharpen the image.",
+  "difficulty_level": "easy",
+  "type": "Filter",
+  "resources": {
+    "input_file": "166_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "166_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "166_rubric.json"
+}

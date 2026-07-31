@@ -1,0 +1,10 @@
+{
+  "task_id": "165",
+  "instruction": "Set the opacity of the top layer to 50%.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly show the top image content contributing at roughly half strength, consistent with about 50% opacity; do not require inspection of internal layers."
+    }
+  ]
+}

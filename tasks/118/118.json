@@ -1,0 +1,15 @@
+{
+  "id": "118",
+  "instruction": "Divide the image into three smoothly blended color-grade regions showing teal-and-orange, warm autumn red-and-gold, and green-and-orange looks. Make all three treatments clearly distinguishable without hard or unnatural transitions.",
+  "difficulty_level": "hard",
+  "type": "Color Grading+Layering",
+  "resources": {
+    "input_file": "118_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "118_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "118_rubric.json"
+}

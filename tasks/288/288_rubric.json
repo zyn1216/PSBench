@@ -1,0 +1,18 @@
+{
+  "task_id": "288",
+  "instruction": "Create a surreal infrared-style landscape grade: render foliage in pale white, pink, or magenta tones, shift the sky and darker areas toward cyan or blue, and increase tonal separation while keeping all landscape forms and fine detail recognizable.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a surreal infrared-style landscape grade: render foliage in pale white, pink, or magenta tones. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: shift the sky and darker areas toward cyan or blue. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase tonal separation while keeping all landscape forms and fine detail recognizable. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

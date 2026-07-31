@@ -1,0 +1,15 @@
+{
+  "id": "240",
+  "instruction": "Convert the image to pure black and white, then make the bottom right corner area more dramatic with stronger contrast.",
+  "difficulty_level": "medium",
+  "type": "Filter+Selection+Adjustment",
+  "resources": {
+    "input_file": "240_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "240_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "240_rubric.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "247",
+  "instruction": "Give the image a watercolor painting effect / focus on the main subject / make that area darker",
+  "difficulty_level": "medium",
+  "type": "Filter+Selection+Adjustment",
+  "resources": {
+    "input_file": "247_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "247_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "247_rubric.json"
+}

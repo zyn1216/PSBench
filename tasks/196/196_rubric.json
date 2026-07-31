@@ -1,0 +1,10 @@
+{
+  "task_id": "196",
+  "instruction": "Add a vertical gradient mask to the left side of the image.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add a vertical gradient mask to the left side of the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

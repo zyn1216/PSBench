@@ -1,0 +1,15 @@
+{
+  "id": "276",
+  "instruction": "Remove acne, scars, and uneven patches from the face, gently smooth the complexion while retaining pores, and enrich the lips and hair with deeper, healthier color. Keep the person's facial features and identity unchanged.",
+  "difficulty_level": "hard",
+  "type": "Skin Retouching",
+  "resources": {
+    "input_file": "276_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "276_end.jpg"
+  },
+  "source": "YouTube video",
+  "layer_related": true,
+  "rubric_file": "276_rubric.json"
+}

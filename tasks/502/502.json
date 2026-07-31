@@ -1,0 +1,15 @@
+{
+  "id": "502",
+  "instruction": "Draw attention to the device area in the center by turning that region into a soft, brighter monochrome while keeping the surroundings in color; keep the outside untouched.",
+  "difficulty_level": "medium",
+  "type": "Adjustment+Filter",
+  "resources": {
+    "input_file": "502_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "502_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": true,
+  "rubric_file": "502_rubric.json"
+}

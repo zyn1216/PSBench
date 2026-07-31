@@ -1,0 +1,18 @@
+{
+  "task_id": "556",
+  "instruction": "Aim for a tasteful cinematic grade: introduce a warm, golden cast across the image; deepen the shadows; increase overall contrast; raise overall brightness a bit; gently boost color richness; add a touch of crispness.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Aim for a tasteful cinematic grade: introduce a warm, golden cast across the image; deepen the shadows. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase overall contrast; raise overall brightness a bit; gently boost color richness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a touch of crispness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

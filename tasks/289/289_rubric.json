@@ -1,0 +1,18 @@
+{
+  "task_id": "289",
+  "instruction": "Transform the mountain landscape into a convincing winter scene with white snow covering the ground, peaks, and suitable surfaces. Cool the overall atmosphere toward blue-gray, retain rock contours and depth, and keep the snow highlights detailed rather than pure white.",
+  "criteria": [
+    {
+      "id": "criterion_1",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: Transform the mountain landscape into a convincing winter scene with white snow covering the ground, peaks, and suitable surfaces. Cool the overall atmosphere toward blue-gray. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: retain rock contours and depth. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly satisfy this requirement: keep the snow highlights detailed rather than pure white. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+    }
+  ]
+}

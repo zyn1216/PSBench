@@ -1,0 +1,15 @@
+{
+  "id": "324",
+  "instruction": "Enhance blue channel.",
+  "difficulty_level": "easy",
+  "type": "Special Effects",
+  "resources": {
+    "input_file": "324_start.jpg"
+  },
+  "reference_output": {
+    "expected_file": "324_end.jpg"
+  },
+  "source": "manual",
+  "layer_related": false,
+  "rubric_file": "324_rubric.json"
+}
