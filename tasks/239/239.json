@@ -1,6 +1,6 @@
 {
   "id": "239",
-  "instruction": "Make the image darker, focus on the background area, and add graininess to that area.",
+  "instruction": "Darken the image and add visible grain mainly to the background area.",
   "difficulty_level": "medium",
   "type": "Adjustment+Selection+Noise",
   "resources": {

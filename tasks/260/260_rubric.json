@@ -1,14 +1,18 @@
 {
   "task_id": "260",
-  "instruction": "Transform the panda scene into a magical night composition with a star-filled sky, a large glowing moon, dark forest silhouettes in the background, and decorative leaves in the lower-left foreground. Make the bamboo in the panda's paws and selected tree edges glow warmly while keeping the panda clearly visible.",
+  "instruction": "Transform the panda image into a magical night scene with a deep blue star-filled sky, a large glowing moon, and decorative leaves in the lower-left foreground. Add warm glow to the bamboo held by the panda and selected nearby accents while keeping the panda clearly visible as the main subject.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Transform the panda scene into a magical night composition with a star-filled sky, a large glowing moon, dark forest silhouettes in the background, and decorative leaves in the lower-left foreground. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a deep-blue night setting with stars and a large glowing moon."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make the bamboo in the panda's paws and selected tree edges glow warmly while keeping the panda clearly visible. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show decorative leaves in the lower-left foreground."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly show warm glowing accents on the panda's bamboo or nearby details while keeping the panda clearly visible."
     }
   ]
 }

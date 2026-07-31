@@ -1,6 +1,6 @@
 {
   "id": "204",
-  "instruction": "Convert the image to pure black and white, add a red decorative element in the top right corner, and make everything slightly blurry.",
+  "instruction": "Convert the image to grayscale, add a red decorative element in the top-right corner, and make the entire result slightly blurry.",
   "difficulty_level": "medium",
   "type": "Filter+Shape+Blur",
   "resources": {

@@ -4,15 +4,7 @@
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Invert all the colors in the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: focus on a rectangular area on the left side. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: make the details more crisp in that area. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show fully inverted colors and a left-side rectangular region whose details are visibly crisper than the corresponding region in START and its immediate surroundings."
     }
   ]
 }

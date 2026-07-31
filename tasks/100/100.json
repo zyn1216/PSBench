@@ -1,6 +1,6 @@
 {
   "id": "100",
-  "instruction": "Apply Lens Flare at bottom-left, increase brightness by 15%, rotate image 90 degrees clockwise",
+  "instruction": "Apply a Lens Flare near the upper-left of the final image, increase brightness by 15%, and rotate the image 90 degrees clockwise.",
   "difficulty_level": "medium",
   "type": "Render + Adjustment + Transform",
   "resources": {

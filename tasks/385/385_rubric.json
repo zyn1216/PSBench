@@ -4,15 +4,7 @@
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make the center area appear brighter. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Show only the left half of the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Turn the image into black and white. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show only the source image's left half, convert that retained content to grayscale, and make the central part of the retained image visibly brighter."
     }
   ]
 }

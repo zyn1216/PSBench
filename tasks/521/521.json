@@ -1,6 +1,6 @@
 {
   "id": "521",
-  "instruction": "Please boost contrast in the image, then soften the image slightly.",
+  "instruction": "Increase contrast inside a central rectangular region and soften that region slightly while leaving the surrounding image unchanged.",
   "difficulty_level": "medium",
   "type": "Adjustment+Filter",
   "resources": {

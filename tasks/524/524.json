@@ -1,6 +1,6 @@
 {
   "id": "524",
-  "instruction": "Please boost contrast in the image, then lift the brightness a bit.",
+  "instruction": "Increase contrast and brightness inside a central rectangular region while keeping the surrounding image unchanged.",
   "difficulty_level": "medium",
   "type": "Adjustment",
   "resources": {

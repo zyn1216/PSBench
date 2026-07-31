@@ -1,6 +1,6 @@
 {
   "id": "045",
-  "instruction": "Add +10 to the red channel using Levels for midtones.",
+  "instruction": "Use a Levels adjustment on the red channel to create a strong visible red-magenta shift in the image's midtones.",
   "difficulty_level": "easy",
   "type": "Color Adjustment",
   "resources": {

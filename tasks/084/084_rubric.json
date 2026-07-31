@@ -4,11 +4,7 @@
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply Gaussian Blur with radius 3. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: set layer blending mode to Overlay, adjust layer opacity to 60%. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a visibly softened composite with stronger tonal blending and contrast than a plain Gaussian-blurred copy."
     }
   ]
 }

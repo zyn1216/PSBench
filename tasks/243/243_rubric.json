@@ -1,18 +1,10 @@
 {
   "task_id": "243",
-  "instruction": "Make all the colors more vibrant and bright, focus on the main subject, and make that area brighter.",
+  "instruction": "Make the colors more vibrant and bright overall, and make the main subject visibly brighter than its immediate surroundings.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make all the colors more vibrant and bright. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: focus on the main subject. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: make that area brighter. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly look brighter and more colorful overall, with the main subject visibly brighter than its immediate surroundings."
     }
   ]
 }

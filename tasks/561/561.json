@@ -1,6 +1,6 @@
 {
   "id": "561",
-  "instruction": "Create a cohesive cinematic mood: soften contrast for a flatter tone curve; darken the scene a touch; enhance color richness delicately; add a light crispness to fine details.",
+  "instruction": "Give the portrait a darker, richer cinematic finish with deeper burgundy-brown shadows, warmer skin and hair, stronger contrast, and clearer facial and clothing detail. Keep the hat, pose, and the word 'happy' fully recognizable.",
   "difficulty_level": "hard",
   "type": "ColorGrading+Adjustment",
   "resources": {

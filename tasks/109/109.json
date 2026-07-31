@@ -1,6 +1,6 @@
 {
   "id": "109",
-  "instruction": "Create a rich, balanced color grade with deeper blacks, brighter highlights, stronger overall contrast, and more saturated environmental colors. Keep the person's skin natural and warm without pushing it toward orange or magenta, and preserve facial detail.",
+  "instruction": "Create a dramatic cool cinematic grade with deeper blacks, brighter highlights, stronger contrast, and richer blue-green environmental colors. Keep the person clearly defined and give the visible skin a warm, slightly orange tone that separates it from the cooler surroundings.",
   "difficulty_level": "hard",
   "type": "Adjustment+Color+Contrast",
   "resources": {

@@ -1,14 +1,10 @@
 {
   "task_id": "522",
-  "instruction": "Please boost contrast in the image, then lift the brightness a bit, then increase overall crispness.",
+  "instruction": "Create a bright, high-contrast grayscale treatment inside a central rectangular region while keeping the surrounding image in color.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Please boost contrast in the image, then lift the brightness a bit. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase overall crispness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a bright, high-contrast grayscale central rectangular region while the surroundings remain in color."
     }
   ]
 }

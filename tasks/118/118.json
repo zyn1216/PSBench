@@ -1,6 +1,6 @@
 {
   "id": "118",
-  "instruction": "Divide the image into three smoothly blended color-grade regions showing teal-and-orange, warm autumn red-and-gold, and green-and-orange looks. Make all three treatments clearly distinguishable without hard or unnatural transitions.",
+  "instruction": "Apply a bold cinematic color grade across the full image, shifting the scene toward saturated orange-red and gold while retaining a contrasting cyan-blue sky. Increase tonal contrast so the warm landscape and cool sky are clearly separated with a dramatic finished look.",
   "difficulty_level": "hard",
   "type": "Color Grading+Layering",
   "resources": {

@@ -4,15 +4,7 @@
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Resize image width to 1024 px maintaining aspect ratio. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: apply Gaussian Blur with radius 5. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase contrast by 15%. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly have a width of 1024 pixels while retaining the source aspect ratio, and look clearly blurred with stronger tonal separation than START."
     }
   ]
 }

@@ -1,22 +1,18 @@
 {
   "task_id": "555",
-  "instruction": "Aim for a tasteful cinematic grade: introduce a warm, golden cast across the image; deepen the shadows; lift the highlights slightly; increase overall contrast; darken the scene subtly; mute the saturation for a subdued feel; add a touch of crispness.",
+  "instruction": "Create a dark subdued outdoor grade by muting the green vegetation toward gray-green, deepening the mountain and lake shadows, and adding crisp local contrast to the man and foreground. Retain the foggy pale atmosphere and allow the man's hair and skin to remain the warmest visible accents.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Aim for a tasteful cinematic grade: introduce a warm, golden cast across the image; deepen the shadows; lift the highlights slightly. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show muted gray-green vegetation and deeper dark mountain and lake tones."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase overall contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show stronger local definition on the man and foreground."
     },
     {
       "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: darken the scene subtly; mute the saturation for a subdued feel. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_4",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a touch of crispness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly retain a pale foggy atmosphere with the man's hair or skin as relatively warm accents."
     }
   ]
 }

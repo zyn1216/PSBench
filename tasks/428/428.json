@@ -1,6 +1,6 @@
 {
   "id": "428",
-  "instruction": "Create a stylized sliced-portrait effect on a pale pink background. Render the man mostly monochrome, divide his head and upper body into several narrow vertical sections, and offset or stretch those sections upward and sideways while preserving his profile and clothing.",
+  "instruction": "Create a stylized sliced portrait on a pale pink background. Render the man mostly monochrome, split his head and upper body into several broad vertical sections, and offset or stretch those sections upward and sideways while keeping his profile and clothing recognizable.",
   "difficulty_level": "hard",
   "type": "SliceDistortionEffect",
   "resources": {

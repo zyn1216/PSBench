@@ -1,14 +1,18 @@
 {
   "task_id": "403",
-  "instruction": "Add the large uppercase word 'METAL' across the center of the dark concrete texture. Give the letters a very dark metallic appearance with subtle surface texture, edge highlights, and dimensional depth while keeping them distinguishable from the gritty background.",
+  "instruction": "Place the large uppercase word 'METAL' across the center of the dark concrete texture. Make the letters nearly black with subtle gritty texture, restrained edge lighting, and shallow dimensional depth so the word remains readable without becoming bright or polished.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add the large uppercase word 'METAL' across the center of the dark concrete texture. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show the exact uppercase word 'METAL' large and centered."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the letters a very dark metallic appearance with subtle surface texture, edge highlights, and dimensional depth while keeping them distinguishable from the gritty background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly render the letters very dark while keeping them readable against the concrete."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly show subtle gritty texture and restrained dimensional edge treatment on the letters."
     }
   ]
 }

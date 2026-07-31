@@ -1,14 +1,18 @@
 {
   "task_id": "445",
-  "instruction": "Subtly reshape the woman's figure for a slightly slimmer, smoother silhouette, especially around the waist, hips, arms, and legs. Keep her pose, facial appearance, black dress, shoes, background, and overall body proportions natural.",
+  "instruction": "Apply an extremely subtle natural figure refinement to the woman in the black dress, smoothing small contour irregularities around the waist, hips, arms, and legs without making an exaggerated size change. Preserve her pose, face, clothing, shoes, background, and believable body proportions.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Subtly reshape the woman's figure for a slightly slimmer, smoother silhouette, especially around the waist, hips, arms, and legs. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly retain a natural-looking figure with at most subtle smoothing of contour irregularities."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep her pose, facial appearance, black dress, shoes, background, and overall body proportions natural. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly avoid exaggerated reshaping or visible distortion."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly preserve the pose, face, black dress, shoes, and background."
     }
   ]
 }

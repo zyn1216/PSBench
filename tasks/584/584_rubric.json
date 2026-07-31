@@ -1,10 +1,18 @@
 {
   "task_id": "584",
-  "instruction": "Target look: a cool, teal‑blue bias in the palette; slightly lifted highlights; stronger overall contrast; a modest rise in overall brightness; muted saturation for restraint; a touch of added crispness.",
+  "instruction": "Give the seated portrait a dark high-contrast editorial treatment by heavily desaturating the environment, deepening the background and clothing, preserving selective cyan-blue color in the jeans, and adding strong crisp detail to the man and cobblestones.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Target look: a cool, teal‑blue bias in the palette; slightly lifted highlights; stronger overall contrast; a modest rise in overall brightness; muted saturation for restraint; a touch of added crispness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a dark high-contrast, heavily desaturated environment."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly retain selective cyan-blue color in the jeans."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly show strong crisp detail on the man and foreground cobblestones."
     }
   ]
 }

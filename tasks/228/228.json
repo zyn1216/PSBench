@@ -1,6 +1,6 @@
 {
   "id": "228",
-  "instruction": "Make all the colors more vivid and bright, focus on a round area in the center, and smooth out any graininess in that area.",
+  "instruction": "Make the image brighter and more vivid overall, subtly emphasize a rounded area in the center, and smooth visible grain within that area using a soft transition.",
   "difficulty_level": "medium",
   "type": "Adjustment+Selection+Filter",
   "resources": {

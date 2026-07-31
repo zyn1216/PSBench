@@ -1,10 +1,18 @@
 {
   "task_id": "586",
-  "instruction": "The intent is a balanced filmic look featuring slightly lifted highlights; stronger overall contrast; a modest rise in overall brightness; more color richness.",
+  "instruction": "Replace the original outdoor background with a softly blurred mountain landscape and a bright pale sky, keeping the sunglass-wearing man sharply cut out in the foreground. Add a warm golden glow from the upper-right, deepen the lower landscape, and retain natural texture in his gray sweater and face.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: The intent is a balanced filmic look featuring slightly lifted highlights; stronger overall contrast; a modest rise in overall brightness; more color richness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show the man sharply separated in front of a softly blurred mountain landscape."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly show a bright pale sky with a warm upper-right golden glow and a darker lower landscape."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly preserve recognizable facial features, sunglasses, and gray sweater texture."
     }
   ]
 }

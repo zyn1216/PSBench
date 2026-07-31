@@ -1,10 +1,10 @@
 {
   "task_id": "067",
-  "instruction": "Exposure +1.0 → Midtones green -20 → Add 3% uniform monochromatic noise → Sharpen edges",
+  "instruction": "Exposure +1.0 \u2192 Midtones green -20 \u2192 Add 3% uniform monochromatic noise \u2192 Sharpen edges",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Exposure +1.0 → Midtones green -20 → Add 3% uniform monochromatic noise → Sharpen edges. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly appear substantially brighter, show a visible magenta shift consistent with reduced green, retain fine monochromatic grain, and have clearly defined principal edges."
     }
   ]
 }

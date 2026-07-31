@@ -1,18 +1,10 @@
 {
   "task_id": "228",
-  "instruction": "Make all the colors more vivid and bright, focus on a round area in the center, and smooth out any graininess in that area.",
+  "instruction": "Make the image brighter and more vivid overall, subtly emphasize a rounded area in the center, and smooth visible grain within that area using a soft transition.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make all the colors more vivid and bright. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: focus on a round area in the center. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: smooth out any graininess in that area. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly look brighter and more vivid overall, with a softly emphasized rounded central area whose visible grain is smoother."
     }
   ]
 }

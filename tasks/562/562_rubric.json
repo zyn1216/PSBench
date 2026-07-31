@@ -1,14 +1,18 @@
 {
   "task_id": "562",
-  "instruction": "Give the shot a dramatic color finish: introduce a gentle warm cast across the scene; lift the highlights slightly for headroom; raise overall brightness moderately; subdue saturation for a muted look; add a light crispness to fine details.",
+  "instruction": "Give the shot a gently warm, brighter cinematic finish with slightly lifted highlights, moderately raised overall brightness, restrained saturation, and preserved fine detail. Keep the subject natural and avoid an aggressively vivid color treatment.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the shot a dramatic color finish: introduce a gentle warm cast across the scene; lift the highlights slightly for headroom; raise overall brightness moderately; subdue saturation for a muted look. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a gentle warm cast with slightly brighter highlights and overall exposure."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a light crispness to fine details. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show restrained rather than aggressive saturation."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly preserve the subject's natural appearance and fine detail."
     }
   ]
 }

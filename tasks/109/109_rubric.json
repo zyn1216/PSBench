@@ -1,18 +1,18 @@
 {
   "task_id": "109",
-  "instruction": "Create a rich, balanced color grade with deeper blacks, brighter highlights, stronger overall contrast, and more saturated environmental colors. Keep the person's skin natural and warm without pushing it toward orange or magenta, and preserve facial detail.",
+  "instruction": "Create a dramatic cool cinematic grade with deeper blacks, brighter highlights, stronger contrast, and richer blue-green environmental colors. Keep the person clearly defined and give the visible skin a warm, slightly orange tone that separates it from the cooler surroundings.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a rich, balanced color grade with deeper blacks, brighter highlights, stronger overall contrast, and more saturated environmental colors. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show deeper blacks, brighter highlights, and stronger overall contrast."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the person's skin natural and warm without pushing it toward orange or magenta. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show distinctly cooler blue-green surroundings with richer color."
     },
     {
       "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: preserve facial detail. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly keep the person clearly defined with visibly warm skin separated from the cool environment."
     }
   ]
 }

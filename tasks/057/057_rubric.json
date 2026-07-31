@@ -1,22 +1,10 @@
 {
   "task_id": "057",
-  "instruction": "Rotate the image counterclockwise by 30 degrees with white background, apply motion blur at 30° with distance 20 pixels, increase contrast by 10%, and add +15 to the red channel in midtones.",
+  "instruction": "Rotate the image counterclockwise by 30 degrees with white background, apply motion blur at 30\u00b0 with distance 20 pixels, increase contrast by 10%, and add +15 to the red channel in midtones.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Rotate the image counterclockwise by 30 degrees with white background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: apply motion blur at 30° with distance 20 pixels. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase contrast by 10%. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_4",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add +15 to the red channel in midtones. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show the source image rotated counterclockwise on a white background, with clear directional motion blur, stronger contrast, and a visible red shift in the midtones."
     }
   ]
 }

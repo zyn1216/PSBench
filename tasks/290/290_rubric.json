@@ -1,14 +1,18 @@
 {
   "task_id": "290",
-  "instruction": "Give the portrait a cinematic movie still appearance with controlled contrast, gently muted colors, warm natural skin, cooler green-blue surroundings, and slightly darker edges. Preserve facial detail and avoid crushed shadows or clipped highlights.",
+  "instruction": "Give the portrait a cinematic movie-still treatment with cooler green-blue surroundings, gently muted color, controlled contrast, and subtly darkened edges. Keep the visible subject and clothing clearly separated from the background without crushed shadows or distracting clipping.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the portrait a cinematic movie still appearance with controlled contrast, gently muted colors, warm natural skin, cooler green-blue surroundings, and slightly darker edges. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show cooler green-blue surroundings and gently muted color."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve facial detail and avoid crushed shadows or clipped highlights. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show controlled cinematic contrast with subtly darker edges."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly keep the visible subject and clothing clearly separated from the background."
     }
   ]
 }

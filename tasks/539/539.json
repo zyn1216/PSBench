@@ -1,6 +1,6 @@
 {
   "id": "539",
-  "instruction": "Please boost contrast in the central area, then lift the brightness a bit, then turn it to a monochrome look, then restore a touch of crispness in the center while keeping the outer area unchanged.",
+  "instruction": "Create a brighter, high-contrast monochrome treatment with slightly crisper detail inside a central rectangular region while keeping the surrounding image largely unchanged.",
   "difficulty_level": "medium",
   "type": "Adjustment+Filter",
   "resources": {

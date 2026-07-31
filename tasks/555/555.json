@@ -1,6 +1,6 @@
 {
   "id": "555",
-  "instruction": "Aim for a tasteful cinematic grade: introduce a warm, golden cast across the image; deepen the shadows; lift the highlights slightly; increase overall contrast; darken the scene subtly; mute the saturation for a subdued feel; add a touch of crispness.",
+  "instruction": "Create a dark subdued outdoor grade by muting the green vegetation toward gray-green, deepening the mountain and lake shadows, and adding crisp local contrast to the man and foreground. Retain the foggy pale atmosphere and allow the man's hair and skin to remain the warmest visible accents.",
   "difficulty_level": "hard",
   "type": "ColorGrading+Adjustment",
   "resources": {

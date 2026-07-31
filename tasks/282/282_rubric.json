@@ -4,11 +4,7 @@
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add a warm yellow-golden lighting treatment to the scene, with brighter highlights on illuminated surfaces and a soft amber glow that falls off naturally into darker areas. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve neutral detail in the brightest regions and avoid covering the image with a uniform yellow tint. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show localized warm yellow-golden illumination, brighter lit surfaces, and a soft amber falloff into darker areas while retaining highlight detail and avoiding a flat uniform yellow wash."
     }
   ]
 }

@@ -1,14 +1,10 @@
 {
   "task_id": "521",
-  "instruction": "Please boost contrast in the image, then soften the image slightly.",
+  "instruction": "Increase contrast inside a central rectangular region and soften that region slightly while leaving the surrounding image unchanged.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Please boost contrast in the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: soften the image slightly. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a higher-contrast, slightly softened central rectangular region while the surroundings remain essentially unchanged."
     }
   ]
 }

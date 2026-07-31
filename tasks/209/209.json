@@ -1,6 +1,6 @@
 {
   "id": "209",
-  "instruction": "Pick any area you like, make it darker, add some texture to it, and then clean it up.",
+  "instruction": "Choose one area of the image, darken it, add visible texture, and keep that texture controlled and confined to the edited area.",
   "difficulty_level": "medium",
   "type": "Selection+Adjustment+Noise+Filter",
   "resources": {

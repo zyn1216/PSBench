@@ -1,10 +1,18 @@
 {
   "task_id": "275",
-  "instruction": "Remove visible dandruff and loose white flakes from the scalp and hair, reconstructing consistent hair strands and scalp color underneath. Leave the hairstyle, hairline, face, and surrounding areas unchanged.",
+  "instruction": "Retouch the scalp and hair to substantially reduce the visible dandruff and loose white flakes, replacing the most distracting specks with consistent hair and scalp tones. Preserve the hairstyle, hairline, face, and surrounding areas without obvious structural changes.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Remove visible dandruff and loose white flakes from the scalp and hair, reconstructing consistent hair strands and scalp color underneath. Leave the hairstyle, hairline, face, and surrounding areas unchanged. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a substantial visible reduction of the most distracting white flakes in the hair and scalp."
+    },
+    {
+      "id": "criterion_2",
+      "description": "Compared with START, RESULT must visibly replace cleaned areas with plausible hair or scalp tones."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly preserve the hairstyle, hairline, face, and surrounding composition."
     }
   ]
 }

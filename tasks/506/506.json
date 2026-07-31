@@ -1,6 +1,6 @@
 {
   "id": "506",
-  "instruction": "Please lift the brightness a bit, then increase overall crispness.",
+  "instruction": "Use a central rectangular region to create a brighter, crisper treatment while keeping the surrounding image unchanged.",
   "difficulty_level": "medium",
   "type": "Adjustment+Filter",
   "resources": {

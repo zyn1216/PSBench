@@ -1,18 +1,18 @@
 {
   "task_id": "433",
-  "instruction": "Transform the woman's portrait into a dark horror-style image on a black background. Render most of her skin in pale grayscale, retain vivid red lips and fingertips, and add realistic dark cracks spreading across the right side of her face.",
+  "instruction": "Transform the portrait into a dark horror-style image on a black background. Render the woman's skin in pale grayscale, retain vivid red lips, and add realistic dark cracks spreading across the right side of her face while keeping her identity recognizable.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Transform the woman's portrait into a dark horror-style image on a black background. Render most of her skin in pale grayscale. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a dark horror portrait on a black background with mostly pale grayscale skin."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: retain vivid red lips and fingertips. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly retain clearly vivid red lips as the main color accent."
     },
     {
       "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add realistic dark cracks spreading across the right side of her face. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show realistic dark cracks spreading across the right side of the face."
     }
   ]
 }

@@ -1,14 +1,18 @@
 {
   "task_id": "429",
-  "instruction": "Reveal a warm photograph of a sleeping woman and surrounding lights inside several broad, rough black brush strokes on a white background. Keep the irregular painted edges visible and confine the photograph primarily to the brush-mark shape.",
+  "instruction": "Reveal a photograph of a reclining woman with glasses and warm out-of-focus lights through several broad, rough black brush strokes on a white background. Keep the irregular painted edges visible and confine the photograph primarily to the brush-mark shape.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Reveal a warm photograph of a sleeping woman and surrounding lights inside several broad, rough black brush strokes on a white background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a reclining woman with glasses and warm blurred lights inside the revealed photograph."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the irregular painted edges visible and confine the photograph primarily to the brush-mark shape. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show the photograph through several broad rough brush-stroke shapes."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly retain a predominantly white background and clearly irregular painted edges."
     }
   ]
 }

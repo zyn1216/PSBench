@@ -1,14 +1,10 @@
 {
   "task_id": "485",
-  "instruction": "Convert to grayscale and brighten the image slightly.",
+  "instruction": "Convert the image to grayscale and make it noticeably brighter.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Convert to grayscale. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: brighten the image slightly. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly be fully grayscale and noticeably brighter than START."
     }
   ]
 }

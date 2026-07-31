@@ -1,6 +1,6 @@
 {
   "id": "485",
-  "instruction": "Convert to grayscale and brighten the image slightly.",
+  "instruction": "Convert the image to grayscale and make it noticeably brighter.",
   "difficulty_level": "easy",
   "type": "grayscale_brighten",
   "resources": {

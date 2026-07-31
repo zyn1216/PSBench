@@ -1,14 +1,18 @@
 {
   "task_id": "148",
-  "instruction": "Add multiple softly blurred, glowing heart-shaped bokeh lights around the portrait, varying their size and brightness to create depth. Keep the person's face and body unobstructed and sharp, and integrate the hearts naturally with the existing lighting and background.",
+  "instruction": "Add numerous softly blurred pink and warm-white heart-shaped bokeh lights around the portrait, varying their size, brightness, and depth. Let some translucent hearts overlap the outer parts of the subject while keeping the face and overall pose clearly recognizable.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Add multiple softly blurred, glowing heart-shaped bokeh lights around the portrait, varying their size and brightness to create depth. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show numerous glowing heart-shaped bokeh lights with varied sizes and brightness."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the person's face and body unobstructed and sharp, and integrate the hearts naturally with the existing lighting and background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly distribute the hearts around the portrait with a natural sense of depth."
+    },
+    {
+      "id": "criterion_3",
+      "description": "Compared with START, RESULT must visibly keep the face and overall pose recognizable even where translucent hearts overlap the subject."
     }
   ]
 }

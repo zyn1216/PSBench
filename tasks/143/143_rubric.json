@@ -4,7 +4,7 @@
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create a balanced teal-and-orange grade with teal shadows and environmental tones, warm orange skin and highlights, moderate cinematic contrast, and no excessive saturation. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a balanced cinematic grade with teal environmental tones, warmer visible highlights, moderate contrast, and controlled rather than excessive saturation."
     }
   ]
 }

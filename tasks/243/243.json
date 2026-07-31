@@ -1,6 +1,6 @@
 {
   "id": "243",
-  "instruction": "Make all the colors more vibrant and bright, focus on the main subject, and make that area brighter.",
+  "instruction": "Make the colors more vibrant and bright overall, and make the main subject visibly brighter than its immediate surroundings.",
   "difficulty_level": "medium",
   "type": "Adjustment+Selection+Adjustment",
   "resources": {

@@ -1,18 +1,18 @@
 {
   "task_id": "415",
-  "instruction": "Create the word 'LOVE' as large three-dimensional block letters centered on the light background. Fill the letter faces with photographic color and texture, add visible depth to the sides, and form irregular fragmented or dripping lower edges with a soft grounding shadow.",
+  "instruction": "Create the word 'LOVE' as large centered three-dimensional block letters on the light background. Fill the front faces with colorful photographic imagery, give the sides visible depth, and form irregular fragmented or dripping lower edges.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Create the word 'LOVE' as large three-dimensional block letters centered on the light background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show the exact word 'LOVE' as large centered block letters."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Fill the letter faces with photographic color and texture. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly fill the front faces with visible colorful photographic imagery."
     },
     {
       "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add visible depth to the sides, and form irregular fragmented or dripping lower edges with a soft grounding shadow. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show clear side depth and irregular fragmented or dripping lower edges."
     }
   ]
 }

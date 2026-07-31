@@ -1,18 +1,10 @@
 {
   "task_id": "204",
-  "instruction": "Convert the image to pure black and white, add a red decorative element in the top right corner, and make everything slightly blurry.",
+  "instruction": "Convert the image to grayscale, add a red decorative element in the top-right corner, and make the entire result slightly blurry.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Convert the image to pure black and white. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a red decorative element in the top right corner. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: make everything slightly blurry. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly be grayscale, include a red decorative element in the upper-right, and appear slightly blurred overall."
     }
   ]
 }

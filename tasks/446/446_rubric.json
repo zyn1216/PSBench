@@ -1,18 +1,18 @@
 {
   "task_id": "446",
-  "instruction": "Keep the woman in the yellow dress sharp while applying a strong shallow-depth-of-field blur to the trees, path, and surrounding background. Preserve a clean natural outline around her and retain the bright outdoor color palette.",
+  "instruction": "Keep the woman in the yellow dress clearly sharper than the trees, path, and surrounding background, which should have a strong shallow-depth-of-field blur. Preserve the bright outdoor palette and a soft subject transition that may include a faint natural halo at the silhouette.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Keep the woman in the yellow dress sharp while applying a strong shallow-depth-of-field blur to the trees, path, and surrounding background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly keep the woman clearly sharper than the strongly blurred trees, path, and background."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Preserve a clean natural outline around her. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a convincing shallow-depth-of-field separation around the subject."
     },
     {
       "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: retain the bright outdoor color palette. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly retain the bright outdoor palette and a soft continuous silhouette transition."
     }
   ]
 }

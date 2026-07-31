@@ -1,18 +1,18 @@
 {
   "task_id": "256",
-  "instruction": "Wrap both trees with numerous warm-white string lights that follow their trunks and branches. Give each bulb a small bright core and gentle golden halo, balance the density across both trees, and retain the nighttime surroundings.",
+  "instruction": "Wrap both trees with warm-white string lights that follow their trunks and branches, using a denser cluster on the nearer foreground trunk and a lighter distribution on the second tree. Give the bulbs bright cores and soft golden halos while retaining the dark nighttime forest.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Wrap both trees with numerous warm-white string lights that follow their trunks and branches. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show warm-white string lights following both tree trunks and branches."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give each bulb a small bright core and gentle golden halo, balance the density across both trees. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a visibly denser light cluster on the nearer trunk while the second tree remains decorated."
     },
     {
       "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: retain the nighttime surroundings. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly retain a dark nighttime forest with glowing golden halos around the bulbs."
     }
   ]
 }

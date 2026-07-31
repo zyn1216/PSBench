@@ -1,14 +1,10 @@
 {
   "task_id": "534",
-  "instruction": "Please boost contrast in the image, then lift the brightness a bit, then increase overall crispness.",
+  "instruction": "Increase contrast, brightness, and crispness inside a central rectangular region while keeping the surrounding image unchanged.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Please boost contrast in the image, then lift the brightness a bit. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase overall crispness. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show a brighter, higher-contrast, crisper central rectangular region while the surroundings remain essentially unchanged."
     }
   ]
 }

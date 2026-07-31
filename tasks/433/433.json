@@ -1,6 +1,6 @@
 {
   "id": "433",
-  "instruction": "Transform the woman's portrait into a dark horror-style image on a black background. Render most of her skin in pale grayscale, retain vivid red lips and fingertips, and add realistic dark cracks spreading across the right side of her face.",
+  "instruction": "Transform the portrait into a dark horror-style image on a black background. Render the woman's skin in pale grayscale, retain vivid red lips, and add realistic dark cracks spreading across the right side of her face while keeping her identity recognizable.",
   "difficulty_level": "hard",
   "type": "ColorGrading",
   "resources": {

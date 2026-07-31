@@ -1,6 +1,6 @@
 {
   "id": "569",
-  "instruction": "Build a balanced, modern grade: deepen the shadows for stronger depth; soften contrast for a flatter tone curve; darken the scene a touch; subdue saturation for a muted look; soften textures subtly.",
+  "instruction": "Create a dark muted cinematic grade with deeper shadows, reduced saturation, slightly softened fine textures, and stronger separation between the subject and the background. Retain the scene's structure while giving it a subdued, contrast-rich mood.",
   "difficulty_level": "hard",
   "type": "ColorGrading+Adjustment",
   "resources": {

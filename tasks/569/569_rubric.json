@@ -1,22 +1,18 @@
 {
   "task_id": "569",
-  "instruction": "Build a balanced, modern grade: deepen the shadows for stronger depth; soften contrast for a flatter tone curve; darken the scene a touch; subdue saturation for a muted look; soften textures subtly.",
+  "instruction": "Create a dark muted cinematic grade with deeper shadows, reduced saturation, slightly softened fine textures, and stronger separation between the subject and the background. Retain the scene's structure while giving it a subdued, contrast-rich mood.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Build a balanced, modern grade: deepen the shadows for stronger depth. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show deeper shadows and a darker overall mood."
     },
     {
       "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: soften contrast for a flatter tone curve. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly show reduced saturation and slightly softened fine texture."
     },
     {
       "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: darken the scene a touch; subdue saturation for a muted look. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_4",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: soften textures subtly. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly retain clear subject-background separation and recognizable scene structure."
     }
   ]
 }

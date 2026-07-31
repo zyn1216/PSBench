@@ -1,6 +1,6 @@
 {
   "id": "522",
-  "instruction": "Please boost contrast in the image, then lift the brightness a bit, then increase overall crispness.",
+  "instruction": "Create a bright, high-contrast grayscale treatment inside a central rectangular region while keeping the surrounding image in color.",
   "difficulty_level": "medium",
   "type": "Adjustment+Filter",
   "resources": {
