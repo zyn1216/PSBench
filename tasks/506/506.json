@@ -1,8 +1,8 @@
 {
   "id": "506",
-  "instruction": "Use a central rectangular region to create a brighter, crisper treatment while keeping the surrounding image unchanged.",
+  "instruction": "Expand the canvas with a wide purple border and make the original image appear elevated with a soft drop shadow.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "506_start.jpg"
   },

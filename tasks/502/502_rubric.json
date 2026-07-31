@@ -1,14 +1,10 @@
 {
   "task_id": "502",
-  "instruction": "Draw attention to the device area in the center by turning that region into a soft, brighter monochrome while keeping the surroundings in color; keep the outside untouched.",
+  "instruction": "Crop the image to a centered square, flip it horizontally, and apply a dark-brown-to-golden Gradient Map.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Draw attention to the device area in the center by turning that region into a soft, brighter monochrome while keeping the surroundings in color. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: keep the outside untouched. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Crop the image to a centered square, flip it horizontally, and apply a dark-brown-to-golden Gradient Map. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

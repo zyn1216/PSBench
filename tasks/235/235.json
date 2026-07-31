@@ -1,8 +1,8 @@
 {
   "id": "235",
-  "instruction": "Convert the image to black and white, focus on a round area in the center, and smooth out any graininess in that area.",
+  "instruction": "Keep a wide horizontal rectangle through the center sharp and colorful, while applying horizontal Motion Blur and strong desaturation to the areas above and below it.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Selection+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "235_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "235_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "235_rubric.json"
 }

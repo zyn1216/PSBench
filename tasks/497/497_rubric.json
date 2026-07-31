@@ -1,14 +1,10 @@
 {
   "task_id": "497",
-  "instruction": "Make prominent edges clearer and blend that enhancement back into the image for a crisp but natural result.",
+  "instruction": "Use the Photocopy filter to transform the entire image into a bold black-and-white photocopied illustration with strongly outlined details.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make prominent edges clearer. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: blend that enhancement back into the image for a crisp but natural result. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Use the Photocopy filter to transform the entire image into a bold black-and-white photocopied illustration with strongly outlined details. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

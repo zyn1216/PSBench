@@ -1,8 +1,8 @@
 {
   "id": "338",
-  "instruction": "Crop square from top-left.",
+  "instruction": "Use the Rectangle Tool to add one large solid bright-red rectangle centered over the image, covering roughly one third of the canvas.",
   "difficulty_level": "easy",
-  "type": "Photoshop Compositing",
+  "type": "Shape Tool",
   "resources": {
     "input_file": "338_start.jpg"
   },

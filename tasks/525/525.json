@@ -1,8 +1,8 @@
 {
   "id": "525",
-  "instruction": "Please boost contrast in the central area, then lift the brightness a bit, then turn it to a monochrome look, then add a gentle soft blur there while keeping the outer area unchanged.",
+  "instruction": "Create a large rectangular color-inverted panel in the center and surround it with a thin bright-cyan outline while leaving the outer image recognizable.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "525_start.jpg"
   },

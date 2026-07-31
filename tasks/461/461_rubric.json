@@ -1,10 +1,10 @@
 {
   "task_id": "461",
-  "instruction": "Crop a 200×200 square from the top-left corner of the image.",
+  "instruction": "Use the Crop Tool to create a tight centered 1:1 square composition around the main visual content.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Crop a 200×200 square from the top-left corner of the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Use the Crop Tool to create a tight centered 1:1 square composition around the main visual content. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

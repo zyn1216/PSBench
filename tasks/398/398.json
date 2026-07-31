@@ -1,8 +1,8 @@
 {
   "id": "398",
-  "instruction": "Make details appear crisper across the image., Make the image appear softly blurred., Increase overall contrast.",
+  "instruction": "Rotate the image 15 degrees clockwise with white exposed corners, convert it to a pure black-and-white Threshold graphic, and add a thick magenta inner frame.",
   "difficulty_level": "medium",
-  "type": "Special Effects",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "398_start.jpg"
   },

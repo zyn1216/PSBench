@@ -1,18 +1,10 @@
 {
   "task_id": "223",
-  "instruction": "Convert the image to pure black and white, add a fading effect from left to right, and add a lens blur to that area.",
+  "instruction": "Flip the image horizontally, apply a navy-blue-to-golden-yellow Gradient Map, and sharpen the final result.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Convert the image to pure black and white. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a fading effect from left to right. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a lens blur to that area. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Flip the image horizontally, apply a navy-blue-to-golden-yellow Gradient Map, and sharpen the final result. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

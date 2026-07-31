@@ -1,18 +1,10 @@
 {
   "task_id": "249",
-  "instruction": "Give the image a vintage brown tone, make it square by keeping only the center, and add a lens blur to the result.",
+  "instruction": "Crop the image to a centered square, apply a strong sepia-brown tone, and add a soft dark vignette around the edges.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Give the image a vintage brown tone. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: make it square by keeping only the center. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a lens blur to the result. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Crop the image to a centered square, apply a strong sepia-brown tone, and add a soft dark vignette around the edges. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

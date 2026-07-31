@@ -1,8 +1,8 @@
 {
   "id": "366",
-  "instruction": "Make details appear crisper across the image., Slightly increase overall brightness., Increase overall contrast., Increase overall saturation slightly.",
+  "instruction": "Flip the image horizontally, recolor it with a deep-blue-to-bright-red Gradient Map, and add a thick white inner border.",
   "difficulty_level": "medium",
-  "type": "Photoshop Compositing",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "366_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "366_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "366_rubric.json"
 }

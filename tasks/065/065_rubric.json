@@ -1,18 +1,10 @@
 {
   "task_id": "065",
-  "instruction": "Apply perspective warp to make the left side taller by 10%, convert highlights to warmer tone, and sharpen using Unsharp Mask (amount 150%, radius 1, threshold 0).",
+  "instruction": "Use Perspective Warp to make the right side of the scene visibly taller, shift the overall color balance toward cyan-blue, and sharpen the final image.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply perspective warp to make the left side taller by 10%. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: convert highlights to warmer tone. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: sharpen using Unsharp Mask (amount 150%, radius 1, threshold 0). Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Use Perspective Warp to make the right side of the scene visibly taller, shift the overall color balance toward cyan-blue, and sharpen the final image. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

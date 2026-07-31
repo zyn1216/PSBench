@@ -1,10 +1,10 @@
 {
   "task_id": "384",
-  "instruction": "Slightly increase overall brightness., Increase overall contrast., Make details appear crisper across the image.",
+  "instruction": "Expand the canvas equally on all sides with a dark-blue border and add a visible soft drop shadow around the original image area.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly show stronger contrast and crisper detail, with the principal content or midtones visibly brighter than START even if the deepest shadows remain dark."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Expand the canvas equally on all sides with a dark-blue border and add a visible soft drop shadow around the original image area. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

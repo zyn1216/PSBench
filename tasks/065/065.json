@@ -1,8 +1,8 @@
 {
   "id": "065",
-  "instruction": "Apply perspective warp to make the left side taller by 10%, convert highlights to warmer tone, and sharpen using Unsharp Mask (amount 150%, radius 1, threshold 0).",
+  "instruction": "Use Perspective Warp to make the right side of the scene visibly taller, shift the overall color balance toward cyan-blue, and sharpen the final image.",
   "difficulty_level": "medium",
-  "type": "Transform + Color Adjustment + Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "065_start.jpg"
   },

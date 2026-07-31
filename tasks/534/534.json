@@ -1,8 +1,8 @@
 {
   "id": "534",
-  "instruction": "Increase contrast, brightness, and crispness inside a central rectangular region while keeping the surrounding image unchanged.",
+  "instruction": "Use Perspective Warp to make the left side visibly taller, convert the image to black and white, and add a solid red triangle in the lower-right.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "534_start.jpg"
   },

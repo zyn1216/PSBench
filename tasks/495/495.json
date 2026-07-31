@@ -1,8 +1,8 @@
 {
   "id": "495",
-  "instruction": "Enhance red color and sharpen at the same time.",
+  "instruction": "Use Black & White to convert the entire leaf image to grayscale and moderately increase tonal contrast between the veins and the leaf surface.",
   "difficulty_level": "easy",
-  "type": "boost_red_and_sharp",
+  "type": "Black & White",
   "resources": {
     "input_file": "495_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "495_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "495_rubric.json"
 }

@@ -1,8 +1,8 @@
 {
   "id": "378",
-  "instruction": "Make details appear crisper across the image., Increase overall contrast., Make the image appear softly blurred.",
+  "instruction": "Shift the entire image toward warm orange and apply strong horizontal Motion Blur across the full composition.",
   "difficulty_level": "medium",
-  "type": "Special Effects",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "378_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "378_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "378_rubric.json"
 }

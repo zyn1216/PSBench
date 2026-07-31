@@ -1,8 +1,8 @@
 {
   "id": "489",
-  "instruction": "Rotate the image -15 degrees slightly counterclockwise.",
+  "instruction": "Use Gaussian Blur to make the entire image strongly and unmistakably blurred while retaining the overall composition.",
   "difficulty_level": "easy",
-  "type": "rotate_slightly",
+  "type": "Gaussian Blur",
   "resources": {
     "input_file": "489_start.jpg"
   },

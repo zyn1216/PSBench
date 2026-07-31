@@ -1,8 +1,8 @@
 {
   "id": "532",
-  "instruction": "Increase contrast and brightness inside a central rectangular region and convert that region to grayscale while keeping the surrounding image in color.",
+  "instruction": "Crop to a centered 4:3 composition, flip it horizontally, and add a thin dark-green inner border.",
   "difficulty_level": "medium",
-  "type": "Adjustment",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "532_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "532_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "532_rubric.json"
 }

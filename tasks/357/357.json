@@ -1,8 +1,8 @@
 {
   "id": "357",
-  "instruction": "Increase overall saturation slightly., Slightly increase overall brightness., Make details appear crisper across the image., Make the image appear softly blurred.",
+  "instruction": "Keep the main tree comparatively sharp and dark blue-black, convert the background to grayscale, and apply a strong Gaussian Blur to the background.",
   "difficulty_level": "medium",
-  "type": "Photoshop Compositing",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "357_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "357_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "357_rubric.json"
 }

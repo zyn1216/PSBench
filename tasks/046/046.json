@@ -1,8 +1,8 @@
 {
   "id": "046",
-  "instruction": "Increase overall saturation by 15%.",
+  "instruction": "Use Posterize to reduce the entire image to exactly 5 tonal levels, producing clearly visible flat color bands.",
   "difficulty_level": "easy",
-  "type": "Color Adjustment",
+  "type": "Posterize",
   "resources": {
     "input_file": "046_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "046_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "046_rubric.json"
 }

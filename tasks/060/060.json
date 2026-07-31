@@ -1,8 +1,8 @@
 {
   "id": "060",
-  "instruction": "Rotate the image counterclockwise by 15 degrees, apply Median filter with radius 3 pixels, and decrease contrast by 8%.",
+  "instruction": "Rotate the image 12 degrees counterclockwise with white exposed corners, add a visible horizontal Motion Blur, and increase contrast with Curves.",
   "difficulty_level": "medium",
-  "type": "Transform + Filter + Color Adjustment",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "060_start.jpg"
   },

@@ -1,8 +1,8 @@
 {
   "id": "539",
-  "instruction": "Create a brighter, high-contrast monochrome treatment with slightly crisper detail inside a central rectangular region while keeping the surrounding image largely unchanged.",
+  "instruction": "Double the canvas width, place a horizontally mirrored copy of the image in the new right half, and tint the mirrored half cyan.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "539_start.jpg"
   },

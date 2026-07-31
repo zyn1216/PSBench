@@ -1,8 +1,8 @@
 {
   "id": "519",
-  "instruction": "Slightly increase the image's overall contrast and color richness so the glowing red '500' and screen details appear more vivid, while preserving the office background and avoiding clipped highlights.",
+  "instruction": "Keep the central monitor and red '500' text sharp, apply mild horizontal Motion Blur to the office background, and increase the color intensity of the main display.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "519_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "519_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "519_rubric.json"
 }

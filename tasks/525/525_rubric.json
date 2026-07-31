@@ -1,18 +1,10 @@
 {
   "task_id": "525",
-  "instruction": "Please boost contrast in the central area, then lift the brightness a bit, then turn it to a monochrome look, then add a gentle soft blur there while keeping the outer area unchanged.",
+  "instruction": "Create a large rectangular color-inverted panel in the center and surround it with a thin bright-cyan outline while leaving the outer image recognizable.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Please boost contrast in the central area, then lift the brightness a bit. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: turn it to a monochrome look. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a gentle soft blur there while keeping the outer area unchanged. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Create a large rectangular color-inverted panel in the center and surround it with a thin bright-cyan outline while leaving the outer image recognizable. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

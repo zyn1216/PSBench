@@ -1,8 +1,8 @@
 {
   "id": "507",
-  "instruction": "Please boost contrast in the central area, then turn it to a monochrome look, then lift the brightness a bit, then restore a touch of crispness in the center while keeping the outer area unchanged.",
+  "instruction": "Reduce the image to 6 tonal levels, recolor it in teal and orange, and add a thin white inner frame.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "507_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "507_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "507_rubric.json"
 }

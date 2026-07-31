@@ -1,8 +1,8 @@
 {
   "id": "217",
-  "instruction": "Reduce the image to 4 distinct color levels, add a fading effect on the right side, and add a motion blur across the image.",
+  "instruction": "Keep a large feathered oval in the center unchanged, invert the colors outside the oval, and blur the inverted outer area.",
   "difficulty_level": "medium",
-  "type": "Filter+Gradient+Blur",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "217_start.jpg"
   },

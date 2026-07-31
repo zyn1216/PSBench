@@ -1,10 +1,10 @@
 {
   "task_id": "195",
-  "instruction": "Apply a brown photo filter to the entire image",
+  "instruction": "Use Threshold to convert the entire image into a stark pure-black-and-pure-white graphic with no gray tones.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Apply a brown photo filter to the entire image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Use Threshold to convert the entire image into a stark pure-black-and-pure-white graphic with no gray tones. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

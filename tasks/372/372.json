@@ -1,8 +1,8 @@
 {
   "id": "372",
-  "instruction": "Make details appear crisper across the image., Slightly increase overall brightness., Increase overall contrast., Make the image appear softly blurred.",
+  "instruction": "Invert the colors inside a large feathered central oval and add a thick cyan outline around the oval while leaving the outside unchanged.",
   "difficulty_level": "medium",
-  "type": "Photoshop Compositing",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "372_start.jpg"
   },

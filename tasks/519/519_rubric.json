@@ -1,10 +1,10 @@
 {
   "task_id": "519",
-  "instruction": "Slightly increase the image's overall contrast and color richness so the glowing red '500' and screen details appear more vivid, while preserving the office background and avoiding clipped highlights.",
+  "instruction": "Keep the central monitor and red '500' text sharp, apply mild horizontal Motion Blur to the office background, and increase the color intensity of the main display.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Slightly increase the image's overall contrast and color richness so the glowing red '500' and screen details appear more vivid, while preserving the office background and avoiding clipped highlights. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Keep the central monitor and red '500' text sharp, apply mild horizontal Motion Blur to the office background, and increase the color intensity of the main display. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

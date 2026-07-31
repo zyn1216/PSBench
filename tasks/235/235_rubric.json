@@ -1,18 +1,10 @@
 {
   "task_id": "235",
-  "instruction": "Convert the image to black and white, focus on a round area in the center, and smooth out any graininess in that area.",
+  "instruction": "Keep a wide horizontal rectangle through the center sharp and colorful, while applying horizontal Motion Blur and strong desaturation to the areas above and below it.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Convert the image to black and white. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: focus on a round area in the center. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: smooth out any graininess in that area. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Keep a wide horizontal rectangle through the center sharp and colorful, while applying horizontal Motion Blur and strong desaturation to the areas above and below it. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "066",
-  "instruction": "Crop to 2:1 centered, rotate 30 degrees clockwise, apply Motion Blur (angle 30°, distance 15), and desaturate by 40%.",
+  "instruction": "Crop the image to a centered square and convert the entire result to high-contrast black and white.",
   "difficulty_level": "medium",
-  "type": "Transform + Filter + Color Adjustment",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "066_start.jpg"
   },

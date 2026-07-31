@@ -1,8 +1,8 @@
 {
   "id": "077",
-  "instruction": "Resize the image to 1024×768, apply motion blur with angle 0° and distance 20 to the background, and add magenta to shadows using color balance.",
+  "instruction": "Resize the image to 1200 \u00d7 800 pixels, invert all colors, and add clearly visible monochromatic Gaussian noise across the result.",
   "difficulty_level": "medium",
-  "type": "Adjustment + Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "077_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "077_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "077_rubric.json"
 }

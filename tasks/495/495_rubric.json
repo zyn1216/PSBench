@@ -1,14 +1,10 @@
 {
   "task_id": "495",
-  "instruction": "Enhance red color and sharpen at the same time.",
+  "instruction": "Use Black & White to convert the entire leaf image to grayscale and moderately increase tonal contrast between the veins and the leaf surface.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Enhance red color. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: sharpen at the same time. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Use Black & White to convert the entire leaf image to grayscale and moderately increase tonal contrast between the veins and the leaf surface. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

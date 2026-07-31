@@ -1,10 +1,10 @@
 {
   "task_id": "462",
-  "instruction": "Crop a 400×300 rectangle from the bottom-right area.",
+  "instruction": "Rotate the entire image exactly 90 degrees clockwise.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Crop a 400×300 rectangle from the bottom-right area. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Rotate the entire image exactly 90 degrees clockwise. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "508",
-  "instruction": "Use a rectangular central region to create a bright monochrome effect and increase crispness inside that region while keeping the surrounding image in its original color.",
+  "instruction": "Use the Rectangular Marquee Tool and Stroke command to place a thin red rectangular outline around the central laptop screen while leaving the rest of the image unchanged.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "508_start.jpg"
   },

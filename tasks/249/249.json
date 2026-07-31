@@ -1,8 +1,8 @@
 {
   "id": "249",
-  "instruction": "Give the image a vintage brown tone, make it square by keeping only the center, and add a lens blur to the result.",
+  "instruction": "Crop the image to a centered square, apply a strong sepia-brown tone, and add a soft dark vignette around the edges.",
   "difficulty_level": "medium",
-  "type": "Filter+Crop+Blur",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "249_start.jpg"
   },

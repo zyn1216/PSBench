@@ -1,18 +1,10 @@
 {
   "task_id": "217",
-  "instruction": "Reduce the image to 4 distinct color levels, add a fading effect on the right side, and add a motion blur across the image.",
+  "instruction": "Keep a large feathered oval in the center unchanged, invert the colors outside the oval, and blur the inverted outer area.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Reduce the image to 4 distinct color levels. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a fading effect on the right side. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a motion blur across the image. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Keep a large feathered oval in the center unchanged, invert the colors outside the oval, and blur the inverted outer area. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

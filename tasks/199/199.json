@@ -1,8 +1,8 @@
 {
   "id": "199",
-  "instruction": "Increase the brightness of the entire image using brightness/contrast adjustment",
+  "instruction": "Use the Mosaic filter to turn the entire image into clearly visible large square pixel blocks.",
   "difficulty_level": "easy",
-  "type": "Color",
+  "type": "Mosaic",
   "resources": {
     "input_file": "199_start.jpg"
   },

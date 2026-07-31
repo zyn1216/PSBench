@@ -1,8 +1,8 @@
 {
   "id": "241",
-  "instruction": "Give the image a blue color scheme, focus on a round area in the top left corner, and make the colors less vibrant in that area.",
+  "instruction": "Shift the entire landscape to a strong purple color scheme and apply an overall soft blur while keeping the major landforms recognizable.",
   "difficulty_level": "medium",
-  "type": "Filter+Selection+Adjustment",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "241_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "241_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "241_rubric.json"
 }

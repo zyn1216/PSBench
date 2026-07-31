@@ -1,8 +1,8 @@
 {
   "id": "377",
-  "instruction": "Increase overall contrast., Make the image appear softly blurred., Increase overall saturation slightly.",
+  "instruction": "Add a strong zoom blur radiating from the center, boost vibrance, and darken all four edges with a soft vignette.",
   "difficulty_level": "medium",
-  "type": "Special Effects",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "377_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "377_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "377_rubric.json"
 }

@@ -1,8 +1,8 @@
 {
   "id": "223",
-  "instruction": "Convert the image to pure black and white, add a fading effect from left to right, and add a lens blur to that area.",
+  "instruction": "Flip the image horizontally, apply a navy-blue-to-golden-yellow Gradient Map, and sharpen the final result.",
   "difficulty_level": "medium",
-  "type": "Filter+Mask+Blur",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "223_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "223_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "223_rubric.json"
 }

@@ -1,8 +1,8 @@
 {
   "id": "385",
-  "instruction": "Make the center area appear brighter., Show only the left half of the image., Turn the image into black and white.",
+  "instruction": "Crop the image to a wide 2:1 composition, convert the photograph to black and white, and add one solid red circle in the lower-right corner.",
   "difficulty_level": "medium",
-  "type": "Photoshop Compositing",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "385_start.jpg"
   },

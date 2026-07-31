@@ -1,8 +1,8 @@
 {
   "id": "522",
-  "instruction": "Create a bright, high-contrast grayscale treatment inside a central rectangular region while keeping the surrounding image in color.",
+  "instruction": "Shift the scene toward a strong cool-blue treatment while retaining warm red-orange color in the central error text and nearby accents.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "522_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "522_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "522_rubric.json"
 }

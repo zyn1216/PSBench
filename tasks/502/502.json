@@ -1,8 +1,8 @@
 {
   "id": "502",
-  "instruction": "Draw attention to the device area in the center by turning that region into a soft, brighter monochrome while keeping the surroundings in color; keep the outside untouched.",
+  "instruction": "Crop the image to a centered square, flip it horizontally, and apply a dark-brown-to-golden Gradient Map.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "502_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "502_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "502_rubric.json"
 }

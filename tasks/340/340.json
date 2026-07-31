@@ -1,8 +1,8 @@
 {
   "id": "340",
-  "instruction": "Add gray tint.",
+  "instruction": "Use the Type Tool to add the large uppercase word 'PHOTOSHOP' in bright yellow across the center of the image.",
   "difficulty_level": "easy",
-  "type": "Photoshop Compositing",
+  "type": "Type Tool",
   "resources": {
     "input_file": "340_start.jpg"
   },

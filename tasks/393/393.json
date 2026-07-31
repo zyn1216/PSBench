@@ -1,8 +1,8 @@
 {
   "id": "393",
-  "instruction": "Increase overall saturation slightly., Make details appear crisper across the image., Slightly increase overall brightness.",
+  "instruction": "Apply a softly blended purple-to-yellow Gradient Map mainly across the central person while leaving the outer background closer to its original neutral color.",
   "difficulty_level": "medium",
-  "type": "Photoshop Compositing",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "393_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "393_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "393_rubric.json"
 }

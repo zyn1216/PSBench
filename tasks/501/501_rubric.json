@@ -1,18 +1,10 @@
 {
   "task_id": "501",
-  "instruction": "Enhance the visual impact in the central region: make that area higher in contrast, convert it to a monochrome look, add a gentle softening, then lift its brightness and finish with a subtle crispness, while keeping the rest of the image unchanged",
+  "instruction": "Keep the main subject in color, convert the background to black and white, and add a clean bright-yellow outline around the subject.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Enhance the visual impact in the central region: make that area higher in contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: convert it to a monochrome look. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add a gentle softening, then lift its brightness and finish with a subtle crispness, while keeping the rest of the image unchanged. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Keep the main subject in color, convert the background to black and white, and add a clean bright-yellow outline around the subject. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

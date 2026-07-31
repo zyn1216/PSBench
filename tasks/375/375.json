@@ -1,8 +1,8 @@
 {
   "id": "375",
-  "instruction": "Increase overall saturation slightly., Make details appear crisper across the image., Make the image appear softly blurred.",
+  "instruction": "Use Perspective Warp to tilt the upper part of the image to the right, apply a strong cooling Photo Filter, and sharpen the result.",
   "difficulty_level": "medium",
-  "type": "Special Effects",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "375_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "375_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "375_rubric.json"
 }

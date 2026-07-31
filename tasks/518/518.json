@@ -1,8 +1,8 @@
 {
   "id": "518",
-  "instruction": "Use a rectangular selection to isolate the central vertical region containing the laptop and desk, then brighten it and slightly increase its clarity while keeping the left and right outer portions essentially unchanged, with softly blended boundaries.",
+  "instruction": "Convert the photograph to black and white, place a large semi-transparent cyan circle over the center, and softly blur the area outside the circle.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "518_start.jpg"
   },

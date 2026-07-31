@@ -1,8 +1,8 @@
 {
   "id": "505",
-  "instruction": "Please boost contrast in the central area, then turn it to a monochrome look, then restore a touch of crispness in the center while keeping the outer area unchanged.",
+  "instruction": "Shift the person's shirt and selected foreground areas toward vivid cyan, then sharpen the principal foreground details while preserving the overall composition.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "505_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "505_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "505_rubric.json"
 }

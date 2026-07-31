@@ -1,14 +1,10 @@
 {
   "task_id": "503",
-  "instruction": "Please boost contrast in the central area, then lift the brightness a bit, then restore a touch of crispness in the center while keeping the outer area unchanged.",
+  "instruction": "Invert the colors inside a large central oval and strongly blur everything outside the oval with a soft transition.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Please boost contrast in the central area, then lift the brightness a bit. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: restore a touch of crispness in the center while keeping the outer area unchanged. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Invert the colors inside a large central oval and strongly blur everything outside the oval with a soft transition. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

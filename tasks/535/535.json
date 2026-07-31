@@ -1,8 +1,8 @@
 {
   "id": "535",
-  "instruction": "Use a central rectangular region to create a bright, high-contrast monochrome effect while keeping the outer portions of the dining scene unchanged.",
+  "instruction": "Reduce the image to 8 tonal levels, invert all colors, and add visible monochromatic Gaussian noise.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "535_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "535_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "535_rubric.json"
 }

@@ -1,8 +1,8 @@
 {
   "id": "528",
-  "instruction": "Please boost contrast in the central area, then turn it to a monochrome look, then add a gentle soft blur there while keeping the outer area unchanged.",
+  "instruction": "Crop the image to a centered square and apply a gentle warm rosy-brown tone while preserving natural flower detail.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "528_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "528_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "528_rubric.json"
 }

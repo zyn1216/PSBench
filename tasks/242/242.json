@@ -1,8 +1,8 @@
 {
   "id": "242",
-  "instruction": "Give the image a green tint, focus on a rectangular area in the center, and make a blur that radiates outward from that area.",
+  "instruction": "Create a strong zoom blur radiating from the image center, boost color vibrance, and crop the result to a centered square.",
   "difficulty_level": "medium",
-  "type": "Filter+Selection+Blur",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "242_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "242_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "242_rubric.json"
 }

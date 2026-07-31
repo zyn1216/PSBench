@@ -1,8 +1,8 @@
 {
   "id": "195",
-  "instruction": "Apply a brown photo filter to the entire image",
+  "instruction": "Use Threshold to convert the entire image into a stark pure-black-and-pure-white graphic with no gray tones.",
   "difficulty_level": "easy",
-  "type": "Filter",
+  "type": "Threshold",
   "resources": {
     "input_file": "195_start.jpg"
   },

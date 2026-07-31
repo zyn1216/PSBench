@@ -1,18 +1,10 @@
 {
   "task_id": "368",
-  "instruction": "Increase overall saturation slightly., Make the image appear softly blurred., Increase overall contrast.",
+  "instruction": "Crop the image to a centered 4:5 portrait composition, reduce it to 7 tonal levels, and shift the colors strongly toward green.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Increase overall saturation slightly. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Make the image appear softly blurred. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Increase overall contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Crop the image to a centered 4:5 portrait composition, reduce it to 7 tonal levels, and shift the colors strongly toward green. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "462",
-  "instruction": "Crop a 400×300 rectangle from the bottom-right area.",
+  "instruction": "Rotate the entire image exactly 90 degrees clockwise.",
   "difficulty_level": "easy",
-  "type": "Crop",
+  "type": "Canvas Rotation",
   "resources": {
     "input_file": "462_start.jpg"
   },

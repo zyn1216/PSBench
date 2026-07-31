@@ -1,18 +1,10 @@
 {
   "task_id": "077",
-  "instruction": "Resize the image to 1024×768, apply motion blur with angle 0° and distance 20 to the background, and add magenta to shadows using color balance.",
+  "instruction": "Resize the image to 1200 \u00d7 800 pixels, invert all colors, and add clearly visible monochromatic Gaussian noise across the result.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Resize the image to 1024×768. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: apply motion blur with angle 0° and distance 20 to the background. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: add magenta to shadows using color balance. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Resize the image to 1200 \u00d7 800 pixels, invert all colors, and add clearly visible monochromatic Gaussian noise across the result. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

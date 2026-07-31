@@ -1,8 +1,8 @@
 {
   "id": "053",
-  "instruction": "Resize the image to 1920 x 1080 pixels, rotate it 10 degrees clockwise with black exposed corners, sharpen the result, and increase contrast.",
+  "instruction": "Crop the image to a centered 16:9 composition, flip it horizontally, and apply a strong warm orange Photo Filter to the entire result.",
   "difficulty_level": "medium",
-  "type": "Transform + Filter + Color Adjustment",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "053_start.jpg"
   },

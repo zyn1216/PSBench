@@ -1,10 +1,10 @@
 {
   "task_id": "492",
-  "instruction": "Crop a centered 200x200 region.",
+  "instruction": "Use Invert to reverse every color and tone across the entire image.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Crop a centered 200x200 region. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Use Invert to reverse every color and tone across the entire image. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

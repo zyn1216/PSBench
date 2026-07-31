@@ -1,10 +1,10 @@
 {
   "task_id": "393",
-  "instruction": "Increase overall saturation slightly., Make details appear crisper across the image., Slightly increase overall brightness.",
+  "instruction": "Apply a softly blended purple-to-yellow Gradient Map mainly across the central person while leaving the outer background closer to its original neutral color.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly look crisper and slightly brighter than START, with a small but visible increase in color richness."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Apply a softly blended purple-to-yellow Gradient Map mainly across the central person while leaving the outer background closer to its original neutral color. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

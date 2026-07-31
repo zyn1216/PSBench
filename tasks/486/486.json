@@ -1,8 +1,8 @@
 {
   "id": "486",
-  "instruction": "Crop a small square from the top-left corner.",
+  "instruction": "Use Hue/Saturation to transform the entire image into a vivid surreal purple-and-green color palette while preserving visible tonal detail.",
   "difficulty_level": "easy",
-  "type": "crop_top_left_square",
+  "type": "Hue/Saturation",
   "resources": {
     "input_file": "486_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "486_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "486_rubric.json"
 }

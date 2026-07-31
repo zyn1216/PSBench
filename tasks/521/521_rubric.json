@@ -1,10 +1,10 @@
 {
   "task_id": "521",
-  "instruction": "Increase contrast inside a central rectangular region and soften that region slightly while leaving the surrounding image unchanged.",
+  "instruction": "Crop to a wide 2:1 composition, convert it to a pure black-and-white Threshold graphic, and add one solid red circle in the upper-left.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly show a higher-contrast, slightly softened central rectangular region while the surroundings remain essentially unchanged."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Crop to a wide 2:1 composition, convert it to a pure black-and-white Threshold graphic, and add one solid red circle in the upper-left. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

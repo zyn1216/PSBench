@@ -1,8 +1,8 @@
 {
   "id": "529",
-  "instruction": "Increase contrast and brightness inside a central rectangular region and convert that region to grayscale while keeping the surrounding image in color.",
+  "instruction": "Add a visible blue-to-magenta color gradient across the image, blend it with the photograph, and sharpen the principal details.",
   "difficulty_level": "medium",
-  "type": "Adjustment",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "529_start.jpg"
   },

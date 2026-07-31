@@ -1,8 +1,8 @@
 {
   "id": "368",
-  "instruction": "Increase overall saturation slightly., Make the image appear softly blurred., Increase overall contrast.",
+  "instruction": "Crop the image to a centered 4:5 portrait composition, reduce it to 7 tonal levels, and shift the colors strongly toward green.",
   "difficulty_level": "medium",
-  "type": "Special Effects",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "368_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "368_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "368_rubric.json"
 }

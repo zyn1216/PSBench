@@ -1,10 +1,10 @@
 {
   "task_id": "508",
-  "instruction": "Use a rectangular central region to create a bright monochrome effect and increase crispness inside that region while keeping the surrounding image in its original color.",
+  "instruction": "Use the Rectangular Marquee Tool and Stroke command to place a thin red rectangular outline around the central laptop screen while leaving the rest of the image unchanged.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly contain a central rectangular region that is bright and monochrome, with principal edges inside it visibly clearer while the surrounding image remains in its original color."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Use the Rectangular Marquee Tool and Stroke command to place a thin red rectangular outline around the central laptop screen while leaving the rest of the image unchanged. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

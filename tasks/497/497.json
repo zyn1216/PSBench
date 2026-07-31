@@ -1,8 +1,8 @@
 {
   "id": "497",
-  "instruction": "Make prominent edges clearer and blend that enhancement back into the image for a crisp but natural result.",
+  "instruction": "Use the Photocopy filter to transform the entire image into a bold black-and-white photocopied illustration with strongly outlined details.",
   "difficulty_level": "easy",
-  "type": "highlight_edges",
+  "type": "Filter Gallery",
   "resources": {
     "input_file": "497_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "497_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "497_rubric.json"
 }

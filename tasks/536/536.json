@@ -1,8 +1,8 @@
 {
   "id": "536",
-  "instruction": "Please boost contrast in the central area, then lift the brightness a bit, then turn it to a monochrome look, then restore a touch of crispness in the center while keeping the outer area unchanged.",
+  "instruction": "Create a two-zone color effect with a wide purple horizontal band across the center and yellow surrounding areas, and softly blur the content inside the central band.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "536_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "536_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "536_rubric.json"
 }

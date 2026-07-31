@@ -1,18 +1,10 @@
 {
   "task_id": "246",
-  "instruction": "Reduce the image to 10 distinct color levels, focus on a rectangular area in the bottom right corner, and make that area softly blurry.",
+  "instruction": "Reduce the image to 6 tonal levels, recolor it with a cyan-to-magenta Gradient Map, and add a thin white inner border.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Reduce the image to 10 distinct color levels. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: focus on a rectangular area in the bottom right corner. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: make that area softly blurry. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Reduce the image to 6 tonal levels, recolor it with a cyan-to-magenta Gradient Map, and add a thin white inner border. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "246",
-  "instruction": "Reduce the image to 10 distinct color levels, focus on a rectangular area in the bottom right corner, and make that area softly blurry.",
+  "instruction": "Reduce the image to 6 tonal levels, recolor it with a cyan-to-magenta Gradient Map, and add a thin white inner border.",
   "difficulty_level": "medium",
-  "type": "Filter+Selection+Blur",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "246_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "246_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "246_rubric.json"
 }

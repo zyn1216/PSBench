@@ -1,8 +1,8 @@
 {
   "id": "521",
-  "instruction": "Increase contrast inside a central rectangular region and soften that region slightly while leaving the surrounding image unchanged.",
+  "instruction": "Crop to a wide 2:1 composition, convert it to a pure black-and-white Threshold graphic, and add one solid red circle in the upper-left.",
   "difficulty_level": "medium",
-  "type": "Adjustment+Filter",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "521_start.jpg"
   },

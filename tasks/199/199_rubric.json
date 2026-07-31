@@ -1,10 +1,10 @@
 {
   "task_id": "199",
-  "instruction": "Increase the brightness of the entire image using brightness/contrast adjustment",
+  "instruction": "Use the Mosaic filter to turn the entire image into clearly visible large square pixel blocks.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Increase the brightness of the entire image using brightness/contrast adjustment. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Use the Mosaic filter to turn the entire image into clearly visible large square pixel blocks. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

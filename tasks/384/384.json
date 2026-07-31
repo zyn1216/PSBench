@@ -1,8 +1,8 @@
 {
   "id": "384",
-  "instruction": "Slightly increase overall brightness., Increase overall contrast., Make details appear crisper across the image.",
+  "instruction": "Expand the canvas equally on all sides with a dark-blue border and add a visible soft drop shadow around the original image area.",
   "difficulty_level": "medium",
-  "type": "Photoshop Compositing",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "384_start.jpg"
   },

@@ -1,8 +1,8 @@
 {
   "id": "031",
-  "instruction": "Apply Levels adjustment to increase black point by 10.",
+  "instruction": "Use a Gradient Map adjustment to transform the entire image into a clearly visible dark-violet-to-bright-orange duotone.",
   "difficulty_level": "easy",
-  "type": "Color Adjustment",
+  "type": "Gradient Map",
   "resources": {
     "input_file": "031_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "031_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "031_rubric.json"
 }

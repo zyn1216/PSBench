@@ -1,8 +1,8 @@
 {
   "id": "461",
-  "instruction": "Crop a 200×200 square from the top-left corner of the image.",
+  "instruction": "Use the Crop Tool to create a tight centered 1:1 square composition around the main visual content.",
   "difficulty_level": "easy",
-  "type": "Crop",
+  "type": "Crop Tool",
   "resources": {
     "input_file": "461_start.jpg"
   },

@@ -1,22 +1,10 @@
 {
   "task_id": "053",
-  "instruction": "Resize the image to 1920 x 1080 pixels, rotate it 10 degrees clockwise with black exposed corners, sharpen the result, and increase contrast.",
+  "instruction": "Crop the image to a centered 16:9 composition, flip it horizontally, and apply a strong warm orange Photo Filter to the entire result.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: Resize the image to 1920 x 1080 pixels. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
-    },
-    {
-      "id": "criterion_2",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: rotate it 10 degrees clockwise with black exposed corners. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated. Treat the stated numeric setting as an approximate visible target; do not claim to verify hidden Photoshop parameters exactly."
-    },
-    {
-      "id": "criterion_3",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: sharpen the result. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
-    },
-    {
-      "id": "criterion_4",
-      "description": "Compared with START, RESULT must visibly satisfy this requirement: increase contrast. Judge only the rendered final image, including the named subject, region, direction, color, text, geometry, and preservation constraints that are explicitly stated."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Crop the image to a centered 16:9 composition, flip it horizontally, and apply a strong warm orange Photo Filter to the entire result. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
     }
   ]
 }

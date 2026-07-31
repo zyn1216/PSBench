@@ -1,8 +1,8 @@
 {
   "id": "376",
-  "instruction": "Increase overall contrast., Slightly increase overall brightness., Make details appear crisper across the image., Make the image appear softly blurred.",
+  "instruction": "Use a rectangular selection to place a semi-transparent warm orange band across the center of the portrait while leaving the areas above and below largely unchanged.",
   "difficulty_level": "medium",
-  "type": "Photoshop Compositing",
+  "type": "Composite Editing",
   "resources": {
     "input_file": "376_start.jpg"
   },
@@ -10,6 +10,6 @@
     "expected_file": "376_end.jpg"
   },
   "source": "manual",
-  "layer_related": true,
+  "layer_related": false,
   "rubric_file": "376_rubric.json"
 }
