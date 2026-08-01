@@ -154,6 +154,7 @@ def run_single_example(
             logger.info("Waiting one second for Photoshop to finish rendering.")
             time.sleep(1)
             agent.assert_environment_healthy()
+            env.prepare_for_export()
             result_path = env._save_result_file()
             result["result_file"] = result_path
             evaluation = env.evaluate(result_path)
@@ -236,4 +237,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

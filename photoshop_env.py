@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
+import threading
 import time
 from typing import Any, Dict, Optional, Tuple
 
@@ -241,6 +242,69 @@ class PhotoshopEnv(gym.Env):
         )
         self._run_javascript_with_busy_retry(script, attempts=3)
 
+    def prepare_for_export(self, attempts: int = 3) -> None:
+        """Commit or dismiss a modal Photoshop operation before exporting."""
+        self.assert_photoshop_process_alive()
+        last_error = None
+        for attempt in range(attempts):
+            logger.info(
+                "Confirming any pending Photoshop modal operation before export "
+                "(%s/%s).",
+                attempt + 1,
+                attempts,
+            )
+            pyautogui.press("enter")
+            time.sleep(1)
+            try:
+                self.ps_app = self.ps_app or self._attach_photoshop_com(timeout=5)
+                _ = self.ps_app.Documents.Count
+                return
+            except PhotoshopProcessCrashedError:
+                raise
+            except Exception as error:
+                last_error = error
+                if self._com_hresult(error) != -2147417846:
+                    raise
+        raise RuntimeError(
+            "Photoshop remained blocked by a modal operation before export: "
+            f"{last_error}"
+        )
+
+    def _start_export_modal_watchdog(
+        self,
+        stop_event: threading.Event,
+        initial_delay: float = 2.0,
+        interval: float = 2.0,
+        max_attempts: int = 12,
+    ) -> threading.Thread:
+        """Confirm a modal dialog if a Photoshop COM export remains blocked."""
+
+        def confirm_modal_operations() -> None:
+            if stop_event.wait(initial_delay):
+                return
+            for attempt in range(max_attempts):
+                if stop_event.is_set():
+                    return
+                if not self.is_photoshop_process_alive():
+                    return
+                logger.warning(
+                    "Photoshop export is still pending; confirming a possible "
+                    "modal operation (%s/%s).",
+                    attempt + 1,
+                    max_attempts,
+                )
+                pyautogui.press("enter")
+                if stop_event.wait(interval):
+                    return
+
+        thread = threading.Thread(
+            target=confirm_modal_operations,
+            name=f"photoshop-export-watchdog-{self.task_id}",
+            daemon=True,
+        )
+        thread.start()
+        return thread
+
     def _prepare_task_input(self) -> None:
         input_name = self.task_config.get("resources", {}).get("input_file")
         if not input_name:
@@ -386,9 +450,15 @@ class PhotoshopEnv(gym.Env):
             app.activeDocument = sourceDocument;
         }}
         """
-        self._run_javascript_with_busy_retry(
-            script, attempts=5, commit_modal_operation=True
-        )
+        watchdog_stop = threading.Event()
+        watchdog_thread = self._start_export_modal_watchdog(watchdog_stop)
+        try:
+            self._run_javascript_with_busy_retry(
+                script, attempts=5, commit_modal_operation=True
+            )
+        finally:
+            watchdog_stop.set()
+            watchdog_thread.join(timeout=1)
 
         if not output_path.is_file() or output_path.stat().st_size == 0:
             raise RuntimeError(
@@ -436,4 +506,3 @@ class PhotoshopEnv(gym.Env):
         self.ps_process = None
         self.is_ps_ready = False
         return {}
-
