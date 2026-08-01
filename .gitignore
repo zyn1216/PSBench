@@ -13,6 +13,9 @@ benchmark_results/
 rubric_calibration/
 cache/
 debug_screenshots/
+local_end_format_backup/
+local_redesign_guides_zh/
+recovery_exact/
 
 __pycache__/
 *.py[cod]

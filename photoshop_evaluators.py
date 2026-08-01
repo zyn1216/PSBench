@@ -13,7 +13,6 @@ import io
 import json
 import logging
 import os
-import re
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -308,10 +307,13 @@ Task-specific positive-reference calibration policy:
                             + ", ".join(missing_ids)
                         )
                 report_text = json.dumps(parsed, ensure_ascii=False)
-                if re.search(r"[\u3400-\u9fff\u3040-\u30ff\uac00-\ud7af]", report_text):
+                try:
+                    report_text.encode("ascii")
+                except UnicodeEncodeError as error:
                     raise RuntimeError(
-                        "The judge returned report text in a non-English CJK language."
-                    )
+                        "The judge returned non-ASCII report text. "
+                        "Evaluation reports must be written in English using ASCII characters."
+                    ) from error
                 return parsed
             except Exception as exc:
                 last_error = exc
