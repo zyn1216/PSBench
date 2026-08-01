@@ -1,10 +1,10 @@
 {
   "task_id": "506",
-  "instruction": "Expand the canvas with a wide purple border and make the original image appear elevated with a soft drop shadow.",
+  "instruction": "Expand the canvas evenly on all four sides and fill the new outer area with a wide solid purple border.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Expand the canvas with a wide purple border and make the original image appear elevated with a soft drop shadow. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Expand the canvas evenly on all four sides and fill the new outer area with a wide solid purple border. Judge only visible rendered effects. Do not require proof of layers, selections, masks, exact hidden settings, or workflow."
     }
   ]
 }

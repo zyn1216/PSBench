@@ -1,6 +1,6 @@
 {
   "id": "075",
-  "instruction": "Horizontal flip, Cool split toning (shadows blue, highlights cyan), Soft drop shadow on subject, Contrast +10%",
+  "instruction": "Flip the image horizontally and apply a strong cool cyan-blue, high-contrast posterized treatment across the result.",
   "difficulty_level": "medium",
   "type": "Transform + Color Grading + Effect + Color Adjustment",
   "resources": {

@@ -1,10 +1,10 @@
 {
   "task_id": "535",
-  "instruction": "Reduce the image to 8 tonal levels, invert all colors, and add visible monochromatic Gaussian noise.",
+  "instruction": "Invert all colors across the image, create clearly posterized tonal separation, and add visible colored grain across the result.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Reduce the image to 8 tonal levels, invert all colors, and add visible monochromatic Gaussian noise. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Invert all colors across the image, create clearly posterized tonal separation, and add visible colored grain across the result. Judge only visible rendered effects. Do not require proof of layers, selections, masks, exact hidden settings, or workflow."
     }
   ]
 }

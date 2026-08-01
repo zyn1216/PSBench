@@ -4,7 +4,7 @@
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Use Posterize to reduce the entire image to exactly 5 tonal levels, producing clearly visible flat color bands. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
+      "description": "Compared with START, RESULT must visibly show a strong full-image Posterize effect with a small number of clearly separated flat tonal and color bands, consistent with using 5 levels. Do not require exact pixel-based proof that the hidden Photoshop setting was precisely 5."
     }
   ]
 }

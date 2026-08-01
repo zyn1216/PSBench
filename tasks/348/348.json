@@ -1,6 +1,6 @@
 {
   "id": "348",
-  "instruction": "Flip, rotate, and grayscale.",
+  "instruction": "Rotate the image 90 degrees counterclockwise and convert the entire result to grayscale.",
   "difficulty_level": "easy",
   "type": "Photoshop Compositing",
   "resources": {

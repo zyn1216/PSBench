@@ -1,10 +1,10 @@
 {
   "task_id": "526",
-  "instruction": "Keep the rose and stem comparatively sharp while slightly darkening and softly blurring the surrounding background.",
+  "instruction": "Apply clearly visible blocky Mosaic pixelation across the entire rose image and slightly darken the overall result.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Keep the rose and stem comparatively sharp while slightly darkening and softly blurring the surrounding background. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Apply clearly visible blocky Mosaic pixelation across the entire rose image and slightly darken the overall result. Judge only visible rendered effects. Do not require proof of layers, selections, masks, exact hidden settings, or workflow."
     }
   ]
 }

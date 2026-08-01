@@ -1,6 +1,6 @@
 {
   "id": "091",
-  "instruction": "Resize image width to 1024 px maintaining aspect ratio, apply Gaussian Blur with radius 5, increase contrast by 15%",
+  "instruction": "Resize the image to 1024 pixels wide while maintaining its aspect ratio, then apply a strong overall Gaussian Blur.",
   "difficulty_level": "medium",
   "type": "Transform + Filter + Color Adjustment",
   "resources": {

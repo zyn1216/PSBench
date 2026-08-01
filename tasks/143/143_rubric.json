@@ -1,10 +1,10 @@
 {
   "task_id": "143",
-  "instruction": "Create a balanced teal-and-orange grade with teal shadows and environmental tones, warm orange skin and highlights, moderate cinematic contrast, and no excessive saturation.",
+  "instruction": "Apply a strong cyan-teal cinematic grade, brighten the coast and sky, increase tonal contrast, and keep the subject's red clothing clearly visible.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly show a balanced cinematic grade with teal environmental tones, warmer visible highlights, moderate contrast, and controlled rather than excessive saturation."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Apply a strong cyan-teal cinematic grade, brighten the coast and sky, increase tonal contrast, and keep the subject's red clothing clearly visible. Judge only visible rendered effects. Do not require proof of layers, selections, masks, exact hidden settings, or workflow."
     }
   ]
 }

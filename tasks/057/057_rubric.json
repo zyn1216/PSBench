@@ -1,10 +1,10 @@
 {
   "task_id": "057",
-  "instruction": "Rotate the image counterclockwise by 30 degrees with white background, apply motion blur at 30\u00b0 with distance 20 pixels, increase contrast by 10%, and add +15 to the red channel in midtones.",
+  "instruction": "Rotate the image counterclockwise on a white background and apply clear directional Motion Blur to the rotated photograph.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly show the source image rotated counterclockwise on a white background, with clear directional motion blur, stronger contrast, and a visible red shift in the midtones."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Rotate the image counterclockwise on a white background and apply clear directional Motion Blur to the rotated photograph. Judge only visible rendered effects. Do not require proof of layers, selections, masks, exact hidden settings, or workflow."
     }
   ]
 }

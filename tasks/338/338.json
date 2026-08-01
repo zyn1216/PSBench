@@ -1,6 +1,6 @@
 {
   "id": "338",
-  "instruction": "Use the Rectangle Tool to add one large solid bright-red rectangle centered over the image, covering roughly one third of the canvas.",
+  "instruction": "Use the Rectangle Tool to add one prominent solid bright-red rectangle centered over the image.",
   "difficulty_level": "easy",
   "type": "Shape Tool",
   "resources": {

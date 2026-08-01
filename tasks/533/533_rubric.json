@@ -1,10 +1,10 @@
 {
   "task_id": "533",
-  "instruction": "Apply a subtle cool and slightly darker grade across the image, with a modest increase in clarity while preserving the positions of the laptop, notebook, and small plant.",
+  "instruction": "Create a soft cool-tinted circular treatment across the central area and give the overall image a visibly softened appearance while preserving the laptop, notebook, and small plant.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Apply a subtle cool and slightly darker grade across the image, with a modest increase in clarity while preserving the positions of the laptop, notebook, and small plant. Evaluate named Photoshop tools only through their visible rendered effects; do not require proof of layers, selections, masks, settings, or workflow. Every stated visible transformation, target region, direction, color, text, geometry, and preservation constraint must be present."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Create a soft cool-tinted circular treatment across the central area and give the overall image a visibly softened appearance while preserving the laptop, notebook, and small plant. Judge only visible rendered effects. Do not require proof of layers, selections, masks, exact hidden settings, or workflow."
     }
   ]
 }

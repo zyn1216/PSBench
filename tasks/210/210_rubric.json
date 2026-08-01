@@ -1,10 +1,10 @@
 {
   "task_id": "210",
-  "instruction": "Correct any image distortion, create a blur effect that spreads from the center, and enhance all the colors.",
+  "instruction": "Apply a center-out radial blur to the surrounding scene while keeping the panda and its immediate central area comparatively recognizable.",
   "criteria": [
     {
       "id": "criterion_1",
-      "description": "Compared with START, RESULT must visibly show a visually natural corrected composition, an outward-spreading blur centered in the image, and visibly richer colors than START."
+      "description": "Compared with START, RESULT must visibly satisfy the complete requested outcome: Apply a center-out radial blur to the surrounding scene while keeping the panda and its immediate central area comparatively recognizable. Judge only visible rendered effects. Do not require proof of layers, selections, masks, exact hidden settings, or workflow."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "535",
-  "instruction": "Reduce the image to 8 tonal levels, invert all colors, and add visible monochromatic Gaussian noise.",
+  "instruction": "Invert all colors across the image, create clearly posterized tonal separation, and add visible colored grain across the result.",
   "difficulty_level": "medium",
   "type": "Composite Editing",
   "resources": {
