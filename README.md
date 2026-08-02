@@ -1,78 +1,90 @@
 # PSBench
 
-PSBench evaluates computer-use agents on 600 image-editing tasks in Adobe Photoshop. The initial open-source release includes one agent: Claude Computer Use.
+PSBench is a benchmark for evaluating GUI agents on image-editing tasks in Adobe Photoshop. It contains 600 tasks that cover a broad range of practical editing operations and visual outcomes. The PSBench paper, **“PSBench: Editing Image via GUI Agents in Photoshop,” has been accepted to ICML 2026**.
 
-Each task contains a starting image, an English natural-language instruction, a development reference image, and a task-specific visual rubric. Claude interacts with the visible Photoshop interface. The final rendered image is exported to PNG and evaluated by a multimodal LLM judge.
+For evaluation stability and reproducibility, PSBench uses task-specific, rubric-based LLM-as-a-judge evaluation. The judge compares the original image with the agent's final rendered result and checks the visible requirements defined by the task rubric. Reference answers are not provided to the runtime judge.
 
-The judge checks only visible effects in the rendered result. It does not inspect layers, masks, adjustment layers, blend modes, or editing history.
+The initial open-source release includes the Claude Computer Use agent implementation.
 
-## Important Notice
+## Adobe Photoshop Requirement
 
-Adobe Photoshop is commercial software and is not distributed with PSBench. Users must install and license Photoshop separately.
+Adobe Photoshop is commercial software and is not included with PSBench. Users must purchase or otherwise obtain a valid Adobe Photoshop license and install the application themselves.
 
-PSBench currently requires Windows because it uses Photoshop COM automation to select the configured Photoshop installation, open task images, export results, and reset documents.
+PSBench currently targets Windows, and we recommend **Adobe Photoshop 2024** for the most consistent behavior. Other Photoshop versions may work, but UI differences and automation compatibility can affect reproducibility.
 
-## Repository Layout
+## Task Contents
+
+Each task is stored in `tasks/<id>/` and contains four core files:
+
+- `<id>.json`: the task instruction and metadata, including the configured input and reference filenames.
+- `<id>_rubric.json`: task-specific criteria used by the multimodal LLM judge to evaluate visible effects in the final result.
+- START image: the source image given to the agent. Its exact filename and extension are declared by `resources.input_file` in the task JSON.
+- END image: an author-created successful result used to develop and validate the rubric. Its exact filename and extension are declared by `reference_output.expected_file`. It is not sent to the runtime judge.
+
+Tasks collected from YouTube tutorials also include the corresponding original video file in the task directory.
+
+Example:
 
 ```text
-PSBench/
-|-- agents/
-|   |-- __init__.py
-|   |-- agent_base.py
-|   `-- llm_agents.py
-|-- tasks/
-|   |-- 001/
-|   |   |-- 001.json
-|   |   |-- 001_start.jpg
-|   |   |-- 001_end.jpg
-|   |   `-- 001_rubric.json
-|   `-- ...
-|-- photoshop_env.py
-|-- photoshop_evaluators.py
-|-- run_single_example.py
-|-- run.py
-|-- requirements.txt
-`-- README.md
+tasks/
+`-- 001/
+    |-- 001.json
+    |-- 001_rubric.json
+    |-- 001_start.jpg
+    `-- 001_end.jpg
 ```
-
-## Task Format
-
-Each `tasks/<id>/` directory contains:
-
-- `<id>.json`: task metadata and English instruction.
-- `<id>_start.<ext>`: source image opened in Photoshop.
-- `<id>_end.<ext>`: development reference used to author and validate the rubric. It is not sent to the judge during benchmark evaluation.
-- `<id>_rubric.json`: task-specific visible-result criteria.
-
-The judge receives only the instruction, rubric, START image, and candidate RESULT image. A task passes only when every rubric criterion passes. No partial numeric score is produced.
 
 ## System Requirements
 
 - Windows 10 or Windows 11
-- Adobe Photoshop installed and activated
+- Adobe Photoshop installed and activated; Photoshop 2024 is recommended
 - Python 3.10 or later
-- A 1920 x 1080 primary display at 100% Windows scaling by default
+- Conda or another compatible Python environment manager
+- A primary display configured to **1920 x 1080**
+- Windows display scaling configured to **100%**
 - An Anthropic or Anthropic-compatible endpoint with Claude Computer Use support
-- An OpenAI-compatible multimodal `/chat/completions` endpoint for evaluation
+- An OpenAI-compatible multimodal chat-completions endpoint for the LLM judge
 
-Install Python dependencies:
+The active display resolution must match the configured PSBench screen dimensions. Photoshop should run on the primary display.
+
+## Installation
+
+Clone the repository and enter the project directory:
+
+```powershell
+git clone https://github.com/<OWNER>/<REPOSITORY>.git
+cd <REPOSITORY>
+```
+
+Create and activate a Conda environment:
+
+```powershell
+conda create -n psbench python=3.10 -y
+conda activate psbench
+```
+
+Install the required Python packages:
 
 ```powershell
 pip install -r requirements.txt
 ```
 
+The complete `tasks/` directory must be present at the repository root before running the benchmark. If task assets are distributed separately from the source code, download and extract them so that the resulting layout is `PSBench/tasks/001`, `PSBench/tasks/002`, and so on.
+
 ## Environment Variables
 
-PSBench does not read API keys from JSON configuration files. Configure all credentials through environment variables.
+PSBench reads credentials and runtime configuration from environment variables. Do not place API keys in source files or commit them to Git.
 
 ### Claude Computer Use
 
+Set the Anthropic API key and model:
+
 ```powershell
 $env:ANTHROPIC_API_KEY = "YOUR_ANTHROPIC_API_KEY"
-$env:CLAUDE_MODEL = "YOUR_COMPUTER_USE_MODEL"
+$env:CLAUDE_MODEL = "YOUR_CLAUDE_COMPUTER_USE_MODEL"
 ```
 
-When using an Anthropic-compatible proxy:
+For an Anthropic-compatible provider, also set its base URL:
 
 ```powershell
 $env:ANTHROPIC_BASE_URL = "https://your-provider.example/anthropic"
@@ -80,14 +92,16 @@ $env:ANTHROPIC_BASE_URL = "https://your-provider.example/anthropic"
 
 When using the official Anthropic endpoint, leave `ANTHROPIC_BASE_URL` unset.
 
-The Computer Use tool and beta identifiers can be overridden when required by a provider:
+Provider-specific Computer Use identifiers can be overridden if necessary:
 
 ```powershell
 $env:CLAUDE_COMPUTER_TOOL_TYPE = "computer_20251124"
 $env:CLAUDE_COMPUTER_USE_BETA = "computer-use-2025-11-24"
 ```
 
-### Multimodal Judge
+### Multimodal LLM Judge
+
+Set the judge API key, OpenAI-compatible base URL, and model:
 
 ```powershell
 $env:PSBENCH_JUDGE_API_KEY = "YOUR_JUDGE_API_KEY"
@@ -95,24 +109,24 @@ $env:PSBENCH_JUDGE_BASE_URL = "https://your-provider.example/v1"
 $env:PSBENCH_JUDGE_MODEL = "YOUR_MULTIMODAL_JUDGE_MODEL"
 ```
 
-### Photoshop
+### Photoshop Executable
 
-Specify the exact Photoshop executable to make the tested version reproducible:
+Set the exact Photoshop executable path. The following is a typical Photoshop 2024 installation path; adjust it for your machine:
 
 ```powershell
 $env:PHOTOSHOP_EXECUTABLE = "C:\Program Files\Adobe\Adobe Photoshop 2024\Photoshop.exe"
 ```
 
-The default Claude coordinate mapping expects a 1920 x 1080 display. Alternative display sizes can be configured explicitly:
+Configure the display dimensions used for coordinate mapping:
 
 ```powershell
 $env:PSBENCH_SCREEN_WIDTH = "1920"
 $env:PSBENCH_SCREEN_HEIGHT = "1080"
 ```
 
-The configured dimensions must match the active Windows display exactly.
+PowerShell environment variables apply only to the current terminal session unless they are configured persistently by the user.
 
-## Running PSBench
+## Running the Benchmark
 
 Run one task:
 
@@ -120,7 +134,13 @@ Run one task:
 python run.py --task-filter 001
 ```
 
-Run several tasks:
+The standalone single-task entry point is also available:
+
+```powershell
+python run_single_example.py --task-path tasks\001
+```
+
+Run several selected tasks:
 
 ```powershell
 python run.py --task-filter 001 051 101
@@ -132,7 +152,22 @@ Run all 600 tasks:
 python run.py
 ```
 
-Override the Photoshop executable for one run:
+Randomly sample 30 non-repeating tasks and save the selected IDs:
+
+```powershell
+$tasks = 1..600 | Get-Random -Count 30 | ForEach-Object { "{0:D3}" -f $_ }
+$tasks | Set-Content sampled_tasks_30.txt
+python run.py --task-filter $tasks
+```
+
+Rerun the same sample later:
+
+```powershell
+$tasks = Get-Content sampled_tasks_30.txt
+python run.py --task-filter $tasks
+```
+
+The exact Photoshop executable may also be supplied for a single run:
 
 ```powershell
 python run.py `
@@ -140,102 +175,34 @@ python run.py `
   --photoshop-executable "C:\Program Files\Adobe\Adobe Photoshop 2024\Photoshop.exe"
 ```
 
-Run the standalone single-task entry point:
+PSBench runs tasks sequentially. Do not run multiple agents against the same interactive Photoshop desktop at the same time.
 
-```powershell
-python run_single_example.py --task-path tasks\001
-```
+## Evaluation
 
-PSBench intentionally runs tasks sequentially. Multiple agents or tasks must not control the same desktop Photoshop instance in parallel.
+Every task has an independent visible-result rubric. The multimodal judge receives:
 
-## Runtime Sequence
+- the task instruction;
+- the task-specific rubric;
+- the START image; and
+- the candidate RESULT image.
 
-For every task, PSBench:
-
-1. Starts or attaches to the exact configured Photoshop installation.
-2. Closes documents left by the previous task without saving them.
-3. Copies the START image to a temporary working file.
-4. Opens the working copy and selects the Move Tool as the initial tool state.
-5. Lets Claude Computer Use interact with Photoshop.
-6. Exports the active rendered document to `results/<id>/<id>_result.png`.
-7. Calls `env.evaluate()` and runs the task-specific visual rubric.
-8. Writes an English evaluation report and aggregate benchmark results.
-9. Closes the task document and removes the temporary working copy.
-
-The original START image is never opened for editing, so an agent-initiated save cannot overwrite the benchmark asset.
-
-## Photoshop Crash Recovery
-
-PSBench checks the configured Photoshop process every 0.5 seconds. If the process disappears:
-
-1. The damaged session is not exported or evaluated.
-2. The current environment and Agent instance are discarded.
-3. Photoshop is started again.
-4. A new working copy is created from the original START image.
-5. The current task restarts from its first step.
-
-The default limit is two crash retries per task and can be changed with:
-
-```powershell
-python run.py --max-crash-retries 2
-```
-
-If Photoshop crashes while an API request is already in flight, recovery starts immediately after that request returns. The returned action is not executed against a missing Photoshop process.
-
-## Outputs
-
-Candidate images and per-task judge reports:
-
-```text
-results/<task-id>/
-```
-
-Aggregate JSON, CSV, and individual task records:
-
-```text
-benchmark_results/
-```
-
-These directories, local logs, API credentials, caches, and temporary working files are excluded from version control.
-
-## Evaluation Policy
-
-- Every rubric is task-specific.
-- Every criterion must pass.
-- Only visible final-image properties are considered.
-- The END reference image is never provided to the runtime judge.
-- No numeric score is returned.
-- Every report summary and failure reason must be in English.
-- Judge responses containing non-English or non-ASCII report text are rejected and retried.
-
-For reproducible comparisons, report:
-
-- PSBench revision
-- Claude model and Computer Use tool version
-- Judge model and endpoint implementation
-- Photoshop version and executable path
-- Windows version
-- Display resolution and scaling
-
-## Known Limitations
-
-- Photoshop and an interactive Windows desktop session are required.
-- Photoshop UI language, workspace layout, dialogs, plugins, and version can affect Agent behavior.
-- API proxies may not implement provider beta APIs exactly like official endpoints.
-- Visual LLM evaluation may vary across models and providers.
-- The current environment evaluates the active rendered document, not Photoshop's internal editing structure.
-
-## Security Checklist
-
-Before publishing a fork or experimental branch:
-
-- Never commit API keys, tokens, request headers, or private proxy URLs.
-- Rotate any credential that was previously stored in a local file or commit.
-- Search the complete Git history, not only the current working tree.
-- Exclude logs, generated results, caches, and calibration reports.
-- Do not publish task images unless their redistribution terms permit it.
+The runtime judge does not receive the END reference image and does not inspect Photoshop layers, masks, adjustment layers, editing history, or other internal document structure. Evaluation reports contain a final pass/fail result and an English explanation, without a numeric score.
 
 ## License
 
-Add a code license before publication. Task images may require separate attribution and licensing terms.
+PSBench is released under the [MIT License](LICENSE).
 
+## Citation
+
+If you use PSBench in your research, please cite:
+
+```bibtex
+@inproceedings{
+  zhang2026psbench,
+  title={{PSB}ench: Editing Image via {GUI} Agents in Photoshop},
+  author={Yinuo Zhang and Zian Cheng and Ziya Zhao and Zongyu Li and Bingshuo Liu and Qingbin Liu and Junxian Cai and Xi Chen and Zhiying Tu and Dianhui Chu and Xiaoyan Yu and Dianbo Sui},
+  booktitle={Forty-third International Conference on Machine Learning},
+  year={2026},
+  url={https://openreview.net/forum?id=O93cZGxYB1}
+}
+```

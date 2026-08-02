@@ -22,6 +22,7 @@ __pycache__/
 *.log
 
 *_working.*
+sampled_tasks_*.txt
 .vscode/
 .idea/
 .DS_Store
