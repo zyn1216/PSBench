@@ -73,8 +73,16 @@ class BenchmarkRunner:
             raise FileNotFoundError(f"Task directory not found: {self.tasks_dir}")
         tasks = []
         for directory in sorted(self.tasks_dir.iterdir()):
-            if directory.is_dir():
-                tasks.append(load_task_config(str(directory)))
+            if not directory.is_dir():
+                continue
+            if len(directory.name) != 3 or not directory.name.isdigit():
+                logger.debug("Ignoring non-task directory: %s", directory)
+                continue
+            task_number = int(directory.name)
+            if not 1 <= task_number <= 600:
+                logger.debug("Ignoring out-of-range task directory: %s", directory)
+                continue
+            tasks.append(load_task_config(str(directory)))
         if not tasks:
             raise ValueError(f"No valid tasks found in {self.tasks_dir}")
         return tasks
