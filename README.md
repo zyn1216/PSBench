@@ -49,7 +49,7 @@ The active display resolution must match the configured PSBench screen dimension
 
 ## Installation
 
-Clone the repository and enter the project directory:
+Clone the source-code repository and enter the project directory:
 
 ```powershell
 git clone https://github.com/<OWNER>/<REPOSITORY>.git
@@ -69,7 +69,27 @@ Install the required Python packages:
 pip install -r requirements.txt
 ```
 
-The complete `tasks/` directory must be present at the repository root before running the benchmark. If task assets are distributed separately from the source code, download and extract them so that the resulting layout is `PSBench/tasks/001`, `PSBench/tasks/002`, and so on.
+Install the Hugging Face command-line client and download the complete PSBench task package from [`zyn1216/PSBench`](https://huggingface.co/datasets/zyn1216/PSBench):
+
+```powershell
+pip install -U huggingface_hub
+hf download zyn1216/PSBench --repo-type dataset --local-dir tasks --exclude README.md
+```
+
+The downloaded directory must have the following layout:
+
+```text
+PSBench/
+|-- tasks/
+|   |-- 001/
+|   |-- 002/
+|   |-- ...
+|   `-- 600/
+|-- run.py
+`-- ...
+```
+
+The Hugging Face dataset contains all task JSON files, rubrics, START images, END images, and the original videos associated with YouTube-derived tasks.
 
 ## Environment Variables
 
