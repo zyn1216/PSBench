@@ -1,5 +1,6 @@
 agents_config.json
 tasks/
+HF_DATASET_CARD.md
 audit_calibration.py
 screen_recorder.py
 trajectory_logger.py

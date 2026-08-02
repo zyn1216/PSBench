@@ -73,7 +73,7 @@ Install the Hugging Face command-line client and download the complete PSBench t
 
 ```powershell
 pip install -U huggingface_hub
-hf download zyn1216/PSBench --repo-type dataset --local-dir tasks --exclude README.md
+hf download zyn1216/PSBench --repo-type dataset --local-dir tasks --exclude "README.md" ".gitattributes"
 ```
 
 The downloaded directory must have the following layout:
