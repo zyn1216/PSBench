@@ -2,15 +2,13 @@
 
 PSBench is a benchmark for evaluating GUI agents on image-editing tasks in Adobe Photoshop. It contains 600 tasks that cover a broad range of practical editing operations and visual outcomes. The PSBench paper, **“PSBench: Editing Image via GUI Agents in Photoshop,” has been accepted to ICML 2026**.
 
-For evaluation stability and reproducibility, PSBench uses task-specific, rubric-based LLM-as-a-judge evaluation. The judge compares the original image with the agent's final rendered result and checks the visible requirements defined by the task rubric. Reference answers are not provided to the runtime judge.
-
-The initial open-source release includes the Claude Computer Use agent implementation.
+For evaluation stability and reproducibility, PSBench uses task-specific, rubric-based LLM-as-a-judge evaluation.
 
 ## Adobe Photoshop Requirement
 
 Adobe Photoshop is commercial software and is not included with PSBench. Users must purchase or otherwise obtain a valid Adobe Photoshop license and install the application themselves.
 
-PSBench currently targets Windows, and we recommend **Adobe Photoshop 2024** for the most consistent behavior. Other Photoshop versions may work, but UI differences and automation compatibility can affect reproducibility.
+PSBench currently targets Windows, and we recommend **Adobe Photoshop 2024** for the most consistent behavior.
 
 ## Task Contents
 
@@ -38,12 +36,8 @@ tasks/
 
 - Windows 10 or Windows 11
 - Adobe Photoshop installed and activated; Photoshop 2024 is recommended
-- Python 3.10 or later
-- Conda or another compatible Python environment manager
 - A primary display configured to **1920 x 1080**
 - Windows display scaling configured to **100%**
-- An Anthropic or Anthropic-compatible endpoint with Claude Computer Use support
-- An OpenAI-compatible multimodal chat-completions endpoint for the LLM judge
 
 The active display resolution must match the configured PSBench screen dimensions. Photoshop should run on the primary display.
 
@@ -52,8 +46,8 @@ The active display resolution must match the configured PSBench screen dimension
 Clone the source-code repository and enter the project directory:
 
 ```powershell
-git clone https://github.com/<OWNER>/<REPOSITORY>.git
-cd <REPOSITORY>
+git clone https://github.com/zyn1216/PSBench.git
+cd PSBench
 ```
 
 Create and activate a Conda environment:
@@ -91,43 +85,29 @@ PSBench/
 
 The Hugging Face dataset contains all task JSON files, rubrics, START images, END images, and the original videos associated with YouTube-derived tasks.
 
-## Environment Variables
-
-PSBench reads credentials and runtime configuration from environment variables. Do not place API keys in source files or commit them to Git.
+## API Configuration
 
 ### Claude Computer Use
 
-Set the Anthropic API key and model:
+PSBench requires an Anthropic API account and a Claude model with the Computer Use tool enabled. Follow the [official Claude Computer Use documentation](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) before running the benchmark.
+
+Set the official Anthropic API key and Claude Computer Use model:
 
 ```powershell
 $env:ANTHROPIC_API_KEY = "YOUR_ANTHROPIC_API_KEY"
 $env:CLAUDE_MODEL = "YOUR_CLAUDE_COMPUTER_USE_MODEL"
 ```
 
-For an Anthropic-compatible provider, also set its base URL:
-
-```powershell
-$env:ANTHROPIC_BASE_URL = "https://your-provider.example/anthropic"
-```
-
-When using the official Anthropic endpoint, leave `ANTHROPIC_BASE_URL` unset.
-
-Provider-specific Computer Use identifiers can be overridden if necessary:
-
-```powershell
-$env:CLAUDE_COMPUTER_TOOL_TYPE = "computer_20251124"
-$env:CLAUDE_COMPUTER_USE_BETA = "computer-use-2025-11-24"
-```
-
 ### Multimodal LLM Judge
 
-Set the judge API key, OpenAI-compatible base URL, and model:
+Create an API key on the [official OpenAI platform](https://platform.openai.com/api-keys), then set the key and multimodal judge model:
 
 ```powershell
-$env:PSBENCH_JUDGE_API_KEY = "YOUR_JUDGE_API_KEY"
-$env:PSBENCH_JUDGE_BASE_URL = "https://your-provider.example/v1"
-$env:PSBENCH_JUDGE_MODEL = "YOUR_MULTIMODAL_JUDGE_MODEL"
+$env:OPENAI_API_KEY = "YOUR_OPENAI_API_KEY"
+$env:PSBENCH_JUDGE_MODEL = "gpt-5.4"
 ```
+
+PSBench uses the official OpenAI API endpoint by default.
 
 ### Photoshop Executable
 
@@ -170,21 +150,6 @@ Run all 600 tasks:
 
 ```powershell
 python run.py
-```
-
-Randomly sample 30 non-repeating tasks and save the selected IDs:
-
-```powershell
-$tasks = 1..600 | Get-Random -Count 30 | ForEach-Object { "{0:D3}" -f $_ }
-$tasks | Set-Content sampled_tasks_30.txt
-python run.py --task-filter $tasks
-```
-
-Rerun the same sample later:
-
-```powershell
-$tasks = Get-Content sampled_tasks_30.txt
-python run.py --task-filter $tasks
 ```
 
 The exact Photoshop executable may also be supplied for a single run:

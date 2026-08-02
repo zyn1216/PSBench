@@ -40,8 +40,14 @@ class PhotoshopEvaluator:
         self.task_config = task_config or self._load_task_config()
         self.task_id = str(self.task_config.get("id", self.task_folder.name))
         self.model = model or os.getenv("PSBENCH_JUDGE_MODEL", "gpt-5.4")
-        self.api_key = api_key or os.getenv("PSBENCH_JUDGE_API_KEY")
-        self.base_url = base_url or os.getenv("PSBENCH_JUDGE_BASE_URL")
+        self.api_key = (
+            api_key
+            or os.getenv("OPENAI_API_KEY")
+            or os.getenv("PSBENCH_JUDGE_API_KEY")
+        )
+        self.base_url = base_url or os.getenv(
+            "PSBENCH_JUDGE_BASE_URL", "https://api.openai.com/v1"
+        )
 
     def _load_task_config(self) -> Dict[str, Any]:
         preferred = self.task_folder / f"{self.task_folder.name}.json"
@@ -242,7 +248,7 @@ Task-specific positive-reference calibration policy:
         expected_criterion_ids: Optional[List[str]] = None,
     ) -> Dict[str, Any]:
         if not self.api_key:
-            raise RuntimeError("PSBENCH_JUDGE_API_KEY is not configured")
+            raise RuntimeError("OPENAI_API_KEY is not configured")
         if not self.base_url:
             raise RuntimeError("PSBENCH_JUDGE_BASE_URL is not configured")
 

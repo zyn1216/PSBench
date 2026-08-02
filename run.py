@@ -48,8 +48,10 @@ class BenchmarkRunner:
     def _validate_configuration(self) -> None:
         required = {
             "ANTHROPIC_API_KEY": os.getenv("ANTHROPIC_API_KEY"),
-            "PSBENCH_JUDGE_API_KEY": os.getenv("PSBENCH_JUDGE_API_KEY"),
-            "PSBENCH_JUDGE_BASE_URL": os.getenv("PSBENCH_JUDGE_BASE_URL"),
+            "OPENAI_API_KEY": (
+                os.getenv("OPENAI_API_KEY")
+                or os.getenv("PSBENCH_JUDGE_API_KEY")
+            ),
         }
         missing = [name for name, value in required.items() if not value]
         if missing:
@@ -244,4 +246,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
