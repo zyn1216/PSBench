@@ -128,6 +128,14 @@ PowerShell environment variables apply only to the current terminal session unle
 
 ## Running the Benchmark
 
+Before starting a benchmark run, make sure that no Photoshop process from a previous session is still running or shutting down:
+
+```powershell
+Get-Process Photoshop -ErrorAction SilentlyContinue
+```
+
+The command should produce no output. If a Photoshop process is listed, close Photoshop normally, wait until the process has fully exited, and run the check again before starting PSBench. Make sure that any personal documents are saved before closing Photoshop.
+
 Run one task:
 
 ```powershell
